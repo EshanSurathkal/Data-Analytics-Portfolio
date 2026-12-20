@@ -1,0 +1,5 @@
+Transactions = DISTINCTCOUNT('Basket'[transaction_id])
+Customers = DISTINCTCOUNT('Basket'[customer_id])
+Units = SUM('Basket'[quantity])
+Sales INR = SUMX('Basket','Basket'[quantity]*'Basket'[selling_price_inr]*(1-'Basket'[discount_pct]/100))
+Average Basket Value = DIVIDE([Sales INR],[Transactions],0)
