@@ -1,0 +1,3 @@
+SELECT customer_id,COUNT(DISTINCT transaction_id) transactions,SUM(quantity) units,SUM(quantity*selling_price_inr*(1-discount_pct/100.0)) sales_inr FROM cpg_basket GROUP BY customer_id ORDER BY sales_inr DESC;
+SELECT transaction_id,COUNT(DISTINCT sku) distinct_skus,SUM(quantity) units,SUM(quantity*selling_price_inr*(1-discount_pct/100.0)) basket_value FROM cpg_basket GROUP BY transaction_id;
+SELECT customer_id,category,SUM(quantity*selling_price_inr*(1-discount_pct/100.0)) category_sales FROM cpg_basket GROUP BY customer_id,category;
