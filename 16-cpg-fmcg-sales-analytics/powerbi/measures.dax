@@ -1,0 +1,26 @@
+-- Power BI DAX measures (table name: FMCG Sales)
+
+Total Sales (INR) =
+SUMX('FMCG Sales', 'FMCG Sales'[units_sold] * 'FMCG Sales'[unit_price_inr] * (1 - 'FMCG Sales'[discount_pct] / 100))
+
+Units Sold = SUM('FMCG Sales'[units_sold])
+
+Returned Units = SUM('FMCG Sales'[returns_units])
+
+Unit Return Rate = DIVIDE([Returned Units], [Units Sold], 0)
+
+Average Selling Price (INR) = DIVIDE([Total Sales (INR)], [Units Sold], 0)
+
+Average Discount % = AVERAGE('FMCG Sales'[discount_pct])
+
+Promotion Sales (INR) =
+CALCULATE([Total Sales (INR)], 'FMCG Sales'[promotion_flag] = 1)
+
+Non-Promotion Sales (INR) =
+CALCULATE([Total Sales (INR)], 'FMCG Sales'[promotion_flag] = 0)
+
+Inventory-to-Sales Ratio =
+DIVIDE(SUM('FMCG Sales'[inventory_units]), [Units Sold], 0)
+
+-- For a proper time-intelligence model, create a Calendar table and relate
+-- Calendar[Date] (one) to 'FMCG Sales'[order_date] (many).
