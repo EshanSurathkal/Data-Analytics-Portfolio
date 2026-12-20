@@ -1,0 +1,4 @@
+Units Sold = SUM('Demand'[units_sold])
+On Hand Units = SUM('Demand'[on_hand_units])
+Inventory Cover Ratio = DIVIDE([On Hand Units],[Units Sold],0)
+Average Lead Time = AVERAGE('Demand'[lead_time_days])
