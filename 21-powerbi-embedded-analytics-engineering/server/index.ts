@@ -19,9 +19,10 @@ app.get("/api/analytics/summary", (_req, res) => {
     currency: "USD",
     asOf: "sample-data",
     metrics: [
-      { id: "aum", label: "Assets under review", value: 128.4, unit: "USD bn", changePct: 4.2 },
-      { id: "reviews", label: "Due diligence reviews", value: 86, unit: "reviews", changePct: 8.1 },
-      { id: "completion", label: "Questionnaire completion", value: 92, unit: "%", changePct: 2.6 }
+      { id: "aum", label: "Total AUM", value: 27.12, unit: "USD bn" },
+      { id: "managers", label: "Managers", value: 12, unit: "managers" },
+      { id: "completion", label: "Average completion", value: 77, unit: "%" },
+      { id: "findings", label: "Open findings", value: 42, unit: "findings" }
     ],
     note: "Synthetic demonstration values; not investment or client data."
   });
