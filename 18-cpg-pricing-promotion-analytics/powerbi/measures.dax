@@ -1,0 +1,4 @@
+Units Sold = SUM('Pricing'[units_sold])
+Net Sales INR = SUMX('Pricing','Pricing'[base_price_inr]*'Pricing'[units_sold]*(1-'Pricing'[discount_pct]/100))
+Margin Proxy INR = SUMX('Pricing',('Pricing'[base_price_inr]*(1-'Pricing'[discount_pct]/100)-'Pricing'[unit_cost_inr])*'Pricing'[units_sold])
+Average Discount = AVERAGE('Pricing'[discount_pct])
