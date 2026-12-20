@@ -1,0 +1,6 @@
+Units Sold = SUM('Retail'[units_sold])
+Target Units = SUM('Retail'[target_units])
+Target Achievement = DIVIDE([Units Sold],[Target Units],0)
+Listed Count = SUM('Retail'[listed_flag])
+Available Count = SUM('Retail'[available_flag])
+Availability Rate = DIVIDE([Available Count],[Listed Count],0)
