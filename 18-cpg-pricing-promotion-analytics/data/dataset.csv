@@ -1,0 +1,1249 @@
+week_start,region,channel,category,sku,base_price_inr,discount_pct,units_sold,promotion_type,unit_cost_inr
+2025-01-06,West,General Trade,Beverages,Juice 1L,110,3,213,None,66
+2025-01-06,West,General Trade,Snacks,Chips 60g,22,19,277,Price-off,12
+2025-01-06,West,General Trade,Home Care,Detergent 1kg,140,29,142,Price-off,86
+2025-01-06,West,General Trade,Personal Care,Shampoo 180ml,160,3,264,None,92
+2025-01-06,West,Modern Trade,Beverages,Juice 1L,110,3,166,None,66
+2025-01-06,West,Modern Trade,Snacks,Chips 60g,22,3,201,None,12
+2025-01-06,West,Modern Trade,Home Care,Detergent 1kg,140,1,168,None,86
+2025-01-06,West,Modern Trade,Personal Care,Shampoo 180ml,160,27,319,Price-off,92
+2025-01-06,West,E-commerce,Beverages,Juice 1L,110,2,265,None,66
+2025-01-06,West,E-commerce,Snacks,Chips 60g,22,4,211,None,12
+2025-01-06,West,E-commerce,Home Care,Detergent 1kg,140,4,175,None,86
+2025-01-06,West,E-commerce,Personal Care,Shampoo 180ml,160,6,180,Price-off,92
+2025-01-06,North,General Trade,Beverages,Juice 1L,110,1,112,None,66
+2025-01-06,North,General Trade,Snacks,Chips 60g,22,2,178,None,12
+2025-01-06,North,General Trade,Home Care,Detergent 1kg,140,4,240,None,86
+2025-01-06,North,General Trade,Personal Care,Shampoo 180ml,160,1,259,None,92
+2025-01-06,North,Modern Trade,Beverages,Juice 1L,110,25,228,Price-off,66
+2025-01-06,North,Modern Trade,Snacks,Chips 60g,22,4,223,None,12
+2025-01-06,North,Modern Trade,Home Care,Detergent 1kg,140,28,295,Price-off,86
+2025-01-06,North,Modern Trade,Personal Care,Shampoo 180ml,160,2,228,None,92
+2025-01-06,North,E-commerce,Beverages,Juice 1L,110,6,237,Price-off,66
+2025-01-06,North,E-commerce,Snacks,Chips 60g,22,13,237,Price-off,12
+2025-01-06,North,E-commerce,Home Care,Detergent 1kg,140,23,319,Price-off,86
+2025-01-06,North,E-commerce,Personal Care,Shampoo 180ml,160,3,212,None,92
+2025-01-06,South,General Trade,Beverages,Juice 1L,110,13,136,Price-off,66
+2025-01-06,South,General Trade,Snacks,Chips 60g,22,30,148,Price-off,12
+2025-01-06,South,General Trade,Home Care,Detergent 1kg,140,21,168,Price-off,86
+2025-01-06,South,General Trade,Personal Care,Shampoo 180ml,160,2,123,None,92
+2025-01-06,South,Modern Trade,Beverages,Juice 1L,110,13,243,Price-off,66
+2025-01-06,South,Modern Trade,Snacks,Chips 60g,22,4,94,None,12
+2025-01-06,South,Modern Trade,Home Care,Detergent 1kg,140,28,250,Price-off,86
+2025-01-06,South,Modern Trade,Personal Care,Shampoo 180ml,160,12,246,Price-off,92
+2025-01-06,South,E-commerce,Beverages,Juice 1L,110,7,199,Price-off,66
+2025-01-06,South,E-commerce,Snacks,Chips 60g,22,13,108,Price-off,12
+2025-01-06,South,E-commerce,Home Care,Detergent 1kg,140,3,90,None,86
+2025-01-06,South,E-commerce,Personal Care,Shampoo 180ml,160,0,117,None,92
+2025-01-06,East,General Trade,Beverages,Juice 1L,110,1,259,None,66
+2025-01-06,East,General Trade,Snacks,Chips 60g,22,17,106,Price-off,12
+2025-01-06,East,General Trade,Home Care,Detergent 1kg,140,0,211,None,86
+2025-01-06,East,General Trade,Personal Care,Shampoo 180ml,160,3,114,None,92
+2025-01-06,East,Modern Trade,Beverages,Juice 1L,110,4,98,None,66
+2025-01-06,East,Modern Trade,Snacks,Chips 60g,22,23,155,Price-off,12
+2025-01-06,East,Modern Trade,Home Care,Detergent 1kg,140,4,163,None,86
+2025-01-06,East,Modern Trade,Personal Care,Shampoo 180ml,160,6,100,Price-off,92
+2025-01-06,East,E-commerce,Beverages,Juice 1L,110,21,107,Price-off,66
+2025-01-06,East,E-commerce,Snacks,Chips 60g,22,2,87,None,12
+2025-01-06,East,E-commerce,Home Care,Detergent 1kg,140,22,215,Price-off,86
+2025-01-06,East,E-commerce,Personal Care,Shampoo 180ml,160,21,234,Price-off,92
+2025-01-13,West,General Trade,Beverages,Juice 1L,110,3,118,None,66
+2025-01-13,West,General Trade,Snacks,Chips 60g,22,3,204,None,12
+2025-01-13,West,General Trade,Home Care,Detergent 1kg,140,18,151,Price-off,86
+2025-01-13,West,General Trade,Personal Care,Shampoo 180ml,160,3,168,None,92
+2025-01-13,West,Modern Trade,Beverages,Juice 1L,110,4,196,None,66
+2025-01-13,West,Modern Trade,Snacks,Chips 60g,22,17,267,Price-off,12
+2025-01-13,West,Modern Trade,Home Care,Detergent 1kg,140,24,272,Price-off,86
+2025-01-13,West,Modern Trade,Personal Care,Shampoo 180ml,160,2,132,None,92
+2025-01-13,West,E-commerce,Beverages,Juice 1L,110,7,144,Price-off,66
+2025-01-13,West,E-commerce,Snacks,Chips 60g,22,4,157,None,12
+2025-01-13,West,E-commerce,Home Care,Detergent 1kg,140,2,87,None,86
+2025-01-13,West,E-commerce,Personal Care,Shampoo 180ml,160,2,120,None,92
+2025-01-13,North,General Trade,Beverages,Juice 1L,110,30,153,Price-off,66
+2025-01-13,North,General Trade,Snacks,Chips 60g,22,7,87,Price-off,12
+2025-01-13,North,General Trade,Home Care,Detergent 1kg,140,4,186,None,86
+2025-01-13,North,General Trade,Personal Care,Shampoo 180ml,160,0,164,None,92
+2025-01-13,North,Modern Trade,Beverages,Juice 1L,110,1,154,None,66
+2025-01-13,North,Modern Trade,Snacks,Chips 60g,22,2,140,None,12
+2025-01-13,North,Modern Trade,Home Care,Detergent 1kg,140,4,189,None,86
+2025-01-13,North,Modern Trade,Personal Care,Shampoo 180ml,160,4,259,None,92
+2025-01-13,North,E-commerce,Beverages,Juice 1L,110,7,178,Price-off,66
+2025-01-13,North,E-commerce,Snacks,Chips 60g,22,1,237,None,12
+2025-01-13,North,E-commerce,Home Care,Detergent 1kg,140,1,156,None,86
+2025-01-13,North,E-commerce,Personal Care,Shampoo 180ml,160,2,178,None,92
+2025-01-13,South,General Trade,Beverages,Juice 1L,110,1,205,None,66
+2025-01-13,South,General Trade,Snacks,Chips 60g,22,3,268,None,12
+2025-01-13,South,General Trade,Home Care,Detergent 1kg,140,28,311,Price-off,86
+2025-01-13,South,General Trade,Personal Care,Shampoo 180ml,160,18,102,Price-off,92
+2025-01-13,South,Modern Trade,Beverages,Juice 1L,110,1,170,None,66
+2025-01-13,South,Modern Trade,Snacks,Chips 60g,22,22,255,Price-off,12
+2025-01-13,South,Modern Trade,Home Care,Detergent 1kg,140,19,204,Price-off,86
+2025-01-13,South,Modern Trade,Personal Care,Shampoo 180ml,160,30,222,Price-off,92
+2025-01-13,South,E-commerce,Beverages,Juice 1L,110,3,236,None,66
+2025-01-13,South,E-commerce,Snacks,Chips 60g,22,2,193,None,12
+2025-01-13,South,E-commerce,Home Care,Detergent 1kg,140,15,172,Price-off,86
+2025-01-13,South,E-commerce,Personal Care,Shampoo 180ml,160,14,162,Price-off,92
+2025-01-13,East,General Trade,Beverages,Juice 1L,110,2,199,None,66
+2025-01-13,East,General Trade,Snacks,Chips 60g,22,9,220,Price-off,12
+2025-01-13,East,General Trade,Home Care,Detergent 1kg,140,25,151,Price-off,86
+2025-01-13,East,General Trade,Personal Care,Shampoo 180ml,160,0,108,None,92
+2025-01-13,East,Modern Trade,Beverages,Juice 1L,110,10,119,Price-off,66
+2025-01-13,East,Modern Trade,Snacks,Chips 60g,22,1,251,None,12
+2025-01-13,East,Modern Trade,Home Care,Detergent 1kg,140,11,206,Price-off,86
+2025-01-13,East,Modern Trade,Personal Care,Shampoo 180ml,160,14,159,Price-off,92
+2025-01-13,East,E-commerce,Beverages,Juice 1L,110,24,208,Price-off,66
+2025-01-13,East,E-commerce,Snacks,Chips 60g,22,3,196,None,12
+2025-01-13,East,E-commerce,Home Care,Detergent 1kg,140,4,136,None,86
+2025-01-13,East,E-commerce,Personal Care,Shampoo 180ml,160,27,110,Price-off,92
+2025-01-20,West,General Trade,Beverages,Juice 1L,110,22,240,Price-off,66
+2025-01-20,West,General Trade,Snacks,Chips 60g,22,2,164,None,12
+2025-01-20,West,General Trade,Home Care,Detergent 1kg,140,28,289,Price-off,86
+2025-01-20,West,General Trade,Personal Care,Shampoo 180ml,160,4,242,None,92
+2025-01-20,West,Modern Trade,Beverages,Juice 1L,110,4,137,None,66
+2025-01-20,West,Modern Trade,Snacks,Chips 60g,22,2,229,None,12
+2025-01-20,West,Modern Trade,Home Care,Detergent 1kg,140,21,314,Price-off,86
+2025-01-20,West,Modern Trade,Personal Care,Shampoo 180ml,160,2,143,None,92
+2025-01-20,West,E-commerce,Beverages,Juice 1L,110,20,228,Price-off,66
+2025-01-20,West,E-commerce,Snacks,Chips 60g,22,24,184,Price-off,12
+2025-01-20,West,E-commerce,Home Care,Detergent 1kg,140,3,133,None,86
+2025-01-20,West,E-commerce,Personal Care,Shampoo 180ml,160,24,213,Price-off,92
+2025-01-20,North,General Trade,Beverages,Juice 1L,110,28,271,Price-off,66
+2025-01-20,North,General Trade,Snacks,Chips 60g,22,1,238,None,12
+2025-01-20,North,General Trade,Home Care,Detergent 1kg,140,4,185,None,86
+2025-01-20,North,General Trade,Personal Care,Shampoo 180ml,160,27,123,Price-off,92
+2025-01-20,North,Modern Trade,Beverages,Juice 1L,110,1,153,None,66
+2025-01-20,North,Modern Trade,Snacks,Chips 60g,22,2,235,None,12
+2025-01-20,North,Modern Trade,Home Care,Detergent 1kg,140,3,257,None,86
+2025-01-20,North,Modern Trade,Personal Care,Shampoo 180ml,160,2,148,None,92
+2025-01-20,North,E-commerce,Beverages,Juice 1L,110,0,203,None,66
+2025-01-20,North,E-commerce,Snacks,Chips 60g,22,1,216,None,12
+2025-01-20,North,E-commerce,Home Care,Detergent 1kg,140,9,161,Price-off,86
+2025-01-20,North,E-commerce,Personal Care,Shampoo 180ml,160,1,141,None,92
+2025-01-20,South,General Trade,Beverages,Juice 1L,110,3,236,None,66
+2025-01-20,South,General Trade,Snacks,Chips 60g,22,2,131,None,12
+2025-01-20,South,General Trade,Home Care,Detergent 1kg,140,27,316,Price-off,86
+2025-01-20,South,General Trade,Personal Care,Shampoo 180ml,160,2,206,None,92
+2025-01-20,South,Modern Trade,Beverages,Juice 1L,110,4,242,None,66
+2025-01-20,South,Modern Trade,Snacks,Chips 60g,22,26,276,Price-off,12
+2025-01-20,South,Modern Trade,Home Care,Detergent 1kg,140,17,299,Price-off,86
+2025-01-20,South,Modern Trade,Personal Care,Shampoo 180ml,160,24,168,Price-off,92
+2025-01-20,South,E-commerce,Beverages,Juice 1L,110,2,122,None,66
+2025-01-20,South,E-commerce,Snacks,Chips 60g,22,4,183,None,12
+2025-01-20,South,E-commerce,Home Care,Detergent 1kg,140,2,202,None,86
+2025-01-20,South,E-commerce,Personal Care,Shampoo 180ml,160,11,221,Price-off,92
+2025-01-20,East,General Trade,Beverages,Juice 1L,110,3,105,None,66
+2025-01-20,East,General Trade,Snacks,Chips 60g,22,2,175,None,12
+2025-01-20,East,General Trade,Home Care,Detergent 1kg,140,2,166,None,86
+2025-01-20,East,General Trade,Personal Care,Shampoo 180ml,160,1,213,None,92
+2025-01-20,East,Modern Trade,Beverages,Juice 1L,110,2,192,None,66
+2025-01-20,East,Modern Trade,Snacks,Chips 60g,22,19,172,Price-off,12
+2025-01-20,East,Modern Trade,Home Care,Detergent 1kg,140,0,190,None,86
+2025-01-20,East,Modern Trade,Personal Care,Shampoo 180ml,160,21,116,Price-off,92
+2025-01-20,East,E-commerce,Beverages,Juice 1L,110,6,196,Price-off,66
+2025-01-20,East,E-commerce,Snacks,Chips 60g,22,12,168,Price-off,12
+2025-01-20,East,E-commerce,Home Care,Detergent 1kg,140,1,201,None,86
+2025-01-20,East,E-commerce,Personal Care,Shampoo 180ml,160,0,113,None,92
+2025-01-27,West,General Trade,Beverages,Juice 1L,110,21,205,Price-off,66
+2025-01-27,West,General Trade,Snacks,Chips 60g,22,2,215,None,12
+2025-01-27,West,General Trade,Home Care,Detergent 1kg,140,3,210,None,86
+2025-01-27,West,General Trade,Personal Care,Shampoo 180ml,160,1,174,None,92
+2025-01-27,West,Modern Trade,Beverages,Juice 1L,110,26,304,Price-off,66
+2025-01-27,West,Modern Trade,Snacks,Chips 60g,22,1,146,None,12
+2025-01-27,West,Modern Trade,Home Care,Detergent 1kg,140,21,314,Price-off,86
+2025-01-27,West,Modern Trade,Personal Care,Shampoo 180ml,160,16,217,Price-off,92
+2025-01-27,West,E-commerce,Beverages,Juice 1L,110,2,166,None,66
+2025-01-27,West,E-commerce,Snacks,Chips 60g,22,1,169,None,12
+2025-01-27,West,E-commerce,Home Care,Detergent 1kg,140,18,182,Price-off,86
+2025-01-27,West,E-commerce,Personal Care,Shampoo 180ml,160,3,260,None,92
+2025-01-27,North,General Trade,Beverages,Juice 1L,110,4,171,None,66
+2025-01-27,North,General Trade,Snacks,Chips 60g,22,5,194,None,12
+2025-01-27,North,General Trade,Home Care,Detergent 1kg,140,1,235,None,86
+2025-01-27,North,General Trade,Personal Care,Shampoo 180ml,160,3,157,None,92
+2025-01-27,North,Modern Trade,Beverages,Juice 1L,110,7,245,Price-off,66
+2025-01-27,North,Modern Trade,Snacks,Chips 60g,22,13,250,Price-off,12
+2025-01-27,North,Modern Trade,Home Care,Detergent 1kg,140,9,131,Price-off,86
+2025-01-27,North,Modern Trade,Personal Care,Shampoo 180ml,160,2,91,None,92
+2025-01-27,North,E-commerce,Beverages,Juice 1L,110,11,293,Price-off,66
+2025-01-27,North,E-commerce,Snacks,Chips 60g,22,1,170,None,12
+2025-01-27,North,E-commerce,Home Care,Detergent 1kg,140,15,254,Price-off,86
+2025-01-27,North,E-commerce,Personal Care,Shampoo 180ml,160,3,193,None,92
+2025-01-27,South,General Trade,Beverages,Juice 1L,110,12,231,Price-off,66
+2025-01-27,South,General Trade,Snacks,Chips 60g,22,1,195,None,12
+2025-01-27,South,General Trade,Home Care,Detergent 1kg,140,10,145,Price-off,86
+2025-01-27,South,General Trade,Personal Care,Shampoo 180ml,160,21,320,Price-off,92
+2025-01-27,South,Modern Trade,Beverages,Juice 1L,110,3,260,None,66
+2025-01-27,South,Modern Trade,Snacks,Chips 60g,22,2,151,None,12
+2025-01-27,South,Modern Trade,Home Care,Detergent 1kg,140,27,111,Price-off,86
+2025-01-27,South,Modern Trade,Personal Care,Shampoo 180ml,160,3,235,None,92
+2025-01-27,South,E-commerce,Beverages,Juice 1L,110,1,110,None,66
+2025-01-27,South,E-commerce,Snacks,Chips 60g,22,2,228,None,12
+2025-01-27,South,E-commerce,Home Care,Detergent 1kg,140,0,135,None,86
+2025-01-27,South,E-commerce,Personal Care,Shampoo 180ml,160,26,287,Price-off,92
+2025-01-27,East,General Trade,Beverages,Juice 1L,110,9,199,Price-off,66
+2025-01-27,East,General Trade,Snacks,Chips 60g,22,1,211,None,12
+2025-01-27,East,General Trade,Home Care,Detergent 1kg,140,21,183,Price-off,86
+2025-01-27,East,General Trade,Personal Care,Shampoo 180ml,160,1,152,None,92
+2025-01-27,East,Modern Trade,Beverages,Juice 1L,110,2,129,None,66
+2025-01-27,East,Modern Trade,Snacks,Chips 60g,22,1,141,None,12
+2025-01-27,East,Modern Trade,Home Care,Detergent 1kg,140,3,260,None,86
+2025-01-27,East,Modern Trade,Personal Care,Shampoo 180ml,160,26,179,Price-off,92
+2025-01-27,East,E-commerce,Beverages,Juice 1L,110,1,132,None,66
+2025-01-27,East,E-commerce,Snacks,Chips 60g,22,28,294,Price-off,12
+2025-01-27,East,E-commerce,Home Care,Detergent 1kg,140,4,186,None,86
+2025-01-27,East,E-commerce,Personal Care,Shampoo 180ml,160,3,228,None,92
+2025-02-03,West,General Trade,Beverages,Juice 1L,110,0,182,None,66
+2025-02-03,West,General Trade,Snacks,Chips 60g,22,20,208,Price-off,12
+2025-02-03,West,General Trade,Home Care,Detergent 1kg,140,2,146,None,86
+2025-02-03,West,General Trade,Personal Care,Shampoo 180ml,160,1,229,None,92
+2025-02-03,West,Modern Trade,Beverages,Juice 1L,110,2,130,None,66
+2025-02-03,West,Modern Trade,Snacks,Chips 60g,22,3,112,None,12
+2025-02-03,West,Modern Trade,Home Care,Detergent 1kg,140,5,153,None,86
+2025-02-03,West,Modern Trade,Personal Care,Shampoo 180ml,160,16,225,Price-off,92
+2025-02-03,West,E-commerce,Beverages,Juice 1L,110,6,242,Price-off,66
+2025-02-03,West,E-commerce,Snacks,Chips 60g,22,4,184,None,12
+2025-02-03,West,E-commerce,Home Care,Detergent 1kg,140,4,103,None,86
+2025-02-03,West,E-commerce,Personal Care,Shampoo 180ml,160,3,245,None,92
+2025-02-03,North,General Trade,Beverages,Juice 1L,110,2,163,None,66
+2025-02-03,North,General Trade,Snacks,Chips 60g,22,6,171,Price-off,12
+2025-02-03,North,General Trade,Home Care,Detergent 1kg,140,10,93,Price-off,86
+2025-02-03,North,General Trade,Personal Care,Shampoo 180ml,160,1,129,None,92
+2025-02-03,North,Modern Trade,Beverages,Juice 1L,110,1,115,None,66
+2025-02-03,North,Modern Trade,Snacks,Chips 60g,22,4,217,None,12
+2025-02-03,North,Modern Trade,Home Care,Detergent 1kg,140,1,164,None,86
+2025-02-03,North,Modern Trade,Personal Care,Shampoo 180ml,160,3,107,None,92
+2025-02-03,North,E-commerce,Beverages,Juice 1L,110,4,193,None,66
+2025-02-03,North,E-commerce,Snacks,Chips 60g,22,7,266,Price-off,12
+2025-02-03,North,E-commerce,Home Care,Detergent 1kg,140,29,290,Price-off,86
+2025-02-03,North,E-commerce,Personal Care,Shampoo 180ml,160,2,100,None,92
+2025-02-03,South,General Trade,Beverages,Juice 1L,110,3,180,None,66
+2025-02-03,South,General Trade,Snacks,Chips 60g,22,0,115,None,12
+2025-02-03,South,General Trade,Home Care,Detergent 1kg,140,0,241,None,86
+2025-02-03,South,General Trade,Personal Care,Shampoo 180ml,160,2,165,None,92
+2025-02-03,South,Modern Trade,Beverages,Juice 1L,110,25,123,Price-off,66
+2025-02-03,South,Modern Trade,Snacks,Chips 60g,22,11,162,Price-off,12
+2025-02-03,South,Modern Trade,Home Care,Detergent 1kg,140,1,220,None,86
+2025-02-03,South,Modern Trade,Personal Care,Shampoo 180ml,160,11,110,Price-off,92
+2025-02-03,South,E-commerce,Beverages,Juice 1L,110,3,124,None,66
+2025-02-03,South,E-commerce,Snacks,Chips 60g,22,4,120,None,12
+2025-02-03,South,E-commerce,Home Care,Detergent 1kg,140,5,265,None,86
+2025-02-03,South,E-commerce,Personal Care,Shampoo 180ml,160,0,201,None,92
+2025-02-03,East,General Trade,Beverages,Juice 1L,110,25,245,Price-off,66
+2025-02-03,East,General Trade,Snacks,Chips 60g,22,1,227,None,12
+2025-02-03,East,General Trade,Home Care,Detergent 1kg,140,0,171,None,86
+2025-02-03,East,General Trade,Personal Care,Shampoo 180ml,160,3,116,None,92
+2025-02-03,East,Modern Trade,Beverages,Juice 1L,110,3,97,None,66
+2025-02-03,East,Modern Trade,Snacks,Chips 60g,22,1,84,None,12
+2025-02-03,East,Modern Trade,Home Care,Detergent 1kg,140,2,154,None,86
+2025-02-03,East,Modern Trade,Personal Care,Shampoo 180ml,160,2,257,None,92
+2025-02-03,East,E-commerce,Beverages,Juice 1L,110,19,205,Price-off,66
+2025-02-03,East,E-commerce,Snacks,Chips 60g,22,20,217,Price-off,12
+2025-02-03,East,E-commerce,Home Care,Detergent 1kg,140,21,153,Price-off,86
+2025-02-03,East,E-commerce,Personal Care,Shampoo 180ml,160,19,118,Price-off,92
+2025-02-10,West,General Trade,Beverages,Juice 1L,110,24,296,Price-off,66
+2025-02-10,West,General Trade,Snacks,Chips 60g,22,2,131,None,12
+2025-02-10,West,General Trade,Home Care,Detergent 1kg,140,30,288,Price-off,86
+2025-02-10,West,General Trade,Personal Care,Shampoo 180ml,160,18,228,Price-off,92
+2025-02-10,West,Modern Trade,Beverages,Juice 1L,110,20,102,Price-off,66
+2025-02-10,West,Modern Trade,Snacks,Chips 60g,22,27,335,Price-off,12
+2025-02-10,West,Modern Trade,Home Care,Detergent 1kg,140,4,258,None,86
+2025-02-10,West,Modern Trade,Personal Care,Shampoo 180ml,160,24,277,Price-off,92
+2025-02-10,West,E-commerce,Beverages,Juice 1L,110,11,215,Price-off,66
+2025-02-10,West,E-commerce,Snacks,Chips 60g,22,3,102,None,12
+2025-02-10,West,E-commerce,Home Care,Detergent 1kg,140,2,265,None,86
+2025-02-10,West,E-commerce,Personal Care,Shampoo 180ml,160,20,224,Price-off,92
+2025-02-10,North,General Trade,Beverages,Juice 1L,110,11,187,Price-off,66
+2025-02-10,North,General Trade,Snacks,Chips 60g,22,18,250,Price-off,12
+2025-02-10,North,General Trade,Home Care,Detergent 1kg,140,21,202,Price-off,86
+2025-02-10,North,General Trade,Personal Care,Shampoo 180ml,160,2,134,None,92
+2025-02-10,North,Modern Trade,Beverages,Juice 1L,110,17,119,Price-off,66
+2025-02-10,North,Modern Trade,Snacks,Chips 60g,22,2,175,None,12
+2025-02-10,North,Modern Trade,Home Care,Detergent 1kg,140,13,262,Price-off,86
+2025-02-10,North,Modern Trade,Personal Care,Shampoo 180ml,160,3,159,None,92
+2025-02-10,North,E-commerce,Beverages,Juice 1L,110,2,85,None,66
+2025-02-10,North,E-commerce,Snacks,Chips 60g,22,3,198,None,12
+2025-02-10,North,E-commerce,Home Care,Detergent 1kg,140,4,106,None,86
+2025-02-10,North,E-commerce,Personal Care,Shampoo 180ml,160,0,173,None,92
+2025-02-10,South,General Trade,Beverages,Juice 1L,110,2,198,None,66
+2025-02-10,South,General Trade,Snacks,Chips 60g,22,4,210,None,12
+2025-02-10,South,General Trade,Home Care,Detergent 1kg,140,11,272,Price-off,86
+2025-02-10,South,General Trade,Personal Care,Shampoo 180ml,160,1,249,None,92
+2025-02-10,South,Modern Trade,Beverages,Juice 1L,110,4,152,None,66
+2025-02-10,South,Modern Trade,Snacks,Chips 60g,22,0,258,None,12
+2025-02-10,South,Modern Trade,Home Care,Detergent 1kg,140,22,207,Price-off,86
+2025-02-10,South,Modern Trade,Personal Care,Shampoo 180ml,160,22,125,Price-off,92
+2025-02-10,South,E-commerce,Beverages,Juice 1L,110,30,344,Price-off,66
+2025-02-10,South,E-commerce,Snacks,Chips 60g,22,2,160,None,12
+2025-02-10,South,E-commerce,Home Care,Detergent 1kg,140,6,217,Price-off,86
+2025-02-10,South,E-commerce,Personal Care,Shampoo 180ml,160,2,119,None,92
+2025-02-10,East,General Trade,Beverages,Juice 1L,110,1,132,None,66
+2025-02-10,East,General Trade,Snacks,Chips 60g,22,25,273,Price-off,12
+2025-02-10,East,General Trade,Home Care,Detergent 1kg,140,19,191,Price-off,86
+2025-02-10,East,General Trade,Personal Care,Shampoo 180ml,160,2,113,None,92
+2025-02-10,East,Modern Trade,Beverages,Juice 1L,110,7,277,Price-off,66
+2025-02-10,East,Modern Trade,Snacks,Chips 60g,22,3,216,None,12
+2025-02-10,East,Modern Trade,Home Care,Detergent 1kg,140,2,170,None,86
+2025-02-10,East,Modern Trade,Personal Care,Shampoo 180ml,160,8,158,Price-off,92
+2025-02-10,East,E-commerce,Beverages,Juice 1L,110,20,299,Price-off,66
+2025-02-10,East,E-commerce,Snacks,Chips 60g,22,13,220,Price-off,12
+2025-02-10,East,E-commerce,Home Care,Detergent 1kg,140,4,226,None,86
+2025-02-10,East,E-commerce,Personal Care,Shampoo 180ml,160,13,207,Price-off,92
+2025-02-17,West,General Trade,Beverages,Juice 1L,110,15,120,Price-off,66
+2025-02-17,West,General Trade,Snacks,Chips 60g,22,1,113,None,12
+2025-02-17,West,General Trade,Home Care,Detergent 1kg,140,1,218,None,86
+2025-02-17,West,General Trade,Personal Care,Shampoo 180ml,160,1,227,None,92
+2025-02-17,West,Modern Trade,Beverages,Juice 1L,110,3,241,None,66
+2025-02-17,West,Modern Trade,Snacks,Chips 60g,22,5,214,None,12
+2025-02-17,West,Modern Trade,Home Care,Detergent 1kg,140,2,236,None,86
+2025-02-17,West,Modern Trade,Personal Care,Shampoo 180ml,160,12,209,Price-off,92
+2025-02-17,West,E-commerce,Beverages,Juice 1L,110,29,281,Price-off,66
+2025-02-17,West,E-commerce,Snacks,Chips 60g,22,22,266,Price-off,12
+2025-02-17,West,E-commerce,Home Care,Detergent 1kg,140,22,286,Price-off,86
+2025-02-17,West,E-commerce,Personal Care,Shampoo 180ml,160,23,106,Price-off,92
+2025-02-17,North,General Trade,Beverages,Juice 1L,110,1,114,None,66
+2025-02-17,North,General Trade,Snacks,Chips 60g,22,1,182,None,12
+2025-02-17,North,General Trade,Home Care,Detergent 1kg,140,23,264,Price-off,86
+2025-02-17,North,General Trade,Personal Care,Shampoo 180ml,160,6,163,Price-off,92
+2025-02-17,North,Modern Trade,Beverages,Juice 1L,110,13,96,Price-off,66
+2025-02-17,North,Modern Trade,Snacks,Chips 60g,22,17,151,Price-off,12
+2025-02-17,North,Modern Trade,Home Care,Detergent 1kg,140,16,270,Price-off,86
+2025-02-17,North,Modern Trade,Personal Care,Shampoo 180ml,160,1,260,None,92
+2025-02-17,North,E-commerce,Beverages,Juice 1L,110,4,106,None,66
+2025-02-17,North,E-commerce,Snacks,Chips 60g,22,18,312,Price-off,12
+2025-02-17,North,E-commerce,Home Care,Detergent 1kg,140,8,181,Price-off,86
+2025-02-17,North,E-commerce,Personal Care,Shampoo 180ml,160,3,260,None,92
+2025-02-17,South,General Trade,Beverages,Juice 1L,110,3,108,None,66
+2025-02-17,South,General Trade,Snacks,Chips 60g,22,7,154,Price-off,12
+2025-02-17,South,General Trade,Home Care,Detergent 1kg,140,1,87,None,86
+2025-02-17,South,General Trade,Personal Care,Shampoo 180ml,160,1,97,None,92
+2025-02-17,South,Modern Trade,Beverages,Juice 1L,110,0,192,None,66
+2025-02-17,South,Modern Trade,Snacks,Chips 60g,22,1,131,None,12
+2025-02-17,South,Modern Trade,Home Care,Detergent 1kg,140,0,83,None,86
+2025-02-17,South,Modern Trade,Personal Care,Shampoo 180ml,160,12,167,Price-off,92
+2025-02-17,South,E-commerce,Beverages,Juice 1L,110,3,223,None,66
+2025-02-17,South,E-commerce,Snacks,Chips 60g,22,1,103,None,12
+2025-02-17,South,E-commerce,Home Care,Detergent 1kg,140,16,198,Price-off,86
+2025-02-17,South,E-commerce,Personal Care,Shampoo 180ml,160,0,196,None,92
+2025-02-17,East,General Trade,Beverages,Juice 1L,110,2,221,None,66
+2025-02-17,East,General Trade,Snacks,Chips 60g,22,1,254,None,12
+2025-02-17,East,General Trade,Home Care,Detergent 1kg,140,10,289,Price-off,86
+2025-02-17,East,General Trade,Personal Care,Shampoo 180ml,160,11,105,Price-off,92
+2025-02-17,East,Modern Trade,Beverages,Juice 1L,110,0,195,None,66
+2025-02-17,East,Modern Trade,Snacks,Chips 60g,22,3,96,None,12
+2025-02-17,East,Modern Trade,Home Care,Detergent 1kg,140,3,234,None,86
+2025-02-17,East,Modern Trade,Personal Care,Shampoo 180ml,160,1,258,None,92
+2025-02-17,East,E-commerce,Beverages,Juice 1L,110,17,284,Price-off,66
+2025-02-17,East,E-commerce,Snacks,Chips 60g,22,19,178,Price-off,12
+2025-02-17,East,E-commerce,Home Care,Detergent 1kg,140,1,109,None,86
+2025-02-17,East,E-commerce,Personal Care,Shampoo 180ml,160,15,164,Price-off,92
+2025-02-24,West,General Trade,Beverages,Juice 1L,110,7,90,Price-off,66
+2025-02-24,West,General Trade,Snacks,Chips 60g,22,1,259,None,12
+2025-02-24,West,General Trade,Home Care,Detergent 1kg,140,3,192,None,86
+2025-02-24,West,General Trade,Personal Care,Shampoo 180ml,160,2,83,None,92
+2025-02-24,West,Modern Trade,Beverages,Juice 1L,110,3,198,None,66
+2025-02-24,West,Modern Trade,Snacks,Chips 60g,22,1,153,None,12
+2025-02-24,West,Modern Trade,Home Care,Detergent 1kg,140,2,85,None,86
+2025-02-24,West,Modern Trade,Personal Care,Shampoo 180ml,160,0,160,None,92
+2025-02-24,West,E-commerce,Beverages,Juice 1L,110,2,210,None,66
+2025-02-24,West,E-commerce,Snacks,Chips 60g,22,16,297,Price-off,12
+2025-02-24,West,E-commerce,Home Care,Detergent 1kg,140,3,229,None,86
+2025-02-24,West,E-commerce,Personal Care,Shampoo 180ml,160,4,177,None,92
+2025-02-24,North,General Trade,Beverages,Juice 1L,110,3,221,None,66
+2025-02-24,North,General Trade,Snacks,Chips 60g,22,15,149,Price-off,12
+2025-02-24,North,General Trade,Home Care,Detergent 1kg,140,15,261,Price-off,86
+2025-02-24,North,General Trade,Personal Care,Shampoo 180ml,160,3,170,None,92
+2025-02-24,North,Modern Trade,Beverages,Juice 1L,110,8,98,Price-off,66
+2025-02-24,North,Modern Trade,Snacks,Chips 60g,22,0,149,None,12
+2025-02-24,North,Modern Trade,Home Care,Detergent 1kg,140,5,214,None,86
+2025-02-24,North,Modern Trade,Personal Care,Shampoo 180ml,160,2,223,None,92
+2025-02-24,North,E-commerce,Beverages,Juice 1L,110,0,210,None,66
+2025-02-24,North,E-commerce,Snacks,Chips 60g,22,0,134,None,12
+2025-02-24,North,E-commerce,Home Care,Detergent 1kg,140,4,200,None,86
+2025-02-24,North,E-commerce,Personal Care,Shampoo 180ml,160,3,176,None,92
+2025-02-24,South,General Trade,Beverages,Juice 1L,110,12,254,Price-off,66
+2025-02-24,South,General Trade,Snacks,Chips 60g,22,1,120,None,12
+2025-02-24,South,General Trade,Home Care,Detergent 1kg,140,3,269,None,86
+2025-02-24,South,General Trade,Personal Care,Shampoo 180ml,160,2,91,None,92
+2025-02-24,South,Modern Trade,Beverages,Juice 1L,110,24,146,Price-off,66
+2025-02-24,South,Modern Trade,Snacks,Chips 60g,22,6,264,Price-off,12
+2025-02-24,South,Modern Trade,Home Care,Detergent 1kg,140,26,155,Price-off,86
+2025-02-24,South,Modern Trade,Personal Care,Shampoo 180ml,160,29,231,Price-off,92
+2025-02-24,South,E-commerce,Beverages,Juice 1L,110,2,185,None,66
+2025-02-24,South,E-commerce,Snacks,Chips 60g,22,4,268,None,12
+2025-02-24,South,E-commerce,Home Care,Detergent 1kg,140,19,189,Price-off,86
+2025-02-24,South,E-commerce,Personal Care,Shampoo 180ml,160,1,142,None,92
+2025-02-24,East,General Trade,Beverages,Juice 1L,110,7,120,Price-off,66
+2025-02-24,East,General Trade,Snacks,Chips 60g,22,16,208,Price-off,12
+2025-02-24,East,General Trade,Home Care,Detergent 1kg,140,2,210,None,86
+2025-02-24,East,General Trade,Personal Care,Shampoo 180ml,160,2,225,None,92
+2025-02-24,East,Modern Trade,Beverages,Juice 1L,110,0,141,None,66
+2025-02-24,East,Modern Trade,Snacks,Chips 60g,22,0,95,None,12
+2025-02-24,East,Modern Trade,Home Care,Detergent 1kg,140,8,152,Price-off,86
+2025-02-24,East,Modern Trade,Personal Care,Shampoo 180ml,160,21,289,Price-off,92
+2025-02-24,East,E-commerce,Beverages,Juice 1L,110,1,115,None,66
+2025-02-24,East,E-commerce,Snacks,Chips 60g,22,2,180,None,12
+2025-02-24,East,E-commerce,Home Care,Detergent 1kg,140,28,303,Price-off,86
+2025-02-24,East,E-commerce,Personal Care,Shampoo 180ml,160,29,316,Price-off,92
+2025-03-03,West,General Trade,Beverages,Juice 1L,110,3,206,None,66
+2025-03-03,West,General Trade,Snacks,Chips 60g,22,1,108,None,12
+2025-03-03,West,General Trade,Home Care,Detergent 1kg,140,7,282,Price-off,86
+2025-03-03,West,General Trade,Personal Care,Shampoo 180ml,160,16,307,Price-off,92
+2025-03-03,West,Modern Trade,Beverages,Juice 1L,110,4,99,None,66
+2025-03-03,West,Modern Trade,Snacks,Chips 60g,22,2,170,None,12
+2025-03-03,West,Modern Trade,Home Care,Detergent 1kg,140,1,165,None,86
+2025-03-03,West,Modern Trade,Personal Care,Shampoo 180ml,160,1,102,None,92
+2025-03-03,West,E-commerce,Beverages,Juice 1L,110,12,224,Price-off,66
+2025-03-03,West,E-commerce,Snacks,Chips 60g,22,3,143,None,12
+2025-03-03,West,E-commerce,Home Care,Detergent 1kg,140,3,258,None,86
+2025-03-03,West,E-commerce,Personal Care,Shampoo 180ml,160,1,84,None,92
+2025-03-03,North,General Trade,Beverages,Juice 1L,110,1,213,None,66
+2025-03-03,North,General Trade,Snacks,Chips 60g,22,1,109,None,12
+2025-03-03,North,General Trade,Home Care,Detergent 1kg,140,4,176,None,86
+2025-03-03,North,General Trade,Personal Care,Shampoo 180ml,160,6,245,Price-off,92
+2025-03-03,North,Modern Trade,Beverages,Juice 1L,110,1,231,None,66
+2025-03-03,North,Modern Trade,Snacks,Chips 60g,22,2,219,None,12
+2025-03-03,North,Modern Trade,Home Care,Detergent 1kg,140,3,205,None,86
+2025-03-03,North,Modern Trade,Personal Care,Shampoo 180ml,160,3,95,None,92
+2025-03-03,North,E-commerce,Beverages,Juice 1L,110,14,203,Price-off,66
+2025-03-03,North,E-commerce,Snacks,Chips 60g,22,11,257,Price-off,12
+2025-03-03,North,E-commerce,Home Care,Detergent 1kg,140,16,278,Price-off,86
+2025-03-03,North,E-commerce,Personal Care,Shampoo 180ml,160,2,236,None,92
+2025-03-03,South,General Trade,Beverages,Juice 1L,110,2,233,None,66
+2025-03-03,South,General Trade,Snacks,Chips 60g,22,1,82,None,12
+2025-03-03,South,General Trade,Home Care,Detergent 1kg,140,17,248,Price-off,86
+2025-03-03,South,General Trade,Personal Care,Shampoo 180ml,160,1,246,None,92
+2025-03-03,South,Modern Trade,Beverages,Juice 1L,110,1,209,None,66
+2025-03-03,South,Modern Trade,Snacks,Chips 60g,22,3,167,None,12
+2025-03-03,South,Modern Trade,Home Care,Detergent 1kg,140,1,94,None,86
+2025-03-03,South,Modern Trade,Personal Care,Shampoo 180ml,160,0,223,None,92
+2025-03-03,South,E-commerce,Beverages,Juice 1L,110,0,224,None,66
+2025-03-03,South,E-commerce,Snacks,Chips 60g,22,18,258,Price-off,12
+2025-03-03,South,E-commerce,Home Care,Detergent 1kg,140,17,102,Price-off,86
+2025-03-03,South,E-commerce,Personal Care,Shampoo 180ml,160,0,109,None,92
+2025-03-03,East,General Trade,Beverages,Juice 1L,110,20,204,Price-off,66
+2025-03-03,East,General Trade,Snacks,Chips 60g,22,8,112,Price-off,12
+2025-03-03,East,General Trade,Home Care,Detergent 1kg,140,3,264,None,86
+2025-03-03,East,General Trade,Personal Care,Shampoo 180ml,160,1,252,None,92
+2025-03-03,East,Modern Trade,Beverages,Juice 1L,110,11,243,Price-off,66
+2025-03-03,East,Modern Trade,Snacks,Chips 60g,22,4,119,None,12
+2025-03-03,East,Modern Trade,Home Care,Detergent 1kg,140,4,206,None,86
+2025-03-03,East,Modern Trade,Personal Care,Shampoo 180ml,160,2,112,None,92
+2025-03-03,East,E-commerce,Beverages,Juice 1L,110,2,248,None,66
+2025-03-03,East,E-commerce,Snacks,Chips 60g,22,18,175,Price-off,12
+2025-03-03,East,E-commerce,Home Care,Detergent 1kg,140,4,233,None,86
+2025-03-03,East,E-commerce,Personal Care,Shampoo 180ml,160,2,161,None,92
+2025-03-10,West,General Trade,Beverages,Juice 1L,110,3,188,None,66
+2025-03-10,West,General Trade,Snacks,Chips 60g,22,3,256,None,12
+2025-03-10,West,General Trade,Home Care,Detergent 1kg,140,2,199,None,86
+2025-03-10,West,General Trade,Personal Care,Shampoo 180ml,160,2,138,None,92
+2025-03-10,West,Modern Trade,Beverages,Juice 1L,110,4,221,None,66
+2025-03-10,West,Modern Trade,Snacks,Chips 60g,22,1,190,None,12
+2025-03-10,West,Modern Trade,Home Care,Detergent 1kg,140,1,178,None,86
+2025-03-10,West,Modern Trade,Personal Care,Shampoo 180ml,160,4,136,None,92
+2025-03-10,West,E-commerce,Beverages,Juice 1L,110,5,272,None,66
+2025-03-10,West,E-commerce,Snacks,Chips 60g,22,17,222,Price-off,12
+2025-03-10,West,E-commerce,Home Care,Detergent 1kg,140,2,155,None,86
+2025-03-10,West,E-commerce,Personal Care,Shampoo 180ml,160,3,267,None,92
+2025-03-10,North,General Trade,Beverages,Juice 1L,110,30,324,Price-off,66
+2025-03-10,North,General Trade,Snacks,Chips 60g,22,3,225,None,12
+2025-03-10,North,General Trade,Home Care,Detergent 1kg,140,13,239,Price-off,86
+2025-03-10,North,General Trade,Personal Care,Shampoo 180ml,160,0,228,None,92
+2025-03-10,North,Modern Trade,Beverages,Juice 1L,110,4,132,None,66
+2025-03-10,North,Modern Trade,Snacks,Chips 60g,22,1,194,None,12
+2025-03-10,North,Modern Trade,Home Care,Detergent 1kg,140,3,140,None,86
+2025-03-10,North,Modern Trade,Personal Care,Shampoo 180ml,160,2,109,None,92
+2025-03-10,North,E-commerce,Beverages,Juice 1L,110,2,241,None,66
+2025-03-10,North,E-commerce,Snacks,Chips 60g,22,26,285,Price-off,12
+2025-03-10,North,E-commerce,Home Care,Detergent 1kg,140,1,135,None,86
+2025-03-10,North,E-commerce,Personal Care,Shampoo 180ml,160,3,224,None,92
+2025-03-10,South,General Trade,Beverages,Juice 1L,110,23,268,Price-off,66
+2025-03-10,South,General Trade,Snacks,Chips 60g,22,3,130,None,12
+2025-03-10,South,General Trade,Home Care,Detergent 1kg,140,3,194,None,86
+2025-03-10,South,General Trade,Personal Care,Shampoo 180ml,160,0,133,None,92
+2025-03-10,South,Modern Trade,Beverages,Juice 1L,110,3,261,None,66
+2025-03-10,South,Modern Trade,Snacks,Chips 60g,22,2,121,None,12
+2025-03-10,South,Modern Trade,Home Care,Detergent 1kg,140,2,105,None,86
+2025-03-10,South,Modern Trade,Personal Care,Shampoo 180ml,160,1,214,None,92
+2025-03-10,South,E-commerce,Beverages,Juice 1L,110,3,104,None,66
+2025-03-10,South,E-commerce,Snacks,Chips 60g,22,0,138,None,12
+2025-03-10,South,E-commerce,Home Care,Detergent 1kg,140,2,196,None,86
+2025-03-10,South,E-commerce,Personal Care,Shampoo 180ml,160,9,121,Price-off,92
+2025-03-10,East,General Trade,Beverages,Juice 1L,110,0,111,None,66
+2025-03-10,East,General Trade,Snacks,Chips 60g,22,1,101,None,12
+2025-03-10,East,General Trade,Home Care,Detergent 1kg,140,3,174,None,86
+2025-03-10,East,General Trade,Personal Care,Shampoo 180ml,160,23,221,Price-off,92
+2025-03-10,East,Modern Trade,Beverages,Juice 1L,110,27,280,Price-off,66
+2025-03-10,East,Modern Trade,Snacks,Chips 60g,22,2,140,None,12
+2025-03-10,East,Modern Trade,Home Care,Detergent 1kg,140,26,191,Price-off,86
+2025-03-10,East,Modern Trade,Personal Care,Shampoo 180ml,160,3,251,None,92
+2025-03-10,East,E-commerce,Beverages,Juice 1L,110,3,105,None,66
+2025-03-10,East,E-commerce,Snacks,Chips 60g,22,10,210,Price-off,12
+2025-03-10,East,E-commerce,Home Care,Detergent 1kg,140,25,123,Price-off,86
+2025-03-10,East,E-commerce,Personal Care,Shampoo 180ml,160,2,217,None,92
+2025-03-17,West,General Trade,Beverages,Juice 1L,110,3,159,None,66
+2025-03-17,West,General Trade,Snacks,Chips 60g,22,1,156,None,12
+2025-03-17,West,General Trade,Home Care,Detergent 1kg,140,11,159,Price-off,86
+2025-03-17,West,General Trade,Personal Care,Shampoo 180ml,160,1,231,None,92
+2025-03-17,West,Modern Trade,Beverages,Juice 1L,110,29,247,Price-off,66
+2025-03-17,West,Modern Trade,Snacks,Chips 60g,22,1,231,None,12
+2025-03-17,West,Modern Trade,Home Care,Detergent 1kg,140,3,135,None,86
+2025-03-17,West,Modern Trade,Personal Care,Shampoo 180ml,160,3,106,None,92
+2025-03-17,West,E-commerce,Beverages,Juice 1L,110,2,133,None,66
+2025-03-17,West,E-commerce,Snacks,Chips 60g,22,1,190,None,12
+2025-03-17,West,E-commerce,Home Care,Detergent 1kg,140,4,218,None,86
+2025-03-17,West,E-commerce,Personal Care,Shampoo 180ml,160,3,219,None,92
+2025-03-17,North,General Trade,Beverages,Juice 1L,110,4,266,None,66
+2025-03-17,North,General Trade,Snacks,Chips 60g,22,29,306,Price-off,12
+2025-03-17,North,General Trade,Home Care,Detergent 1kg,140,1,212,None,86
+2025-03-17,North,General Trade,Personal Care,Shampoo 180ml,160,4,163,None,92
+2025-03-17,North,Modern Trade,Beverages,Juice 1L,110,19,182,Price-off,66
+2025-03-17,North,Modern Trade,Snacks,Chips 60g,22,2,238,None,12
+2025-03-17,North,Modern Trade,Home Care,Detergent 1kg,140,1,233,None,86
+2025-03-17,North,Modern Trade,Personal Care,Shampoo 180ml,160,4,232,None,92
+2025-03-17,North,E-commerce,Beverages,Juice 1L,110,7,200,Price-off,66
+2025-03-17,North,E-commerce,Snacks,Chips 60g,22,2,166,None,12
+2025-03-17,North,E-commerce,Home Care,Detergent 1kg,140,13,128,Price-off,86
+2025-03-17,North,E-commerce,Personal Care,Shampoo 180ml,160,20,265,Price-off,92
+2025-03-17,South,General Trade,Beverages,Juice 1L,110,0,92,None,66
+2025-03-17,South,General Trade,Snacks,Chips 60g,22,19,177,Price-off,12
+2025-03-17,South,General Trade,Home Care,Detergent 1kg,140,25,104,Price-off,86
+2025-03-17,South,General Trade,Personal Care,Shampoo 180ml,160,2,262,None,92
+2025-03-17,South,Modern Trade,Beverages,Juice 1L,110,8,217,Price-off,66
+2025-03-17,South,Modern Trade,Snacks,Chips 60g,22,3,175,None,12
+2025-03-17,South,Modern Trade,Home Care,Detergent 1kg,140,19,268,Price-off,86
+2025-03-17,South,Modern Trade,Personal Care,Shampoo 180ml,160,14,217,Price-off,92
+2025-03-17,South,E-commerce,Beverages,Juice 1L,110,9,128,Price-off,66
+2025-03-17,South,E-commerce,Snacks,Chips 60g,22,1,236,None,12
+2025-03-17,South,E-commerce,Home Care,Detergent 1kg,140,6,195,Price-off,86
+2025-03-17,South,E-commerce,Personal Care,Shampoo 180ml,160,13,111,Price-off,92
+2025-03-17,East,General Trade,Beverages,Juice 1L,110,2,124,None,66
+2025-03-17,East,General Trade,Snacks,Chips 60g,22,4,201,None,12
+2025-03-17,East,General Trade,Home Care,Detergent 1kg,140,2,170,None,86
+2025-03-17,East,General Trade,Personal Care,Shampoo 180ml,160,1,145,None,92
+2025-03-17,East,Modern Trade,Beverages,Juice 1L,110,12,131,Price-off,66
+2025-03-17,East,Modern Trade,Snacks,Chips 60g,22,23,319,Price-off,12
+2025-03-17,East,Modern Trade,Home Care,Detergent 1kg,140,2,150,None,86
+2025-03-17,East,Modern Trade,Personal Care,Shampoo 180ml,160,4,142,None,92
+2025-03-17,East,E-commerce,Beverages,Juice 1L,110,3,238,None,66
+2025-03-17,East,E-commerce,Snacks,Chips 60g,22,30,265,Price-off,12
+2025-03-17,East,E-commerce,Home Care,Detergent 1kg,140,21,320,Price-off,86
+2025-03-17,East,E-commerce,Personal Care,Shampoo 180ml,160,8,173,Price-off,92
+2025-03-24,West,General Trade,Beverages,Juice 1L,110,10,262,Price-off,66
+2025-03-24,West,General Trade,Snacks,Chips 60g,22,3,191,None,12
+2025-03-24,West,General Trade,Home Care,Detergent 1kg,140,26,214,Price-off,86
+2025-03-24,West,General Trade,Personal Care,Shampoo 180ml,160,3,143,None,92
+2025-03-24,West,Modern Trade,Beverages,Juice 1L,110,1,81,None,66
+2025-03-24,West,Modern Trade,Snacks,Chips 60g,22,1,201,None,12
+2025-03-24,West,Modern Trade,Home Care,Detergent 1kg,140,1,216,None,86
+2025-03-24,West,Modern Trade,Personal Care,Shampoo 180ml,160,7,263,Price-off,92
+2025-03-24,West,E-commerce,Beverages,Juice 1L,110,3,93,None,66
+2025-03-24,West,E-commerce,Snacks,Chips 60g,22,2,175,None,12
+2025-03-24,West,E-commerce,Home Care,Detergent 1kg,140,3,114,None,86
+2025-03-24,West,E-commerce,Personal Care,Shampoo 180ml,160,11,100,Price-off,92
+2025-03-24,North,General Trade,Beverages,Juice 1L,110,18,221,Price-off,66
+2025-03-24,North,General Trade,Snacks,Chips 60g,22,1,147,None,12
+2025-03-24,North,General Trade,Home Care,Detergent 1kg,140,1,178,None,86
+2025-03-24,North,General Trade,Personal Care,Shampoo 180ml,160,2,215,None,92
+2025-03-24,North,Modern Trade,Beverages,Juice 1L,110,1,110,None,66
+2025-03-24,North,Modern Trade,Snacks,Chips 60g,22,3,238,None,12
+2025-03-24,North,Modern Trade,Home Care,Detergent 1kg,140,0,152,None,86
+2025-03-24,North,Modern Trade,Personal Care,Shampoo 180ml,160,14,271,Price-off,92
+2025-03-24,North,E-commerce,Beverages,Juice 1L,110,11,251,Price-off,66
+2025-03-24,North,E-commerce,Snacks,Chips 60g,22,20,178,Price-off,12
+2025-03-24,North,E-commerce,Home Care,Detergent 1kg,140,3,112,None,86
+2025-03-24,North,E-commerce,Personal Care,Shampoo 180ml,160,0,175,None,92
+2025-03-24,South,General Trade,Beverages,Juice 1L,110,15,163,Price-off,66
+2025-03-24,South,General Trade,Snacks,Chips 60g,22,22,250,Price-off,12
+2025-03-24,South,General Trade,Home Care,Detergent 1kg,140,17,182,Price-off,86
+2025-03-24,South,General Trade,Personal Care,Shampoo 180ml,160,2,150,None,92
+2025-03-24,South,Modern Trade,Beverages,Juice 1L,110,30,179,Price-off,66
+2025-03-24,South,Modern Trade,Snacks,Chips 60g,22,7,192,Price-off,12
+2025-03-24,South,Modern Trade,Home Care,Detergent 1kg,140,12,199,Price-off,86
+2025-03-24,South,Modern Trade,Personal Care,Shampoo 180ml,160,4,270,None,92
+2025-03-24,South,E-commerce,Beverages,Juice 1L,110,0,190,None,66
+2025-03-24,South,E-commerce,Snacks,Chips 60g,22,17,253,Price-off,12
+2025-03-24,South,E-commerce,Home Care,Detergent 1kg,140,14,226,Price-off,86
+2025-03-24,South,E-commerce,Personal Care,Shampoo 180ml,160,8,273,Price-off,92
+2025-03-24,East,General Trade,Beverages,Juice 1L,110,3,232,None,66
+2025-03-24,East,General Trade,Snacks,Chips 60g,22,24,243,Price-off,12
+2025-03-24,East,General Trade,Home Care,Detergent 1kg,140,24,114,Price-off,86
+2025-03-24,East,General Trade,Personal Care,Shampoo 180ml,160,15,246,Price-off,92
+2025-03-24,East,Modern Trade,Beverages,Juice 1L,110,25,303,Price-off,66
+2025-03-24,East,Modern Trade,Snacks,Chips 60g,22,23,144,Price-off,12
+2025-03-24,East,Modern Trade,Home Care,Detergent 1kg,140,0,109,None,86
+2025-03-24,East,Modern Trade,Personal Care,Shampoo 180ml,160,3,172,None,92
+2025-03-24,East,E-commerce,Beverages,Juice 1L,110,0,212,None,66
+2025-03-24,East,E-commerce,Snacks,Chips 60g,22,1,174,None,12
+2025-03-24,East,E-commerce,Home Care,Detergent 1kg,140,7,155,Price-off,86
+2025-03-24,East,E-commerce,Personal Care,Shampoo 180ml,160,21,264,Price-off,92
+2025-03-31,West,General Trade,Beverages,Juice 1L,110,0,151,None,66
+2025-03-31,West,General Trade,Snacks,Chips 60g,22,3,154,None,12
+2025-03-31,West,General Trade,Home Care,Detergent 1kg,140,28,156,Price-off,86
+2025-03-31,West,General Trade,Personal Care,Shampoo 180ml,160,26,111,Price-off,92
+2025-03-31,West,Modern Trade,Beverages,Juice 1L,110,16,210,Price-off,66
+2025-03-31,West,Modern Trade,Snacks,Chips 60g,22,3,104,None,12
+2025-03-31,West,Modern Trade,Home Care,Detergent 1kg,140,4,135,None,86
+2025-03-31,West,Modern Trade,Personal Care,Shampoo 180ml,160,1,172,None,92
+2025-03-31,West,E-commerce,Beverages,Juice 1L,110,9,212,Price-off,66
+2025-03-31,West,E-commerce,Snacks,Chips 60g,22,3,219,None,12
+2025-03-31,West,E-commerce,Home Care,Detergent 1kg,140,3,97,None,86
+2025-03-31,West,E-commerce,Personal Care,Shampoo 180ml,160,22,282,Price-off,92
+2025-03-31,North,General Trade,Beverages,Juice 1L,110,3,247,None,66
+2025-03-31,North,General Trade,Snacks,Chips 60g,22,19,269,Price-off,12
+2025-03-31,North,General Trade,Home Care,Detergent 1kg,140,3,117,None,86
+2025-03-31,North,General Trade,Personal Care,Shampoo 180ml,160,25,236,Price-off,92
+2025-03-31,North,Modern Trade,Beverages,Juice 1L,110,2,134,None,66
+2025-03-31,North,Modern Trade,Snacks,Chips 60g,22,3,200,None,12
+2025-03-31,North,Modern Trade,Home Care,Detergent 1kg,140,2,160,None,86
+2025-03-31,North,Modern Trade,Personal Care,Shampoo 180ml,160,9,253,Price-off,92
+2025-03-31,North,E-commerce,Beverages,Juice 1L,110,0,203,None,66
+2025-03-31,North,E-commerce,Snacks,Chips 60g,22,2,98,None,12
+2025-03-31,North,E-commerce,Home Care,Detergent 1kg,140,8,218,Price-off,86
+2025-03-31,North,E-commerce,Personal Care,Shampoo 180ml,160,26,261,Price-off,92
+2025-03-31,South,General Trade,Beverages,Juice 1L,110,0,202,None,66
+2025-03-31,South,General Trade,Snacks,Chips 60g,22,3,170,None,12
+2025-03-31,South,General Trade,Home Care,Detergent 1kg,140,6,229,Price-off,86
+2025-03-31,South,General Trade,Personal Care,Shampoo 180ml,160,24,137,Price-off,92
+2025-03-31,South,Modern Trade,Beverages,Juice 1L,110,1,242,None,66
+2025-03-31,South,Modern Trade,Snacks,Chips 60g,22,16,234,Price-off,12
+2025-03-31,South,Modern Trade,Home Care,Detergent 1kg,140,2,155,None,86
+2025-03-31,South,Modern Trade,Personal Care,Shampoo 180ml,160,2,167,None,92
+2025-03-31,South,E-commerce,Beverages,Juice 1L,110,4,195,None,66
+2025-03-31,South,E-commerce,Snacks,Chips 60g,22,29,271,Price-off,12
+2025-03-31,South,E-commerce,Home Care,Detergent 1kg,140,5,137,None,86
+2025-03-31,South,E-commerce,Personal Care,Shampoo 180ml,160,13,210,Price-off,92
+2025-03-31,East,General Trade,Beverages,Juice 1L,110,3,99,None,66
+2025-03-31,East,General Trade,Snacks,Chips 60g,22,25,313,Price-off,12
+2025-03-31,East,General Trade,Home Care,Detergent 1kg,140,4,175,None,86
+2025-03-31,East,General Trade,Personal Care,Shampoo 180ml,160,21,300,Price-off,92
+2025-03-31,East,Modern Trade,Beverages,Juice 1L,110,4,100,None,66
+2025-03-31,East,Modern Trade,Snacks,Chips 60g,22,9,250,Price-off,12
+2025-03-31,East,Modern Trade,Home Care,Detergent 1kg,140,3,111,None,86
+2025-03-31,East,Modern Trade,Personal Care,Shampoo 180ml,160,4,264,None,92
+2025-03-31,East,E-commerce,Beverages,Juice 1L,110,2,83,None,66
+2025-03-31,East,E-commerce,Snacks,Chips 60g,22,3,267,None,12
+2025-03-31,East,E-commerce,Home Care,Detergent 1kg,140,21,323,Price-off,86
+2025-03-31,East,E-commerce,Personal Care,Shampoo 180ml,160,2,248,None,92
+2025-04-07,West,General Trade,Beverages,Juice 1L,110,24,127,Price-off,66
+2025-04-07,West,General Trade,Snacks,Chips 60g,22,17,267,Price-off,12
+2025-04-07,West,General Trade,Home Care,Detergent 1kg,140,30,323,Price-off,86
+2025-04-07,West,General Trade,Personal Care,Shampoo 180ml,160,1,111,None,92
+2025-04-07,West,Modern Trade,Beverages,Juice 1L,110,11,229,Price-off,66
+2025-04-07,West,Modern Trade,Snacks,Chips 60g,22,0,221,None,12
+2025-04-07,West,Modern Trade,Home Care,Detergent 1kg,140,3,241,None,86
+2025-04-07,West,Modern Trade,Personal Care,Shampoo 180ml,160,13,297,Price-off,92
+2025-04-07,West,E-commerce,Beverages,Juice 1L,110,0,232,None,66
+2025-04-07,West,E-commerce,Snacks,Chips 60g,22,2,96,None,12
+2025-04-07,West,E-commerce,Home Care,Detergent 1kg,140,2,106,None,86
+2025-04-07,West,E-commerce,Personal Care,Shampoo 180ml,160,1,160,None,92
+2025-04-07,North,General Trade,Beverages,Juice 1L,110,2,186,None,66
+2025-04-07,North,General Trade,Snacks,Chips 60g,22,4,245,None,12
+2025-04-07,North,General Trade,Home Care,Detergent 1kg,140,24,114,Price-off,86
+2025-04-07,North,General Trade,Personal Care,Shampoo 180ml,160,1,92,None,92
+2025-04-07,North,Modern Trade,Beverages,Juice 1L,110,4,86,None,66
+2025-04-07,North,Modern Trade,Snacks,Chips 60g,22,7,89,Price-off,12
+2025-04-07,North,Modern Trade,Home Care,Detergent 1kg,140,18,291,Price-off,86
+2025-04-07,North,Modern Trade,Personal Care,Shampoo 180ml,160,2,159,None,92
+2025-04-07,North,E-commerce,Beverages,Juice 1L,110,7,164,Price-off,66
+2025-04-07,North,E-commerce,Snacks,Chips 60g,22,13,210,Price-off,12
+2025-04-07,North,E-commerce,Home Care,Detergent 1kg,140,2,112,None,86
+2025-04-07,North,E-commerce,Personal Care,Shampoo 180ml,160,0,91,None,92
+2025-04-07,South,General Trade,Beverages,Juice 1L,110,23,292,Price-off,66
+2025-04-07,South,General Trade,Snacks,Chips 60g,22,21,142,Price-off,12
+2025-04-07,South,General Trade,Home Care,Detergent 1kg,140,4,235,None,86
+2025-04-07,South,General Trade,Personal Care,Shampoo 180ml,160,15,255,Price-off,92
+2025-04-07,South,Modern Trade,Beverages,Juice 1L,110,2,242,None,66
+2025-04-07,South,Modern Trade,Snacks,Chips 60g,22,4,125,None,12
+2025-04-07,South,Modern Trade,Home Care,Detergent 1kg,140,3,113,None,86
+2025-04-07,South,Modern Trade,Personal Care,Shampoo 180ml,160,26,108,Price-off,92
+2025-04-07,South,E-commerce,Beverages,Juice 1L,110,8,258,Price-off,66
+2025-04-07,South,E-commerce,Snacks,Chips 60g,22,13,265,Price-off,12
+2025-04-07,South,E-commerce,Home Care,Detergent 1kg,140,4,268,None,86
+2025-04-07,South,E-commerce,Personal Care,Shampoo 180ml,160,4,119,None,92
+2025-04-07,East,General Trade,Beverages,Juice 1L,110,8,117,Price-off,66
+2025-04-07,East,General Trade,Snacks,Chips 60g,22,3,134,None,12
+2025-04-07,East,General Trade,Home Care,Detergent 1kg,140,25,237,Price-off,86
+2025-04-07,East,General Trade,Personal Care,Shampoo 180ml,160,22,261,Price-off,92
+2025-04-07,East,Modern Trade,Beverages,Juice 1L,110,2,216,None,66
+2025-04-07,East,Modern Trade,Snacks,Chips 60g,22,29,194,Price-off,12
+2025-04-07,East,Modern Trade,Home Care,Detergent 1kg,140,9,286,Price-off,86
+2025-04-07,East,Modern Trade,Personal Care,Shampoo 180ml,160,3,130,None,92
+2025-04-07,East,E-commerce,Beverages,Juice 1L,110,2,111,None,66
+2025-04-07,East,E-commerce,Snacks,Chips 60g,22,25,248,Price-off,12
+2025-04-07,East,E-commerce,Home Care,Detergent 1kg,140,16,285,Price-off,86
+2025-04-07,East,E-commerce,Personal Care,Shampoo 180ml,160,10,273,Price-off,92
+2025-04-14,West,General Trade,Beverages,Juice 1L,110,20,210,Price-off,66
+2025-04-14,West,General Trade,Snacks,Chips 60g,22,1,237,None,12
+2025-04-14,West,General Trade,Home Care,Detergent 1kg,140,14,146,Price-off,86
+2025-04-14,West,General Trade,Personal Care,Shampoo 180ml,160,0,182,None,92
+2025-04-14,West,Modern Trade,Beverages,Juice 1L,110,3,219,None,66
+2025-04-14,West,Modern Trade,Snacks,Chips 60g,22,2,246,None,12
+2025-04-14,West,Modern Trade,Home Care,Detergent 1kg,140,3,153,None,86
+2025-04-14,West,Modern Trade,Personal Care,Shampoo 180ml,160,2,114,None,92
+2025-04-14,West,E-commerce,Beverages,Juice 1L,110,24,104,Price-off,66
+2025-04-14,West,E-commerce,Snacks,Chips 60g,22,3,227,None,12
+2025-04-14,West,E-commerce,Home Care,Detergent 1kg,140,0,202,None,86
+2025-04-14,West,E-commerce,Personal Care,Shampoo 180ml,160,3,196,None,92
+2025-04-14,North,General Trade,Beverages,Juice 1L,110,0,174,None,66
+2025-04-14,North,General Trade,Snacks,Chips 60g,22,9,265,Price-off,12
+2025-04-14,North,General Trade,Home Care,Detergent 1kg,140,2,109,None,86
+2025-04-14,North,General Trade,Personal Care,Shampoo 180ml,160,2,113,None,92
+2025-04-14,North,Modern Trade,Beverages,Juice 1L,110,2,258,None,66
+2025-04-14,North,Modern Trade,Snacks,Chips 60g,22,2,180,None,12
+2025-04-14,North,Modern Trade,Home Care,Detergent 1kg,140,2,206,None,86
+2025-04-14,North,Modern Trade,Personal Care,Shampoo 180ml,160,3,103,None,92
+2025-04-14,North,E-commerce,Beverages,Juice 1L,110,1,222,None,66
+2025-04-14,North,E-commerce,Snacks,Chips 60g,22,4,86,None,12
+2025-04-14,North,E-commerce,Home Care,Detergent 1kg,140,25,222,Price-off,86
+2025-04-14,North,E-commerce,Personal Care,Shampoo 180ml,160,19,230,Price-off,92
+2025-04-14,South,General Trade,Beverages,Juice 1L,110,27,296,Price-off,66
+2025-04-14,South,General Trade,Snacks,Chips 60g,22,0,134,None,12
+2025-04-14,South,General Trade,Home Care,Detergent 1kg,140,2,162,None,86
+2025-04-14,South,General Trade,Personal Care,Shampoo 180ml,160,19,103,Price-off,92
+2025-04-14,South,Modern Trade,Beverages,Juice 1L,110,1,238,None,66
+2025-04-14,South,Modern Trade,Snacks,Chips 60g,22,3,233,None,12
+2025-04-14,South,Modern Trade,Home Care,Detergent 1kg,140,18,250,Price-off,86
+2025-04-14,South,Modern Trade,Personal Care,Shampoo 180ml,160,1,202,None,92
+2025-04-14,South,E-commerce,Beverages,Juice 1L,110,29,220,Price-off,66
+2025-04-14,South,E-commerce,Snacks,Chips 60g,22,11,253,Price-off,12
+2025-04-14,South,E-commerce,Home Care,Detergent 1kg,140,1,179,None,86
+2025-04-14,South,E-commerce,Personal Care,Shampoo 180ml,160,4,270,None,92
+2025-04-14,East,General Trade,Beverages,Juice 1L,110,4,213,None,66
+2025-04-14,East,General Trade,Snacks,Chips 60g,22,0,176,None,12
+2025-04-14,East,General Trade,Home Care,Detergent 1kg,140,1,246,None,86
+2025-04-14,East,General Trade,Personal Care,Shampoo 180ml,160,5,111,None,92
+2025-04-14,East,Modern Trade,Beverages,Juice 1L,110,3,247,None,66
+2025-04-14,East,Modern Trade,Snacks,Chips 60g,22,25,138,Price-off,12
+2025-04-14,East,Modern Trade,Home Care,Detergent 1kg,140,1,239,None,86
+2025-04-14,East,Modern Trade,Personal Care,Shampoo 180ml,160,15,187,Price-off,92
+2025-04-14,East,E-commerce,Beverages,Juice 1L,110,29,308,Price-off,66
+2025-04-14,East,E-commerce,Snacks,Chips 60g,22,3,234,None,12
+2025-04-14,East,E-commerce,Home Care,Detergent 1kg,140,2,186,None,86
+2025-04-14,East,E-commerce,Personal Care,Shampoo 180ml,160,4,256,None,92
+2025-04-21,West,General Trade,Beverages,Juice 1L,110,8,153,Price-off,66
+2025-04-21,West,General Trade,Snacks,Chips 60g,22,0,224,None,12
+2025-04-21,West,General Trade,Home Care,Detergent 1kg,140,2,241,None,86
+2025-04-21,West,General Trade,Personal Care,Shampoo 180ml,160,8,125,Price-off,92
+2025-04-21,West,Modern Trade,Beverages,Juice 1L,110,3,190,None,66
+2025-04-21,West,Modern Trade,Snacks,Chips 60g,22,0,142,None,12
+2025-04-21,West,Modern Trade,Home Care,Detergent 1kg,140,27,112,Price-off,86
+2025-04-21,West,Modern Trade,Personal Care,Shampoo 180ml,160,2,120,None,92
+2025-04-21,West,E-commerce,Beverages,Juice 1L,110,2,191,None,66
+2025-04-21,West,E-commerce,Snacks,Chips 60g,22,1,181,None,12
+2025-04-21,West,E-commerce,Home Care,Detergent 1kg,140,2,90,None,86
+2025-04-21,West,E-commerce,Personal Care,Shampoo 180ml,160,20,251,Price-off,92
+2025-04-21,North,General Trade,Beverages,Juice 1L,110,2,215,None,66
+2025-04-21,North,General Trade,Snacks,Chips 60g,22,0,202,None,12
+2025-04-21,North,General Trade,Home Care,Detergent 1kg,140,4,173,None,86
+2025-04-21,North,General Trade,Personal Care,Shampoo 180ml,160,23,160,Price-off,92
+2025-04-21,North,Modern Trade,Beverages,Juice 1L,110,2,250,None,66
+2025-04-21,North,Modern Trade,Snacks,Chips 60g,22,3,188,None,12
+2025-04-21,North,Modern Trade,Home Care,Detergent 1kg,140,3,245,None,86
+2025-04-21,North,Modern Trade,Personal Care,Shampoo 180ml,160,3,212,None,92
+2025-04-21,North,E-commerce,Beverages,Juice 1L,110,9,127,Price-off,66
+2025-04-21,North,E-commerce,Snacks,Chips 60g,22,28,115,Price-off,12
+2025-04-21,North,E-commerce,Home Care,Detergent 1kg,140,7,130,Price-off,86
+2025-04-21,North,E-commerce,Personal Care,Shampoo 180ml,160,5,204,None,92
+2025-04-21,South,General Trade,Beverages,Juice 1L,110,2,225,None,66
+2025-04-21,South,General Trade,Snacks,Chips 60g,22,22,215,Price-off,12
+2025-04-21,South,General Trade,Home Care,Detergent 1kg,140,26,324,Price-off,86
+2025-04-21,South,General Trade,Personal Care,Shampoo 180ml,160,0,204,None,92
+2025-04-21,South,Modern Trade,Beverages,Juice 1L,110,29,225,Price-off,66
+2025-04-21,South,Modern Trade,Snacks,Chips 60g,22,3,121,None,12
+2025-04-21,South,Modern Trade,Home Care,Detergent 1kg,140,3,133,None,86
+2025-04-21,South,Modern Trade,Personal Care,Shampoo 180ml,160,15,105,Price-off,92
+2025-04-21,South,E-commerce,Beverages,Juice 1L,110,2,179,None,66
+2025-04-21,South,E-commerce,Snacks,Chips 60g,22,3,212,None,12
+2025-04-21,South,E-commerce,Home Care,Detergent 1kg,140,2,154,None,86
+2025-04-21,South,E-commerce,Personal Care,Shampoo 180ml,160,4,212,None,92
+2025-04-21,East,General Trade,Beverages,Juice 1L,110,10,268,Price-off,66
+2025-04-21,East,General Trade,Snacks,Chips 60g,22,1,177,None,12
+2025-04-21,East,General Trade,Home Care,Detergent 1kg,140,21,147,Price-off,86
+2025-04-21,East,General Trade,Personal Care,Shampoo 180ml,160,3,239,None,92
+2025-04-21,East,Modern Trade,Beverages,Juice 1L,110,23,269,Price-off,66
+2025-04-21,East,Modern Trade,Snacks,Chips 60g,22,1,150,None,12
+2025-04-21,East,Modern Trade,Home Care,Detergent 1kg,140,19,283,Price-off,86
+2025-04-21,East,Modern Trade,Personal Care,Shampoo 180ml,160,1,204,None,92
+2025-04-21,East,E-commerce,Beverages,Juice 1L,110,2,191,None,66
+2025-04-21,East,E-commerce,Snacks,Chips 60g,22,1,244,None,12
+2025-04-21,East,E-commerce,Home Care,Detergent 1kg,140,23,193,Price-off,86
+2025-04-21,East,E-commerce,Personal Care,Shampoo 180ml,160,3,244,None,92
+2025-04-28,West,General Trade,Beverages,Juice 1L,110,28,206,Price-off,66
+2025-04-28,West,General Trade,Snacks,Chips 60g,22,12,98,Price-off,12
+2025-04-28,West,General Trade,Home Care,Detergent 1kg,140,3,144,None,86
+2025-04-28,West,General Trade,Personal Care,Shampoo 180ml,160,4,215,None,92
+2025-04-28,West,Modern Trade,Beverages,Juice 1L,110,0,172,None,66
+2025-04-28,West,Modern Trade,Snacks,Chips 60g,22,3,238,None,12
+2025-04-28,West,Modern Trade,Home Care,Detergent 1kg,140,3,176,None,86
+2025-04-28,West,Modern Trade,Personal Care,Shampoo 180ml,160,6,102,Price-off,92
+2025-04-28,West,E-commerce,Beverages,Juice 1L,110,4,103,None,66
+2025-04-28,West,E-commerce,Snacks,Chips 60g,22,1,206,None,12
+2025-04-28,West,E-commerce,Home Care,Detergent 1kg,140,2,239,None,86
+2025-04-28,West,E-commerce,Personal Care,Shampoo 180ml,160,9,153,Price-off,92
+2025-04-28,North,General Trade,Beverages,Juice 1L,110,30,113,Price-off,66
+2025-04-28,North,General Trade,Snacks,Chips 60g,22,10,222,Price-off,12
+2025-04-28,North,General Trade,Home Care,Detergent 1kg,140,3,139,None,86
+2025-04-28,North,General Trade,Personal Care,Shampoo 180ml,160,1,200,None,92
+2025-04-28,North,Modern Trade,Beverages,Juice 1L,110,2,202,None,66
+2025-04-28,North,Modern Trade,Snacks,Chips 60g,22,5,161,None,12
+2025-04-28,North,Modern Trade,Home Care,Detergent 1kg,140,30,124,Price-off,86
+2025-04-28,North,Modern Trade,Personal Care,Shampoo 180ml,160,3,243,None,92
+2025-04-28,North,E-commerce,Beverages,Juice 1L,110,11,170,Price-off,66
+2025-04-28,North,E-commerce,Snacks,Chips 60g,22,30,277,Price-off,12
+2025-04-28,North,E-commerce,Home Care,Detergent 1kg,140,1,233,None,86
+2025-04-28,North,E-commerce,Personal Care,Shampoo 180ml,160,16,219,Price-off,92
+2025-04-28,South,General Trade,Beverages,Juice 1L,110,21,302,Price-off,66
+2025-04-28,South,General Trade,Snacks,Chips 60g,22,3,215,None,12
+2025-04-28,South,General Trade,Home Care,Detergent 1kg,140,29,179,Price-off,86
+2025-04-28,South,General Trade,Personal Care,Shampoo 180ml,160,2,262,None,92
+2025-04-28,South,Modern Trade,Beverages,Juice 1L,110,10,122,Price-off,66
+2025-04-28,South,Modern Trade,Snacks,Chips 60g,22,5,179,None,12
+2025-04-28,South,Modern Trade,Home Care,Detergent 1kg,140,3,245,None,86
+2025-04-28,South,Modern Trade,Personal Care,Shampoo 180ml,160,2,257,None,92
+2025-04-28,South,E-commerce,Beverages,Juice 1L,110,2,104,None,66
+2025-04-28,South,E-commerce,Snacks,Chips 60g,22,2,122,None,12
+2025-04-28,South,E-commerce,Home Care,Detergent 1kg,140,23,316,Price-off,86
+2025-04-28,South,E-commerce,Personal Care,Shampoo 180ml,160,1,87,None,92
+2025-04-28,East,General Trade,Beverages,Juice 1L,110,0,121,None,66
+2025-04-28,East,General Trade,Snacks,Chips 60g,22,9,140,Price-off,12
+2025-04-28,East,General Trade,Home Care,Detergent 1kg,140,19,237,Price-off,86
+2025-04-28,East,General Trade,Personal Care,Shampoo 180ml,160,16,249,Price-off,92
+2025-04-28,East,Modern Trade,Beverages,Juice 1L,110,2,145,None,66
+2025-04-28,East,Modern Trade,Snacks,Chips 60g,22,3,120,None,12
+2025-04-28,East,Modern Trade,Home Care,Detergent 1kg,140,0,99,None,86
+2025-04-28,East,Modern Trade,Personal Care,Shampoo 180ml,160,3,236,None,92
+2025-04-28,East,E-commerce,Beverages,Juice 1L,110,0,221,None,66
+2025-04-28,East,E-commerce,Snacks,Chips 60g,22,1,111,None,12
+2025-04-28,East,E-commerce,Home Care,Detergent 1kg,140,0,241,None,86
+2025-04-28,East,E-commerce,Personal Care,Shampoo 180ml,160,3,93,None,92
+2025-05-05,West,General Trade,Beverages,Juice 1L,110,4,161,None,66
+2025-05-05,West,General Trade,Snacks,Chips 60g,22,3,130,None,12
+2025-05-05,West,General Trade,Home Care,Detergent 1kg,140,4,203,None,86
+2025-05-05,West,General Trade,Personal Care,Shampoo 180ml,160,3,86,None,92
+2025-05-05,West,Modern Trade,Beverages,Juice 1L,110,24,120,Price-off,66
+2025-05-05,West,Modern Trade,Snacks,Chips 60g,22,9,257,Price-off,12
+2025-05-05,West,Modern Trade,Home Care,Detergent 1kg,140,1,153,None,86
+2025-05-05,West,Modern Trade,Personal Care,Shampoo 180ml,160,19,155,Price-off,92
+2025-05-05,West,E-commerce,Beverages,Juice 1L,110,8,261,Price-off,66
+2025-05-05,West,E-commerce,Snacks,Chips 60g,22,25,124,Price-off,12
+2025-05-05,West,E-commerce,Home Care,Detergent 1kg,140,20,176,Price-off,86
+2025-05-05,West,E-commerce,Personal Care,Shampoo 180ml,160,3,97,None,92
+2025-05-05,North,General Trade,Beverages,Juice 1L,110,13,290,Price-off,66
+2025-05-05,North,General Trade,Snacks,Chips 60g,22,1,246,None,12
+2025-05-05,North,General Trade,Home Care,Detergent 1kg,140,26,220,Price-off,86
+2025-05-05,North,General Trade,Personal Care,Shampoo 180ml,160,20,150,Price-off,92
+2025-05-05,North,Modern Trade,Beverages,Juice 1L,110,3,226,None,66
+2025-05-05,North,Modern Trade,Snacks,Chips 60g,22,16,154,Price-off,12
+2025-05-05,North,Modern Trade,Home Care,Detergent 1kg,140,8,221,Price-off,86
+2025-05-05,North,Modern Trade,Personal Care,Shampoo 180ml,160,3,223,None,92
+2025-05-05,North,E-commerce,Beverages,Juice 1L,110,16,149,Price-off,66
+2025-05-05,North,E-commerce,Snacks,Chips 60g,22,27,233,Price-off,12
+2025-05-05,North,E-commerce,Home Care,Detergent 1kg,140,0,115,None,86
+2025-05-05,North,E-commerce,Personal Care,Shampoo 180ml,160,1,172,None,92
+2025-05-05,South,General Trade,Beverages,Juice 1L,110,2,94,None,66
+2025-05-05,South,General Trade,Snacks,Chips 60g,22,11,121,Price-off,12
+2025-05-05,South,General Trade,Home Care,Detergent 1kg,140,21,233,Price-off,86
+2025-05-05,South,General Trade,Personal Care,Shampoo 180ml,160,2,114,None,92
+2025-05-05,South,Modern Trade,Beverages,Juice 1L,110,2,260,None,66
+2025-05-05,South,Modern Trade,Snacks,Chips 60g,22,2,101,None,12
+2025-05-05,South,Modern Trade,Home Care,Detergent 1kg,140,20,214,Price-off,86
+2025-05-05,South,Modern Trade,Personal Care,Shampoo 180ml,160,2,241,None,92
+2025-05-05,South,E-commerce,Beverages,Juice 1L,110,7,98,Price-off,66
+2025-05-05,South,E-commerce,Snacks,Chips 60g,22,8,233,Price-off,12
+2025-05-05,South,E-commerce,Home Care,Detergent 1kg,140,13,261,Price-off,86
+2025-05-05,South,E-commerce,Personal Care,Shampoo 180ml,160,19,202,Price-off,92
+2025-05-05,East,General Trade,Beverages,Juice 1L,110,2,132,None,66
+2025-05-05,East,General Trade,Snacks,Chips 60g,22,11,277,Price-off,12
+2025-05-05,East,General Trade,Home Care,Detergent 1kg,140,30,126,Price-off,86
+2025-05-05,East,General Trade,Personal Care,Shampoo 180ml,160,4,176,None,92
+2025-05-05,East,Modern Trade,Beverages,Juice 1L,110,14,204,Price-off,66
+2025-05-05,East,Modern Trade,Snacks,Chips 60g,22,2,213,None,12
+2025-05-05,East,Modern Trade,Home Care,Detergent 1kg,140,2,152,None,86
+2025-05-05,East,Modern Trade,Personal Care,Shampoo 180ml,160,9,281,Price-off,92
+2025-05-05,East,E-commerce,Beverages,Juice 1L,110,1,137,None,66
+2025-05-05,East,E-commerce,Snacks,Chips 60g,22,26,333,Price-off,12
+2025-05-05,East,E-commerce,Home Care,Detergent 1kg,140,10,100,Price-off,86
+2025-05-05,East,E-commerce,Personal Care,Shampoo 180ml,160,3,211,None,92
+2025-05-12,West,General Trade,Beverages,Juice 1L,110,18,243,Price-off,66
+2025-05-12,West,General Trade,Snacks,Chips 60g,22,1,170,None,12
+2025-05-12,West,General Trade,Home Care,Detergent 1kg,140,2,171,None,86
+2025-05-12,West,General Trade,Personal Care,Shampoo 180ml,160,4,258,None,92
+2025-05-12,West,Modern Trade,Beverages,Juice 1L,110,24,293,Price-off,66
+2025-05-12,West,Modern Trade,Snacks,Chips 60g,22,3,225,None,12
+2025-05-12,West,Modern Trade,Home Care,Detergent 1kg,140,18,203,Price-off,86
+2025-05-12,West,Modern Trade,Personal Care,Shampoo 180ml,160,19,138,Price-off,92
+2025-05-12,West,E-commerce,Beverages,Juice 1L,110,25,315,Price-off,66
+2025-05-12,West,E-commerce,Snacks,Chips 60g,22,19,169,Price-off,12
+2025-05-12,West,E-commerce,Home Care,Detergent 1kg,140,23,254,Price-off,86
+2025-05-12,West,E-commerce,Personal Care,Shampoo 180ml,160,17,288,Price-off,92
+2025-05-12,North,General Trade,Beverages,Juice 1L,110,19,226,Price-off,66
+2025-05-12,North,General Trade,Snacks,Chips 60g,22,1,125,None,12
+2025-05-12,North,General Trade,Home Care,Detergent 1kg,140,8,246,Price-off,86
+2025-05-12,North,General Trade,Personal Care,Shampoo 180ml,160,23,319,Price-off,92
+2025-05-12,North,Modern Trade,Beverages,Juice 1L,110,2,166,None,66
+2025-05-12,North,Modern Trade,Snacks,Chips 60g,22,15,192,Price-off,12
+2025-05-12,North,Modern Trade,Home Care,Detergent 1kg,140,25,164,Price-off,86
+2025-05-12,North,Modern Trade,Personal Care,Shampoo 180ml,160,1,179,None,92
+2025-05-12,North,E-commerce,Beverages,Juice 1L,110,22,247,Price-off,66
+2025-05-12,North,E-commerce,Snacks,Chips 60g,22,29,280,Price-off,12
+2025-05-12,North,E-commerce,Home Care,Detergent 1kg,140,4,226,None,86
+2025-05-12,North,E-commerce,Personal Care,Shampoo 180ml,160,8,214,Price-off,92
+2025-05-12,South,General Trade,Beverages,Juice 1L,110,29,294,Price-off,66
+2025-05-12,South,General Trade,Snacks,Chips 60g,22,7,170,Price-off,12
+2025-05-12,South,General Trade,Home Care,Detergent 1kg,140,26,159,Price-off,86
+2025-05-12,South,General Trade,Personal Care,Shampoo 180ml,160,20,134,Price-off,92
+2025-05-12,South,Modern Trade,Beverages,Juice 1L,110,21,193,Price-off,66
+2025-05-12,South,Modern Trade,Snacks,Chips 60g,22,1,242,None,12
+2025-05-12,South,Modern Trade,Home Care,Detergent 1kg,140,22,229,Price-off,86
+2025-05-12,South,Modern Trade,Personal Care,Shampoo 180ml,160,3,191,None,92
+2025-05-12,South,E-commerce,Beverages,Juice 1L,110,11,234,Price-off,66
+2025-05-12,South,E-commerce,Snacks,Chips 60g,22,1,138,None,12
+2025-05-12,South,E-commerce,Home Care,Detergent 1kg,140,13,145,Price-off,86
+2025-05-12,South,E-commerce,Personal Care,Shampoo 180ml,160,3,199,None,92
+2025-05-12,East,General Trade,Beverages,Juice 1L,110,2,175,None,66
+2025-05-12,East,General Trade,Snacks,Chips 60g,22,4,263,None,12
+2025-05-12,East,General Trade,Home Care,Detergent 1kg,140,18,204,Price-off,86
+2025-05-12,East,General Trade,Personal Care,Shampoo 180ml,160,0,125,None,92
+2025-05-12,East,Modern Trade,Beverages,Juice 1L,110,1,187,None,66
+2025-05-12,East,Modern Trade,Snacks,Chips 60g,22,1,101,None,12
+2025-05-12,East,Modern Trade,Home Care,Detergent 1kg,140,28,142,Price-off,86
+2025-05-12,East,Modern Trade,Personal Care,Shampoo 180ml,160,2,262,None,92
+2025-05-12,East,E-commerce,Beverages,Juice 1L,110,3,167,None,66
+2025-05-12,East,E-commerce,Snacks,Chips 60g,22,14,249,Price-off,12
+2025-05-12,East,E-commerce,Home Care,Detergent 1kg,140,1,194,None,86
+2025-05-12,East,E-commerce,Personal Care,Shampoo 180ml,160,4,166,None,92
+2025-05-19,West,General Trade,Beverages,Juice 1L,110,10,95,Price-off,66
+2025-05-19,West,General Trade,Snacks,Chips 60g,22,27,148,Price-off,12
+2025-05-19,West,General Trade,Home Care,Detergent 1kg,140,3,193,None,86
+2025-05-19,West,General Trade,Personal Care,Shampoo 180ml,160,0,180,None,92
+2025-05-19,West,Modern Trade,Beverages,Juice 1L,110,1,109,None,66
+2025-05-19,West,Modern Trade,Snacks,Chips 60g,22,3,254,None,12
+2025-05-19,West,Modern Trade,Home Care,Detergent 1kg,140,2,88,None,86
+2025-05-19,West,Modern Trade,Personal Care,Shampoo 180ml,160,2,240,None,92
+2025-05-19,West,E-commerce,Beverages,Juice 1L,110,25,247,Price-off,66
+2025-05-19,West,E-commerce,Snacks,Chips 60g,22,15,246,Price-off,12
+2025-05-19,West,E-commerce,Home Care,Detergent 1kg,140,11,129,Price-off,86
+2025-05-19,West,E-commerce,Personal Care,Shampoo 180ml,160,1,206,None,92
+2025-05-19,North,General Trade,Beverages,Juice 1L,110,1,127,None,66
+2025-05-19,North,General Trade,Snacks,Chips 60g,22,26,166,Price-off,12
+2025-05-19,North,General Trade,Home Care,Detergent 1kg,140,2,124,None,86
+2025-05-19,North,General Trade,Personal Care,Shampoo 180ml,160,3,162,None,92
+2025-05-19,North,Modern Trade,Beverages,Juice 1L,110,3,146,None,66
+2025-05-19,North,Modern Trade,Snacks,Chips 60g,22,12,155,Price-off,12
+2025-05-19,North,Modern Trade,Home Care,Detergent 1kg,140,17,274,Price-off,86
+2025-05-19,North,Modern Trade,Personal Care,Shampoo 180ml,160,27,333,Price-off,92
+2025-05-19,North,E-commerce,Beverages,Juice 1L,110,21,148,Price-off,66
+2025-05-19,North,E-commerce,Snacks,Chips 60g,22,2,263,None,12
+2025-05-19,North,E-commerce,Home Care,Detergent 1kg,140,14,283,Price-off,86
+2025-05-19,North,E-commerce,Personal Care,Shampoo 180ml,160,14,302,Price-off,92
+2025-05-19,South,General Trade,Beverages,Juice 1L,110,30,328,Price-off,66
+2025-05-19,South,General Trade,Snacks,Chips 60g,22,15,216,Price-off,12
+2025-05-19,South,General Trade,Home Care,Detergent 1kg,140,10,150,Price-off,86
+2025-05-19,South,General Trade,Personal Care,Shampoo 180ml,160,3,267,None,92
+2025-05-19,South,Modern Trade,Beverages,Juice 1L,110,2,129,None,66
+2025-05-19,South,Modern Trade,Snacks,Chips 60g,22,16,128,Price-off,12
+2025-05-19,South,Modern Trade,Home Care,Detergent 1kg,140,4,88,None,86
+2025-05-19,South,Modern Trade,Personal Care,Shampoo 180ml,160,8,232,Price-off,92
+2025-05-19,South,E-commerce,Beverages,Juice 1L,110,3,227,None,66
+2025-05-19,South,E-commerce,Snacks,Chips 60g,22,17,267,Price-off,12
+2025-05-19,South,E-commerce,Home Care,Detergent 1kg,140,2,151,None,86
+2025-05-19,South,E-commerce,Personal Care,Shampoo 180ml,160,26,313,Price-off,92
+2025-05-19,East,General Trade,Beverages,Juice 1L,110,0,104,None,66
+2025-05-19,East,General Trade,Snacks,Chips 60g,22,11,117,Price-off,12
+2025-05-19,East,General Trade,Home Care,Detergent 1kg,140,10,133,Price-off,86
+2025-05-19,East,General Trade,Personal Care,Shampoo 180ml,160,20,107,Price-off,92
+2025-05-19,East,Modern Trade,Beverages,Juice 1L,110,1,108,None,66
+2025-05-19,East,Modern Trade,Snacks,Chips 60g,22,1,205,None,12
+2025-05-19,East,Modern Trade,Home Care,Detergent 1kg,140,19,99,Price-off,86
+2025-05-19,East,Modern Trade,Personal Care,Shampoo 180ml,160,29,133,Price-off,92
+2025-05-19,East,E-commerce,Beverages,Juice 1L,110,11,228,Price-off,66
+2025-05-19,East,E-commerce,Snacks,Chips 60g,22,18,119,Price-off,12
+2025-05-19,East,E-commerce,Home Care,Detergent 1kg,140,1,165,None,86
+2025-05-19,East,E-commerce,Personal Care,Shampoo 180ml,160,3,269,None,92
+2025-05-26,West,General Trade,Beverages,Juice 1L,110,1,194,None,66
+2025-05-26,West,General Trade,Snacks,Chips 60g,22,23,148,Price-off,12
+2025-05-26,West,General Trade,Home Care,Detergent 1kg,140,26,337,Price-off,86
+2025-05-26,West,General Trade,Personal Care,Shampoo 180ml,160,20,104,Price-off,92
+2025-05-26,West,Modern Trade,Beverages,Juice 1L,110,4,113,None,66
+2025-05-26,West,Modern Trade,Snacks,Chips 60g,22,1,199,None,12
+2025-05-26,West,Modern Trade,Home Care,Detergent 1kg,140,22,130,Price-off,86
+2025-05-26,West,Modern Trade,Personal Care,Shampoo 180ml,160,4,165,None,92
+2025-05-26,West,E-commerce,Beverages,Juice 1L,110,10,235,Price-off,66
+2025-05-26,West,E-commerce,Snacks,Chips 60g,22,0,151,None,12
+2025-05-26,West,E-commerce,Home Care,Detergent 1kg,140,3,242,None,86
+2025-05-26,West,E-commerce,Personal Care,Shampoo 180ml,160,13,295,Price-off,92
+2025-05-26,North,General Trade,Beverages,Juice 1L,110,4,176,None,66
+2025-05-26,North,General Trade,Snacks,Chips 60g,22,15,184,Price-off,12
+2025-05-26,North,General Trade,Home Care,Detergent 1kg,140,3,134,None,86
+2025-05-26,North,General Trade,Personal Care,Shampoo 180ml,160,24,219,Price-off,92
+2025-05-26,North,Modern Trade,Beverages,Juice 1L,110,28,173,Price-off,66
+2025-05-26,North,Modern Trade,Snacks,Chips 60g,22,3,145,None,12
+2025-05-26,North,Modern Trade,Home Care,Detergent 1kg,140,3,107,None,86
+2025-05-26,North,Modern Trade,Personal Care,Shampoo 180ml,160,0,239,None,92
+2025-05-26,North,E-commerce,Beverages,Juice 1L,110,7,129,Price-off,66
+2025-05-26,North,E-commerce,Snacks,Chips 60g,22,23,290,Price-off,12
+2025-05-26,North,E-commerce,Home Care,Detergent 1kg,140,14,155,Price-off,86
+2025-05-26,North,E-commerce,Personal Care,Shampoo 180ml,160,12,266,Price-off,92
+2025-05-26,South,General Trade,Beverages,Juice 1L,110,0,177,None,66
+2025-05-26,South,General Trade,Snacks,Chips 60g,22,1,99,None,12
+2025-05-26,South,General Trade,Home Care,Detergent 1kg,140,27,313,Price-off,86
+2025-05-26,South,General Trade,Personal Care,Shampoo 180ml,160,1,165,None,92
+2025-05-26,South,Modern Trade,Beverages,Juice 1L,110,2,143,None,66
+2025-05-26,South,Modern Trade,Snacks,Chips 60g,22,3,229,None,12
+2025-05-26,South,Modern Trade,Home Care,Detergent 1kg,140,2,243,None,86
+2025-05-26,South,Modern Trade,Personal Care,Shampoo 180ml,160,0,143,None,92
+2025-05-26,South,E-commerce,Beverages,Juice 1L,110,29,149,Price-off,66
+2025-05-26,South,E-commerce,Snacks,Chips 60g,22,4,244,None,12
+2025-05-26,South,E-commerce,Home Care,Detergent 1kg,140,4,176,None,86
+2025-05-26,South,E-commerce,Personal Care,Shampoo 180ml,160,17,305,Price-off,92
+2025-05-26,East,General Trade,Beverages,Juice 1L,110,2,247,None,66
+2025-05-26,East,General Trade,Snacks,Chips 60g,22,1,192,None,12
+2025-05-26,East,General Trade,Home Care,Detergent 1kg,140,3,132,None,86
+2025-05-26,East,General Trade,Personal Care,Shampoo 180ml,160,4,156,None,92
+2025-05-26,East,Modern Trade,Beverages,Juice 1L,110,27,110,Price-off,66
+2025-05-26,East,Modern Trade,Snacks,Chips 60g,22,18,297,Price-off,12
+2025-05-26,East,Modern Trade,Home Care,Detergent 1kg,140,6,273,Price-off,86
+2025-05-26,East,Modern Trade,Personal Care,Shampoo 180ml,160,20,212,Price-off,92
+2025-05-26,East,E-commerce,Beverages,Juice 1L,110,3,170,None,66
+2025-05-26,East,E-commerce,Snacks,Chips 60g,22,28,317,Price-off,12
+2025-05-26,East,E-commerce,Home Care,Detergent 1kg,140,20,285,Price-off,86
+2025-05-26,East,E-commerce,Personal Care,Shampoo 180ml,160,2,206,None,92
+2025-06-02,West,General Trade,Beverages,Juice 1L,110,4,216,None,66
+2025-06-02,West,General Trade,Snacks,Chips 60g,22,1,260,None,12
+2025-06-02,West,General Trade,Home Care,Detergent 1kg,140,2,144,None,86
+2025-06-02,West,General Trade,Personal Care,Shampoo 180ml,160,0,251,None,92
+2025-06-02,West,Modern Trade,Beverages,Juice 1L,110,1,147,None,66
+2025-06-02,West,Modern Trade,Snacks,Chips 60g,22,25,187,Price-off,12
+2025-06-02,West,Modern Trade,Home Care,Detergent 1kg,140,3,263,None,86
+2025-06-02,West,Modern Trade,Personal Care,Shampoo 180ml,160,2,217,None,92
+2025-06-02,West,E-commerce,Beverages,Juice 1L,110,2,87,None,66
+2025-06-02,West,E-commerce,Snacks,Chips 60g,22,0,145,None,12
+2025-06-02,West,E-commerce,Home Care,Detergent 1kg,140,17,190,Price-off,86
+2025-06-02,West,E-commerce,Personal Care,Shampoo 180ml,160,0,142,None,92
+2025-06-02,North,General Trade,Beverages,Juice 1L,110,11,235,Price-off,66
+2025-06-02,North,General Trade,Snacks,Chips 60g,22,3,100,None,12
+2025-06-02,North,General Trade,Home Care,Detergent 1kg,140,27,173,Price-off,86
+2025-06-02,North,General Trade,Personal Care,Shampoo 180ml,160,2,229,None,92
+2025-06-02,North,Modern Trade,Beverages,Juice 1L,110,28,152,Price-off,66
+2025-06-02,North,Modern Trade,Snacks,Chips 60g,22,23,158,Price-off,12
+2025-06-02,North,Modern Trade,Home Care,Detergent 1kg,140,1,87,None,86
+2025-06-02,North,Modern Trade,Personal Care,Shampoo 180ml,160,7,265,Price-off,92
+2025-06-02,North,E-commerce,Beverages,Juice 1L,110,19,167,Price-off,66
+2025-06-02,North,E-commerce,Snacks,Chips 60g,22,2,163,None,12
+2025-06-02,North,E-commerce,Home Care,Detergent 1kg,140,1,102,None,86
+2025-06-02,North,E-commerce,Personal Care,Shampoo 180ml,160,3,158,None,92
+2025-06-02,South,General Trade,Beverages,Juice 1L,110,21,283,Price-off,66
+2025-06-02,South,General Trade,Snacks,Chips 60g,22,16,115,Price-off,12
+2025-06-02,South,General Trade,Home Care,Detergent 1kg,140,25,171,Price-off,86
+2025-06-02,South,General Trade,Personal Care,Shampoo 180ml,160,3,207,None,92
+2025-06-02,South,Modern Trade,Beverages,Juice 1L,110,4,150,None,66
+2025-06-02,South,Modern Trade,Snacks,Chips 60g,22,3,127,None,12
+2025-06-02,South,Modern Trade,Home Care,Detergent 1kg,140,1,149,None,86
+2025-06-02,South,Modern Trade,Personal Care,Shampoo 180ml,160,8,176,Price-off,92
+2025-06-02,South,E-commerce,Beverages,Juice 1L,110,2,227,None,66
+2025-06-02,South,E-commerce,Snacks,Chips 60g,22,4,96,None,12
+2025-06-02,South,E-commerce,Home Care,Detergent 1kg,140,1,158,None,86
+2025-06-02,South,E-commerce,Personal Care,Shampoo 180ml,160,0,167,None,92
+2025-06-02,East,General Trade,Beverages,Juice 1L,110,0,238,None,66
+2025-06-02,East,General Trade,Snacks,Chips 60g,22,20,322,Price-off,12
+2025-06-02,East,General Trade,Home Care,Detergent 1kg,140,16,235,Price-off,86
+2025-06-02,East,General Trade,Personal Care,Shampoo 180ml,160,1,241,None,92
+2025-06-02,East,Modern Trade,Beverages,Juice 1L,110,3,257,None,66
+2025-06-02,East,Modern Trade,Snacks,Chips 60g,22,3,179,None,12
+2025-06-02,East,Modern Trade,Home Care,Detergent 1kg,140,0,224,None,86
+2025-06-02,East,Modern Trade,Personal Care,Shampoo 180ml,160,29,312,Price-off,92
+2025-06-02,East,E-commerce,Beverages,Juice 1L,110,27,135,Price-off,66
+2025-06-02,East,E-commerce,Snacks,Chips 60g,22,10,129,Price-off,12
+2025-06-02,East,E-commerce,Home Care,Detergent 1kg,140,22,261,Price-off,86
+2025-06-02,East,E-commerce,Personal Care,Shampoo 180ml,160,1,248,None,92
+2025-06-09,West,General Trade,Beverages,Juice 1L,110,21,202,Price-off,66
+2025-06-09,West,General Trade,Snacks,Chips 60g,22,3,182,None,12
+2025-06-09,West,General Trade,Home Care,Detergent 1kg,140,4,137,None,86
+2025-06-09,West,General Trade,Personal Care,Shampoo 180ml,160,0,87,None,92
+2025-06-09,West,Modern Trade,Beverages,Juice 1L,110,17,229,Price-off,66
+2025-06-09,West,Modern Trade,Snacks,Chips 60g,22,2,190,None,12
+2025-06-09,West,Modern Trade,Home Care,Detergent 1kg,140,3,118,None,86
+2025-06-09,West,Modern Trade,Personal Care,Shampoo 180ml,160,4,240,None,92
+2025-06-09,West,E-commerce,Beverages,Juice 1L,110,2,121,None,66
+2025-06-09,West,E-commerce,Snacks,Chips 60g,22,19,219,Price-off,12
+2025-06-09,West,E-commerce,Home Care,Detergent 1kg,140,6,255,Price-off,86
+2025-06-09,West,E-commerce,Personal Care,Shampoo 180ml,160,7,98,Price-off,92
+2025-06-09,North,General Trade,Beverages,Juice 1L,110,3,104,None,66
+2025-06-09,North,General Trade,Snacks,Chips 60g,22,14,224,Price-off,12
+2025-06-09,North,General Trade,Home Care,Detergent 1kg,140,3,225,None,86
+2025-06-09,North,General Trade,Personal Care,Shampoo 180ml,160,10,147,Price-off,92
+2025-06-09,North,Modern Trade,Beverages,Juice 1L,110,13,269,Price-off,66
+2025-06-09,North,Modern Trade,Snacks,Chips 60g,22,2,88,None,12
+2025-06-09,North,Modern Trade,Home Care,Detergent 1kg,140,4,227,None,86
+2025-06-09,North,Modern Trade,Personal Care,Shampoo 180ml,160,19,298,Price-off,92
+2025-06-09,North,E-commerce,Beverages,Juice 1L,110,3,154,None,66
+2025-06-09,North,E-commerce,Snacks,Chips 60g,22,3,249,None,12
+2025-06-09,North,E-commerce,Home Care,Detergent 1kg,140,16,192,Price-off,86
+2025-06-09,North,E-commerce,Personal Care,Shampoo 180ml,160,25,167,Price-off,92
+2025-06-09,South,General Trade,Beverages,Juice 1L,110,7,215,Price-off,66
+2025-06-09,South,General Trade,Snacks,Chips 60g,22,13,143,Price-off,12
+2025-06-09,South,General Trade,Home Care,Detergent 1kg,140,16,209,Price-off,86
+2025-06-09,South,General Trade,Personal Care,Shampoo 180ml,160,1,183,None,92
+2025-06-09,South,Modern Trade,Beverages,Juice 1L,110,28,279,Price-off,66
+2025-06-09,South,Modern Trade,Snacks,Chips 60g,22,1,199,None,12
+2025-06-09,South,Modern Trade,Home Care,Detergent 1kg,140,30,198,Price-off,86
+2025-06-09,South,Modern Trade,Personal Care,Shampoo 180ml,160,19,222,Price-off,92
+2025-06-09,South,E-commerce,Beverages,Juice 1L,110,2,140,None,66
+2025-06-09,South,E-commerce,Snacks,Chips 60g,22,20,319,Price-off,12
+2025-06-09,South,E-commerce,Home Care,Detergent 1kg,140,23,292,Price-off,86
+2025-06-09,South,E-commerce,Personal Care,Shampoo 180ml,160,1,175,None,92
+2025-06-09,East,General Trade,Beverages,Juice 1L,110,19,172,Price-off,66
+2025-06-09,East,General Trade,Snacks,Chips 60g,22,2,155,None,12
+2025-06-09,East,General Trade,Home Care,Detergent 1kg,140,18,250,Price-off,86
+2025-06-09,East,General Trade,Personal Care,Shampoo 180ml,160,18,264,Price-off,92
+2025-06-09,East,Modern Trade,Beverages,Juice 1L,110,22,195,Price-off,66
+2025-06-09,East,Modern Trade,Snacks,Chips 60g,22,25,227,Price-off,12
+2025-06-09,East,Modern Trade,Home Care,Detergent 1kg,140,0,130,None,86
+2025-06-09,East,Modern Trade,Personal Care,Shampoo 180ml,160,1,226,None,92
+2025-06-09,East,E-commerce,Beverages,Juice 1L,110,3,188,None,66
+2025-06-09,East,E-commerce,Snacks,Chips 60g,22,19,217,Price-off,12
+2025-06-09,East,E-commerce,Home Care,Detergent 1kg,140,2,97,None,86
+2025-06-09,East,E-commerce,Personal Care,Shampoo 180ml,160,1,247,None,92
+2025-06-16,West,General Trade,Beverages,Juice 1L,110,1,224,None,66
+2025-06-16,West,General Trade,Snacks,Chips 60g,22,12,192,Price-off,12
+2025-06-16,West,General Trade,Home Care,Detergent 1kg,140,3,212,None,86
+2025-06-16,West,General Trade,Personal Care,Shampoo 180ml,160,1,197,None,92
+2025-06-16,West,Modern Trade,Beverages,Juice 1L,110,9,253,Price-off,66
+2025-06-16,West,Modern Trade,Snacks,Chips 60g,22,8,103,Price-off,12
+2025-06-16,West,Modern Trade,Home Care,Detergent 1kg,140,4,118,None,86
+2025-06-16,West,Modern Trade,Personal Care,Shampoo 180ml,160,24,247,Price-off,92
+2025-06-16,West,E-commerce,Beverages,Juice 1L,110,2,207,None,66
+2025-06-16,West,E-commerce,Snacks,Chips 60g,22,1,238,None,12
+2025-06-16,West,E-commerce,Home Care,Detergent 1kg,140,3,200,None,86
+2025-06-16,West,E-commerce,Personal Care,Shampoo 180ml,160,20,240,Price-off,92
+2025-06-16,North,General Trade,Beverages,Juice 1L,110,6,175,Price-off,66
+2025-06-16,North,General Trade,Snacks,Chips 60g,22,2,156,None,12
+2025-06-16,North,General Trade,Home Care,Detergent 1kg,140,27,269,Price-off,86
+2025-06-16,North,General Trade,Personal Care,Shampoo 180ml,160,0,229,None,92
+2025-06-16,North,Modern Trade,Beverages,Juice 1L,110,27,277,Price-off,66
+2025-06-16,North,Modern Trade,Snacks,Chips 60g,22,6,92,Price-off,12
+2025-06-16,North,Modern Trade,Home Care,Detergent 1kg,140,1,125,None,86
+2025-06-16,North,Modern Trade,Personal Care,Shampoo 180ml,160,2,179,None,92
+2025-06-16,North,E-commerce,Beverages,Juice 1L,110,3,148,None,66
+2025-06-16,North,E-commerce,Snacks,Chips 60g,22,26,129,Price-off,12
+2025-06-16,North,E-commerce,Home Care,Detergent 1kg,140,11,204,Price-off,86
+2025-06-16,North,E-commerce,Personal Care,Shampoo 180ml,160,29,124,Price-off,92
+2025-06-16,South,General Trade,Beverages,Juice 1L,110,0,201,None,66
+2025-06-16,South,General Trade,Snacks,Chips 60g,22,1,250,None,12
+2025-06-16,South,General Trade,Home Care,Detergent 1kg,140,1,167,None,86
+2025-06-16,South,General Trade,Personal Care,Shampoo 180ml,160,21,217,Price-off,92
+2025-06-16,South,Modern Trade,Beverages,Juice 1L,110,4,147,None,66
+2025-06-16,South,Modern Trade,Snacks,Chips 60g,22,3,246,None,12
+2025-06-16,South,Modern Trade,Home Care,Detergent 1kg,140,4,196,None,86
+2025-06-16,South,Modern Trade,Personal Care,Shampoo 180ml,160,1,139,None,92
+2025-06-16,South,E-commerce,Beverages,Juice 1L,110,2,94,None,66
+2025-06-16,South,E-commerce,Snacks,Chips 60g,22,2,114,None,12
+2025-06-16,South,E-commerce,Home Care,Detergent 1kg,140,3,176,None,86
+2025-06-16,South,E-commerce,Personal Care,Shampoo 180ml,160,20,129,Price-off,92
+2025-06-16,East,General Trade,Beverages,Juice 1L,110,20,209,Price-off,66
+2025-06-16,East,General Trade,Snacks,Chips 60g,22,1,170,None,12
+2025-06-16,East,General Trade,Home Care,Detergent 1kg,140,3,148,None,86
+2025-06-16,East,General Trade,Personal Care,Shampoo 180ml,160,1,161,None,92
+2025-06-16,East,Modern Trade,Beverages,Juice 1L,110,4,188,None,66
+2025-06-16,East,Modern Trade,Snacks,Chips 60g,22,18,170,Price-off,12
+2025-06-16,East,Modern Trade,Home Care,Detergent 1kg,140,2,185,None,86
+2025-06-16,East,Modern Trade,Personal Care,Shampoo 180ml,160,1,207,None,92
+2025-06-16,East,E-commerce,Beverages,Juice 1L,110,30,148,Price-off,66
+2025-06-16,East,E-commerce,Snacks,Chips 60g,22,4,234,None,12
+2025-06-16,East,E-commerce,Home Care,Detergent 1kg,140,2,137,None,86
+2025-06-16,East,E-commerce,Personal Care,Shampoo 180ml,160,1,100,None,92
+2025-06-23,West,General Trade,Beverages,Juice 1L,110,4,116,None,66
+2025-06-23,West,General Trade,Snacks,Chips 60g,22,28,162,Price-off,12
+2025-06-23,West,General Trade,Home Care,Detergent 1kg,140,10,97,Price-off,86
+2025-06-23,West,General Trade,Personal Care,Shampoo 180ml,160,3,136,None,92
+2025-06-23,West,Modern Trade,Beverages,Juice 1L,110,1,236,None,66
+2025-06-23,West,Modern Trade,Snacks,Chips 60g,22,16,273,Price-off,12
+2025-06-23,West,Modern Trade,Home Care,Detergent 1kg,140,20,184,Price-off,86
+2025-06-23,West,Modern Trade,Personal Care,Shampoo 180ml,160,3,152,None,92
+2025-06-23,West,E-commerce,Beverages,Juice 1L,110,3,148,None,66
+2025-06-23,West,E-commerce,Snacks,Chips 60g,22,18,159,Price-off,12
+2025-06-23,West,E-commerce,Home Care,Detergent 1kg,140,22,306,Price-off,86
+2025-06-23,West,E-commerce,Personal Care,Shampoo 180ml,160,28,194,Price-off,92
+2025-06-23,North,General Trade,Beverages,Juice 1L,110,1,245,None,66
+2025-06-23,North,General Trade,Snacks,Chips 60g,22,19,301,Price-off,12
+2025-06-23,North,General Trade,Home Care,Detergent 1kg,140,2,229,None,86
+2025-06-23,North,General Trade,Personal Care,Shampoo 180ml,160,22,278,Price-off,92
+2025-06-23,North,Modern Trade,Beverages,Juice 1L,110,3,221,None,66
+2025-06-23,North,Modern Trade,Snacks,Chips 60g,22,1,257,None,12
+2025-06-23,North,Modern Trade,Home Care,Detergent 1kg,140,29,211,Price-off,86
+2025-06-23,North,Modern Trade,Personal Care,Shampoo 180ml,160,15,278,Price-off,92
+2025-06-23,North,E-commerce,Beverages,Juice 1L,110,1,261,None,66
+2025-06-23,North,E-commerce,Snacks,Chips 60g,22,1,253,None,12
+2025-06-23,North,E-commerce,Home Care,Detergent 1kg,140,1,115,None,86
+2025-06-23,North,E-commerce,Personal Care,Shampoo 180ml,160,19,316,Price-off,92
+2025-06-23,South,General Trade,Beverages,Juice 1L,110,2,250,None,66
+2025-06-23,South,General Trade,Snacks,Chips 60g,22,17,155,Price-off,12
+2025-06-23,South,General Trade,Home Care,Detergent 1kg,140,17,148,Price-off,86
+2025-06-23,South,General Trade,Personal Care,Shampoo 180ml,160,2,247,None,92
+2025-06-23,South,Modern Trade,Beverages,Juice 1L,110,3,165,None,66
+2025-06-23,South,Modern Trade,Snacks,Chips 60g,22,4,191,None,12
+2025-06-23,South,Modern Trade,Home Care,Detergent 1kg,140,3,90,None,86
+2025-06-23,South,Modern Trade,Personal Care,Shampoo 180ml,160,29,114,Price-off,92
+2025-06-23,South,E-commerce,Beverages,Juice 1L,110,29,293,Price-off,66
+2025-06-23,South,E-commerce,Snacks,Chips 60g,22,3,135,None,12
+2025-06-23,South,E-commerce,Home Care,Detergent 1kg,140,2,207,None,86
+2025-06-23,South,E-commerce,Personal Care,Shampoo 180ml,160,4,85,None,92
+2025-06-23,East,General Trade,Beverages,Juice 1L,110,23,184,Price-off,66
+2025-06-23,East,General Trade,Snacks,Chips 60g,22,24,240,Price-off,12
+2025-06-23,East,General Trade,Home Care,Detergent 1kg,140,4,175,None,86
+2025-06-23,East,General Trade,Personal Care,Shampoo 180ml,160,4,97,None,92
+2025-06-23,East,Modern Trade,Beverages,Juice 1L,110,1,236,None,66
+2025-06-23,East,Modern Trade,Snacks,Chips 60g,22,4,228,None,12
+2025-06-23,East,Modern Trade,Home Care,Detergent 1kg,140,1,164,None,86
+2025-06-23,East,Modern Trade,Personal Care,Shampoo 180ml,160,29,350,Price-off,92
+2025-06-23,East,E-commerce,Beverages,Juice 1L,110,11,200,Price-off,66
+2025-06-23,East,E-commerce,Snacks,Chips 60g,22,13,165,Price-off,12
+2025-06-23,East,E-commerce,Home Care,Detergent 1kg,140,1,147,None,86
+2025-06-23,East,E-commerce,Personal Care,Shampoo 180ml,160,4,234,None,92
+2025-06-30,West,General Trade,Beverages,Juice 1L,110,1,162,None,66
+2025-06-30,West,General Trade,Snacks,Chips 60g,22,22,303,Price-off,12
+2025-06-30,West,General Trade,Home Care,Detergent 1kg,140,8,219,Price-off,86
+2025-06-30,West,General Trade,Personal Care,Shampoo 180ml,160,16,160,Price-off,92
+2025-06-30,West,Modern Trade,Beverages,Juice 1L,110,22,157,Price-off,66
+2025-06-30,West,Modern Trade,Snacks,Chips 60g,22,9,119,Price-off,12
+2025-06-30,West,Modern Trade,Home Care,Detergent 1kg,140,0,188,None,86
+2025-06-30,West,Modern Trade,Personal Care,Shampoo 180ml,160,14,154,Price-off,92
+2025-06-30,West,E-commerce,Beverages,Juice 1L,110,13,189,Price-off,66
+2025-06-30,West,E-commerce,Snacks,Chips 60g,22,2,250,None,12
+2025-06-30,West,E-commerce,Home Care,Detergent 1kg,140,14,101,Price-off,86
+2025-06-30,West,E-commerce,Personal Care,Shampoo 180ml,160,1,248,None,92
+2025-06-30,North,General Trade,Beverages,Juice 1L,110,1,218,None,66
+2025-06-30,North,General Trade,Snacks,Chips 60g,22,20,284,Price-off,12
+2025-06-30,North,General Trade,Home Care,Detergent 1kg,140,11,281,Price-off,86
+2025-06-30,North,General Trade,Personal Care,Shampoo 180ml,160,0,170,None,92
+2025-06-30,North,Modern Trade,Beverages,Juice 1L,110,24,141,Price-off,66
+2025-06-30,North,Modern Trade,Snacks,Chips 60g,22,2,86,None,12
+2025-06-30,North,Modern Trade,Home Care,Detergent 1kg,140,9,204,Price-off,86
+2025-06-30,North,Modern Trade,Personal Care,Shampoo 180ml,160,0,249,None,92
+2025-06-30,North,E-commerce,Beverages,Juice 1L,110,2,214,None,66
+2025-06-30,North,E-commerce,Snacks,Chips 60g,22,3,139,None,12
+2025-06-30,North,E-commerce,Home Care,Detergent 1kg,140,0,242,None,86
+2025-06-30,North,E-commerce,Personal Care,Shampoo 180ml,160,3,144,None,92
+2025-06-30,South,General Trade,Beverages,Juice 1L,110,1,206,None,66
+2025-06-30,South,General Trade,Snacks,Chips 60g,22,14,134,Price-off,12
+2025-06-30,South,General Trade,Home Care,Detergent 1kg,140,9,185,Price-off,86
+2025-06-30,South,General Trade,Personal Care,Shampoo 180ml,160,12,216,Price-off,92
+2025-06-30,South,Modern Trade,Beverages,Juice 1L,110,4,155,None,66
+2025-06-30,South,Modern Trade,Snacks,Chips 60g,22,2,124,None,12
+2025-06-30,South,Modern Trade,Home Care,Detergent 1kg,140,27,149,Price-off,86
+2025-06-30,South,Modern Trade,Personal Care,Shampoo 180ml,160,0,112,None,92
+2025-06-30,South,E-commerce,Beverages,Juice 1L,110,1,152,None,66
+2025-06-30,South,E-commerce,Snacks,Chips 60g,22,1,100,None,12
+2025-06-30,South,E-commerce,Home Care,Detergent 1kg,140,1,146,None,86
+2025-06-30,South,E-commerce,Personal Care,Shampoo 180ml,160,18,303,Price-off,92
+2025-06-30,East,General Trade,Beverages,Juice 1L,110,15,208,Price-off,66
+2025-06-30,East,General Trade,Snacks,Chips 60g,22,0,209,None,12
+2025-06-30,East,General Trade,Home Care,Detergent 1kg,140,3,125,None,86
+2025-06-30,East,General Trade,Personal Care,Shampoo 180ml,160,2,108,None,92
+2025-06-30,East,Modern Trade,Beverages,Juice 1L,110,2,83,None,66
+2025-06-30,East,Modern Trade,Snacks,Chips 60g,22,1,107,None,12
+2025-06-30,East,Modern Trade,Home Care,Detergent 1kg,140,2,225,None,86
+2025-06-30,East,Modern Trade,Personal Care,Shampoo 180ml,160,0,249,None,92
+2025-06-30,East,E-commerce,Beverages,Juice 1L,110,26,196,Price-off,66
+2025-06-30,East,E-commerce,Snacks,Chips 60g,22,7,105,Price-off,12
+2025-06-30,East,E-commerce,Home Care,Detergent 1kg,140,24,156,Price-off,86
+2025-06-30,East,E-commerce,Personal Care,Shampoo 180ml,160,0,207,None,92
