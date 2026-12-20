@@ -1,6 +1,7 @@
 import "dotenv/config";
 import express from "express";
 import cors from "cors";
+import { createReportEmbedConfig } from "./powerbi";
 
 const app = express();
 const port = Number(process.env.PORT ?? 4000);
@@ -26,29 +27,21 @@ app.get("/api/analytics/summary", (_req, res) => {
   });
 });
 
-app.get("/api/powerbi/embed-config", (_req, res) => {
-  const required = [
-    "POWERBI_TENANT_ID",
-    "POWERBI_CLIENT_ID",
-    "POWERBI_CLIENT_SECRET",
-    "POWERBI_WORKSPACE_ID",
-    "POWERBI_REPORT_ID"
-  ];
-  const missing = required.filter((key) => !process.env[key]);
-
-  if (missing.length > 0) {
-    return res.status(501).json({
-      error: "Power BI tenant integration is not configured.",
-      missingConfiguration: missing,
-      guidance: "Configure server-side credentials and implement OAuth plus embed-token generation before enabling embedding."
+app.get("/api/powerbi/embed-config", async (_req, res) => {
+  // IMPORTANT: Protect this route with application authentication and authorization before deployment.
+  // The service principal secret remains server-side; only the short-lived embed token is returned.
+  try {
+    const config = await createReportEmbedConfig();
+    res.setHeader("Cache-Control", "no-store");
+    return res.json(config);
+  } catch (error) {
+    const message = error instanceof Error ? error.message : "Unknown Power BI integration error";
+    console.error("Power BI embed configuration failed:", message);
+    return res.status(503).json({
+      error: "Power BI Embedded is not ready. Check server configuration, tenant permissions, workspace access, capacity and report identifiers.",
+      detail: process.env.NODE_ENV === "development" ? message : undefined
     });
   }
-
-  // Deliberately do not return secrets or fabricate an embed token.
-  return res.status(501).json({
-    error: "Embed-token generation is not implemented yet.",
-    guidance: "Implement server-side Microsoft Entra authentication and Power BI REST API GenerateToken flow."
-  });
 });
 
 app.listen(port, () => {
