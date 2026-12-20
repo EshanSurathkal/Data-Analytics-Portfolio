@@ -1,65 +1,67 @@
 # Power BI Embedded & Analytics Engineering Portal
 
-**Status:** Portfolio implementation / learning project. Not professional client work.
+**Status:** Self-directed portfolio project. Synthetic data. Tenant connection and live report publication remain environment-dependent.
 
-A TypeScript + Express reference application demonstrating the architecture for a secure Power BI Embedded analytics portal, with a REST API layer, typed data contracts, and a client-side report container.
+A React + TypeScript portal, Express REST API, Power BI JavaScript client integration, and server-side Microsoft Entra service-principal token flow for Power BI Embedded.
 
-## What this project demonstrates
-- TypeScript React client structure for an embedded analytics experience.
-- Power BI JavaScript client integration using `powerbi-client`.
-- Server-side embed configuration endpoint. Embed tokens are never generated in the browser.
-- REST API endpoint for report configuration and a sample KPI endpoint.
-- Environment-based configuration and input validation.
-- Clear separation between frontend, API, and Power BI service credentials.
+## Implemented in this repository
+- React + TypeScript client with report container and Power BI client embedding call.
+- Express REST endpoints for health, sample diligence KPIs and embed configuration.
+- Server-side MSAL client-credential authentication with Microsoft Entra ID.
+- Power BI REST API report lookup and multi-resource embed-token request.
+- Synthetic investment-manager diligence dataset, Power Query M starter, DAX measures and report-page specification.
+- Environment variable template and setup documentation.
+
+## Not yet completed
+- No live Power BI workspace/report has been connected or tested.
+- No tenant credentials are stored here.
+- No Power BI Desktop file (.pbix) is included. The report must be authored in Power BI Service if supported for the chosen report setup, or using Power BI Desktop on a Windows machine.
+- Application-user authentication/authorization must be added before public deployment. Do not expose the embed-config route publicly in its current demo form.
 
 ## Architecture
 ```text
-React + TypeScript
-   |  GET /api/powerbi/embed-config
-   v
-Express API (server-side)
-   |  Microsoft Entra ID / Power BI REST API (to be configured)
-   v
-Power BI Service -> Workspace -> Report / Semantic model
-
-React + TypeScript
-   |  GET /api/analytics/summary
-   v
-Express API -> sample data (replace with governed source)
+React + TypeScript + powerbi-client
+          |
+          | GET /api/powerbi/embed-config
+          v
+Express API + MSAL (server-side)
+          |
+          | Microsoft Entra service principal
+          v
+Power BI REST API -> report metadata + short-lived embed token
+          |
+          v
+Power BI report rendered in browser
 ```
 
-## Important implementation boundary
-The repository includes the application scaffold and safe integration points. A real embedded report requires a Power BI workspace, report, semantic model, Microsoft Entra application/service principal, tenant settings, and an embed-token generation flow configured by the project owner. Do not place client secrets or embed tokens in source control. The sample endpoint does not claim to connect to a live tenant.
-
 ## Run locally
-1. Install Node.js 20+.
-2. Copy `.env.example` to `.env` and review values.
-3. Install dependencies: `npm install`.
-4. Start API: `npm run dev:server`.
-5. In a second terminal, start client: `npm run dev:client`.
+Requires Node.js 20+.
 
-The client expects the API at `http://localhost:4000`. Configure a real Power BI report only after completing the Azure/Power BI setup described below.
+1. Copy `.env.example` to `.env`.
+2. Run `npm install`.
+3. Start API: `npm run dev:server`.
+4. Start frontend in another terminal: `npm run dev:client`.
+5. Open the Vite URL (normally `http://localhost:5173`).
 
-## Power BI Embedded setup checklist
-1. Create or identify a Power BI workspace and report.
-2. Configure a Microsoft Entra application/service principal and required Power BI tenant settings.
-3. Grant the service principal access to the workspace.
-4. Configure server-only environment variables for tenant, client ID, client secret, workspace ID, and report ID.
-5. Implement and test server-side OAuth and Power BI REST API embed-token generation for the chosen capacity/licensing model.
-6. Return only the minimum embed configuration to an authenticated, authorized client.
-7. Enforce row-level security and verify access boundaries before exposing client data.
+The sample KPI endpoint works without a Power BI tenant connection. The embedded report requires the configuration below.
 
-## REST API
-- `GET /api/health`
-- `GET /api/analytics/summary` — sample KPI response.
-- `GET /api/powerbi/embed-config` — returns a safe configuration response; returns HTTP 501 until server-side tenant credentials and token generation are configured.
+## Build the report
+See [Power BI report build guide](./powerbi/README.md), [DAX measures](./powerbi/DiligenceMeasures.dax), [Power Query template](./powerbi/PowerQuery.m), and [synthetic dataset](./data/diligence_portfolio.csv).
 
-## Next steps
-- Add authentication and authorization (for example, Microsoft Entra ID).
-- Implement server-side token acquisition and embed-token generation.
-- Add role-based report access and RLS testing.
-- Connect a governed SQL source and document refresh/data-quality checks.
-- Add automated tests and deployment configuration.
+## Configure live Power BI Embedded
+The live service-principal flow requires:
+- Microsoft Entra tenant ID, app registration client ID and client secret.
+- Power BI service-principal tenant settings enabled by an administrator.
+- Workspace access granted to the service principal.
+- Report published in that workspace.
+- A supported capacity/licensing configuration for the intended embed audience.
 
-## Disclaimer
-This is a self-directed portfolio project using sample data and configuration placeholders. It is not a production deployment and does not represent professional Power BI Embedded implementation experience.
+Set these server environment variables in a secure secret store (not GitHub):
+`POWERBI_TENANT_ID`, `POWERBI_CLIENT_ID`, `POWERBI_CLIENT_SECRET`, `POWERBI_WORKSPACE_ID`, `POWERBI_REPORT_ID`.
+
+Then test `GET /api/powerbi/embed-config`. The server obtains an Entra access token, fetches report metadata, requests an embed token and returns the report ID, embed URL and short-lived token to the client.
+
+**Security:** Add authenticated user sessions and per-report authorization before deployment. Use least privilege, short-lived tokens, HTTPS, secret storage and row-level security where required. Never commit secrets or embed tokens.
+
+## Portfolio honesty
+This is a self-directed learning project using synthetic data. The code and report assets are implemented as a reference solution, but live tenant configuration and successful end-to-end embedding have not yet been verified. Do not represent this as production client work.
