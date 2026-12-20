@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { models, service, factories } from "powerbi-client";
 
-type Metric = { id: string; label: string; value: number; unit: string; changePct: number };
+type Metric = { id: string; label: string; value: number; unit: string };
 type Summary = { currency: string; asOf: string; metrics: Metric[]; note: string };
 type EmbedConfig = { id: string; embedUrl: string; accessToken: string; expiration?: string };
 
@@ -72,7 +72,7 @@ export default function App() {
           <article className="metric" key={metric.id}>
             <span className="muted">{metric.label}</span>
             <strong>{metric.value.toLocaleString()} <small>{metric.unit}</small></strong>
-            <span className="positive">{metric.changePct > 0 ? "+" : ""}{metric.changePct}% vs. prior period</span>
+            <span className="positive">Synthetic portfolio data</span>
           </article>
         ))}
       </section>
