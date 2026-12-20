@@ -1,0 +1,37 @@
+{
+  "reportName": "Investment Due Diligence Overview",
+  "dataset": "diligence_portfolio.csv",
+  "dataClassification": "Synthetic demonstration data",
+  "pages": [
+    {
+      "name": "Executive Overview",
+      "visuals": [
+        {"type": "card", "title": "Total AUM (USD M)", "measure": "Total AUM (USD M)"},
+        {"type": "card", "title": "Managers Under Review", "measure": "Managers Under Review"},
+        {"type": "card", "title": "Average Completion", "measure": "Completion %"},
+        {"type": "card", "title": "Open Findings", "measure": "Open Findings"},
+        {"type": "donut", "title": "Review Status", "category": "ReviewStatus", "value": "ManagerId distinct count"},
+        {"type": "bar", "title": "AUM by Asset Class", "category": "AssetClass", "value": "Total AUM (USD M)"},
+        {"type": "column", "title": "Managers by Risk Rating", "category": "RiskRating", "value": "Managers Under Review"}
+      ],
+      "slicers": ["Region", "AssetClass", "ReviewStatus", "Strategy"]
+    },
+    {
+      "name": "Manager Diligence",
+      "visuals": [
+        {"type": "table", "title": "Manager Review Register", "columns": ["ManagerName", "AssetClass", "Region", "ReviewStatus", "RiskRating", "QuestionnaireCompletionPct", "OpenFindings", "AUM_USD_M"]}
+      ],
+      "slicers": ["Region", "AssetClass", "RiskRating", "ReviewStatus"]
+    },
+    {
+      "name": "Risk & Findings",
+      "visuals": [
+        {"type": "bar", "title": "Open Findings by Risk Rating", "category": "RiskRating", "value": "Open Findings"},
+        {"type": "table", "title": "High-Risk Manager Register", "filter": "RiskRating = High", "columns": ["ManagerName", "Region", "AssetClass", "ReviewStatus", "OpenFindings", "AUM_USD_M"]},
+        {"type": "card", "title": "High-Risk Managers", "measure": "High-Risk Managers"},
+        {"type": "card", "title": "High-Risk AUM (USD M)", "measure": "High-Risk AUM (USD M)"}
+      ],
+      "slicers": ["Region", "AssetClass", "ReviewStatus"]
+    }
+  ]
+}
