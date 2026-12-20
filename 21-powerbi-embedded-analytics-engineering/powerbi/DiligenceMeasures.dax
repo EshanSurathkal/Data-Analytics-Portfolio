@@ -1,0 +1,48 @@
+Total AUM (USD M) =
+SUM ( DimManager[AUM_USD_M] )
+
+Managers Under Review =
+DISTINCTCOUNT ( DimManager[ManagerId] )
+
+Completed Reviews =
+CALCULATE (
+    DISTINCTCOUNT ( DimManager[ManagerId] ),
+    DimManager[ReviewStatus] = "Completed"
+)
+
+In Progress Reviews =
+CALCULATE (
+    DISTINCTCOUNT ( DimManager[ManagerId] ),
+    DimManager[ReviewStatus] = "In Progress"
+)
+
+Pending Reviews =
+CALCULATE (
+    DISTINCTCOUNT ( DimManager[ManagerId] ),
+    DimManager[ReviewStatus] = "Pending"
+)
+
+Completion % =
+DIVIDE (
+    AVERAGE ( DimManager[QuestionnaireCompletionPct] ),
+    100,
+    0
+)
+
+Open Findings =
+SUM ( DimManager[OpenFindings] )
+
+High-Risk Managers =
+CALCULATE (
+    DISTINCTCOUNT ( DimManager[ManagerId] ),
+    DimManager[RiskRating] = "High"
+)
+
+High-Risk AUM (USD M) =
+CALCULATE (
+    [Total AUM (USD M)],
+    DimManager[RiskRating] = "High"
+)
+
+Average Findings per Manager =
+DIVIDE ( [Open Findings], [Managers Under Review], 0 )
