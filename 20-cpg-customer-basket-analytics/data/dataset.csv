@@ -1,0 +1,1801 @@
+transaction_id,transaction_date,customer_id,city,channel,category,sku,quantity,selling_price_inr,discount_pct
+TX-1,2025-05-18,C-233,Bengaluru,Store,Beverages,Juice 1L,3,110,0
+TX-2,2025-04-14,C-321,Pune,Store,Beverages,Juice 1L,3,110,8
+TX-3,2025-03-14,C-243,Bengaluru,Store,Beverages,Juice 1L,3,110,11
+TX-4,2025-01-14,C-71,Pune,Store,Beverages,Juice 1L,2,110,6
+TX-5,2025-05-01,C-55,Mumbai,Store,Beverages,Juice 1L,3,110,0
+TX-6,2025-06-12,C-216,Pune,E-commerce,Beverages,Juice 1L,2,110,18
+TX-7,2025-05-16,C-125,Mumbai,Store,Home Care,Detergent 1kg,1,140,9
+TX-8,2025-04-09,C-181,Pune,Store,Snacks,Namkeen 200g,2,65,0
+TX-9,2025-05-14,C-217,Delhi,Store,Snacks,Namkeen 200g,1,65,23
+TX-10,2025-03-11,C-259,Hyderabad,Store,Beverages,Juice 1L,3,110,0
+TX-11,2025-04-13,C-169,Hyderabad,Store,Home Care,Detergent 1kg,4,140,12
+TX-12,2025-01-25,C-342,Delhi,E-commerce,Snacks,Chips 60g,1,22,11
+TX-13,2025-04-10,C-48,Bengaluru,E-commerce,Snacks,Namkeen 200g,1,65,6
+TX-14,2025-05-07,C-195,Mumbai,Store,Snacks,Chips 60g,2,22,0
+TX-15,2025-05-12,C-84,Hyderabad,E-commerce,Beverages,Juice 1L,3,110,0
+TX-16,2025-04-30,C-342,Delhi,E-commerce,Snacks,Chips 60g,4,22,0
+TX-17,2025-04-05,C-84,Hyderabad,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-18,2025-05-15,C-95,Mumbai,Store,Snacks,Namkeen 200g,4,65,0
+TX-19,2025-02-02,C-33,Bengaluru,Store,Home Care,Detergent 1kg,4,140,0
+TX-20,2025-04-17,C-318,Bengaluru,E-commerce,Snacks,Chips 60g,2,22,12
+TX-21,2025-01-31,C-56,Pune,E-commerce,Home Care,Detergent 1kg,4,140,18
+TX-22,2025-03-26,C-224,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,0
+TX-23,2025-03-14,C-32,Delhi,E-commerce,Beverages,Juice 1L,2,110,0
+TX-24,2025-02-03,C-252,Delhi,E-commerce,Snacks,Chips 60g,3,22,23
+TX-25,2025-05-29,C-272,Delhi,E-commerce,Snacks,Namkeen 200g,2,65,17
+TX-26,2025-03-15,C-303,Bengaluru,Store,Snacks,Chips 60g,1,22,0
+TX-27,2025-03-21,C-277,Delhi,Store,Home Care,Detergent 1kg,3,140,14
+TX-28,2025-03-19,C-170,Mumbai,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-29,2025-02-18,C-233,Bengaluru,Store,Snacks,Namkeen 200g,3,65,0
+TX-30,2025-03-04,C-24,Hyderabad,E-commerce,Home Care,Detergent 1kg,1,140,11
+TX-31,2025-03-13,C-237,Delhi,Store,Home Care,Detergent 1kg,4,140,0
+TX-32,2025-02-06,C-118,Bengaluru,E-commerce,Beverages,Juice 1L,1,110,0
+TX-33,2025-06-23,C-124,Hyderabad,E-commerce,Snacks,Chips 60g,3,22,0
+TX-34,2025-06-05,C-230,Mumbai,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-35,2025-05-18,C-246,Pune,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-36,2025-01-22,C-305,Mumbai,Store,Snacks,Namkeen 200g,1,65,11
+TX-37,2025-06-12,C-339,Hyderabad,Store,Snacks,Namkeen 200g,3,65,0
+TX-38,2025-01-21,C-103,Bengaluru,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-39,2025-02-02,C-310,Mumbai,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-40,2025-01-26,C-238,Bengaluru,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-41,2025-04-14,C-138,Bengaluru,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-42,2025-05-08,C-10,Mumbai,E-commerce,Home Care,Detergent 1kg,3,140,22
+TX-43,2025-04-21,C-348,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-44,2025-04-17,C-281,Pune,Store,Home Care,Detergent 1kg,2,140,0
+TX-45,2025-06-01,C-153,Bengaluru,Store,Home Care,Detergent 1kg,3,140,0
+TX-46,2025-06-07,C-97,Delhi,Store,Personal Care,Shampoo 180ml,4,160,12
+TX-47,2025-03-30,C-235,Mumbai,Store,Snacks,Namkeen 200g,4,65,20
+TX-48,2025-03-31,C-70,Mumbai,E-commerce,Personal Care,Shampoo 180ml,2,160,22
+TX-49,2025-01-16,C-10,Mumbai,E-commerce,Beverages,Juice 1L,2,110,0
+TX-50,2025-03-10,C-350,Mumbai,E-commerce,Beverages,Juice 1L,3,110,0
+TX-51,2025-02-17,C-340,Mumbai,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-52,2025-03-04,C-172,Delhi,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-53,2025-04-28,C-343,Bengaluru,Store,Beverages,Juice 1L,3,110,0
+TX-54,2025-06-11,C-252,Delhi,E-commerce,Snacks,Namkeen 200g,3,65,10
+TX-55,2025-02-21,C-341,Pune,Store,Snacks,Namkeen 200g,1,65,0
+TX-56,2025-03-18,C-341,Pune,Store,Snacks,Namkeen 200g,4,65,0
+TX-57,2025-06-12,C-143,Bengaluru,Store,Beverages,Juice 1L,1,110,0
+TX-58,2025-02-26,C-76,Pune,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-59,2025-03-18,C-295,Mumbai,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-60,2025-05-11,C-219,Hyderabad,Store,Personal Care,Shampoo 180ml,1,160,15
+TX-61,2025-04-06,C-161,Pune,Store,Beverages,Juice 1L,4,110,0
+TX-62,2025-06-03,C-312,Delhi,E-commerce,Snacks,Namkeen 200g,1,65,14
+TX-63,2025-03-22,C-93,Bengaluru,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-64,2025-06-08,C-56,Pune,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-65,2025-06-24,C-153,Bengaluru,Store,Beverages,Juice 1L,1,110,0
+TX-66,2025-04-24,C-66,Pune,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-67,2025-01-21,C-229,Hyderabad,Store,Home Care,Detergent 1kg,3,140,5
+TX-68,2025-04-01,C-188,Bengaluru,E-commerce,Beverages,Juice 1L,1,110,0
+TX-69,2025-05-06,C-341,Pune,Store,Snacks,Chips 60g,3,22,0
+TX-70,2025-02-21,C-86,Pune,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-71,2025-02-06,C-265,Mumbai,Store,Personal Care,Shampoo 180ml,2,160,14
+TX-72,2025-05-08,C-5,Mumbai,Store,Snacks,Chips 60g,2,22,15
+TX-73,2025-02-23,C-116,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,10
+TX-74,2025-03-27,C-169,Hyderabad,Store,Snacks,Chips 60g,2,22,14
+TX-75,2025-03-23,C-239,Hyderabad,Store,Home Care,Detergent 1kg,3,140,0
+TX-76,2025-04-19,C-279,Hyderabad,Store,Snacks,Namkeen 200g,1,65,14
+TX-77,2025-01-01,C-125,Mumbai,Store,Home Care,Detergent 1kg,4,140,0
+TX-78,2025-01-12,C-9,Hyderabad,Store,Home Care,Detergent 1kg,1,140,22
+TX-79,2025-06-09,C-304,Hyderabad,E-commerce,Snacks,Chips 60g,2,22,0
+TX-80,2025-02-26,C-111,Pune,Store,Snacks,Chips 60g,4,22,0
+TX-81,2025-03-11,C-201,Pune,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-82,2025-02-06,C-343,Bengaluru,Store,Beverages,Juice 1L,1,110,0
+TX-83,2025-05-09,C-285,Mumbai,Store,Beverages,Juice 1L,1,110,7
+TX-84,2025-04-15,C-234,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-85,2025-03-02,C-319,Hyderabad,Store,Snacks,Chips 60g,4,22,0
+TX-86,2025-04-08,C-160,Mumbai,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-87,2025-03-24,C-32,Delhi,E-commerce,Snacks,Chips 60g,1,22,0
+TX-88,2025-03-04,C-35,Mumbai,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-89,2025-01-24,C-198,Bengaluru,E-commerce,Snacks,Chips 60g,3,22,0
+TX-90,2025-05-15,C-329,Hyderabad,Store,Home Care,Detergent 1kg,2,140,0
+TX-91,2025-05-28,C-234,Hyderabad,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-92,2025-05-06,C-311,Pune,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-93,2025-03-02,C-121,Pune,Store,Snacks,Namkeen 200g,2,65,0
+TX-94,2025-02-19,C-314,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,0
+TX-95,2025-04-02,C-231,Pune,Store,Home Care,Detergent 1kg,2,140,0
+TX-96,2025-04-28,C-341,Pune,Store,Home Care,Detergent 1kg,2,140,0
+TX-97,2025-03-26,C-141,Pune,Store,Snacks,Chips 60g,4,22,0
+TX-98,2025-04-10,C-53,Bengaluru,Store,Snacks,Namkeen 200g,1,65,13
+TX-99,2025-02-28,C-131,Pune,Store,Beverages,Juice 1L,3,110,21
+TX-100,2025-06-15,C-14,Hyderabad,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-101,2025-02-18,C-56,Pune,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-102,2025-03-31,C-118,Bengaluru,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-103,2025-05-09,C-232,Delhi,E-commerce,Beverages,Juice 1L,1,110,0
+TX-104,2025-03-17,C-8,Bengaluru,E-commerce,Beverages,Juice 1L,4,110,0
+TX-105,2025-02-11,C-276,Pune,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-106,2025-02-08,C-126,Pune,E-commerce,Personal Care,Shampoo 180ml,1,160,15
+TX-107,2025-05-25,C-37,Delhi,Store,Home Care,Detergent 1kg,1,140,0
+TX-108,2025-05-21,C-177,Delhi,Store,Snacks,Namkeen 200g,1,65,22
+TX-109,2025-01-27,C-108,Bengaluru,E-commerce,Snacks,Namkeen 200g,2,65,8
+TX-110,2025-04-30,C-179,Hyderabad,Store,Home Care,Detergent 1kg,4,140,8
+TX-111,2025-03-15,C-7,Delhi,Store,Beverages,Juice 1L,4,110,21
+TX-112,2025-05-24,C-339,Hyderabad,Store,Home Care,Detergent 1kg,4,140,0
+TX-113,2025-01-15,C-90,Mumbai,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-114,2025-01-24,C-101,Pune,Store,Snacks,Namkeen 200g,4,65,0
+TX-115,2025-04-15,C-198,Bengaluru,E-commerce,Snacks,Namkeen 200g,2,65,21
+TX-116,2025-01-17,C-59,Hyderabad,Store,Snacks,Namkeen 200g,3,65,0
+TX-117,2025-04-02,C-194,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,0
+TX-118,2025-04-17,C-291,Pune,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-119,2025-04-05,C-289,Hyderabad,Store,Home Care,Detergent 1kg,1,140,0
+TX-120,2025-02-22,C-51,Pune,Store,Snacks,Chips 60g,1,22,0
+TX-121,2025-01-31,C-122,Delhi,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-122,2025-04-05,C-58,Bengaluru,E-commerce,Snacks,Chips 60g,4,22,0
+TX-123,2025-06-14,C-166,Pune,E-commerce,Snacks,Chips 60g,3,22,0
+TX-124,2025-06-22,C-82,Delhi,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-125,2025-06-18,C-299,Hyderabad,Store,Home Care,Detergent 1kg,2,140,14
+TX-126,2025-03-06,C-339,Hyderabad,Store,Beverages,Juice 1L,1,110,0
+TX-127,2025-03-07,C-19,Hyderabad,Store,Beverages,Juice 1L,4,110,19
+TX-128,2025-01-09,C-298,Bengaluru,E-commerce,Snacks,Chips 60g,3,22,0
+TX-129,2025-01-24,C-116,Pune,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-130,2025-03-30,C-51,Pune,Store,Home Care,Detergent 1kg,4,140,11
+TX-131,2025-03-22,C-134,Hyderabad,E-commerce,Home Care,Detergent 1kg,2,140,24
+TX-132,2025-04-23,C-21,Pune,Store,Home Care,Detergent 1kg,1,140,0
+TX-133,2025-01-03,C-260,Mumbai,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-134,2025-05-19,C-110,Mumbai,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-135,2025-02-04,C-341,Pune,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-136,2025-03-08,C-49,Hyderabad,Store,Home Care,Detergent 1kg,1,140,25
+TX-137,2025-06-04,C-225,Mumbai,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-138,2025-02-26,C-255,Mumbai,Store,Snacks,Chips 60g,3,22,0
+TX-139,2025-06-28,C-178,Bengaluru,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-140,2025-04-04,C-128,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-141,2025-02-07,C-17,Delhi,Store,Snacks,Namkeen 200g,1,65,0
+TX-142,2025-05-29,C-132,Delhi,E-commerce,Snacks,Chips 60g,1,22,0
+TX-143,2025-04-10,C-161,Pune,Store,Snacks,Namkeen 200g,1,65,8
+TX-144,2025-04-21,C-278,Bengaluru,E-commerce,Beverages,Juice 1L,3,110,0
+TX-145,2025-06-22,C-338,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-146,2025-06-12,C-176,Pune,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-147,2025-04-07,C-273,Bengaluru,Store,Home Care,Detergent 1kg,4,140,0
+TX-148,2025-03-02,C-317,Delhi,Store,Snacks,Namkeen 200g,4,65,7
+TX-149,2025-02-26,C-325,Mumbai,Store,Snacks,Chips 60g,4,22,0
+TX-150,2025-03-02,C-37,Delhi,Store,Snacks,Chips 60g,3,22,0
+TX-151,2025-02-14,C-322,Delhi,E-commerce,Home Care,Detergent 1kg,2,140,13
+TX-152,2025-06-16,C-268,Bengaluru,E-commerce,Snacks,Chips 60g,4,22,11
+TX-153,2025-06-18,C-104,Hyderabad,E-commerce,Snacks,Namkeen 200g,3,65,20
+TX-154,2025-01-30,C-196,Pune,E-commerce,Beverages,Juice 1L,2,110,0
+TX-155,2025-06-19,C-107,Delhi,Store,Beverages,Juice 1L,4,110,0
+TX-156,2025-06-17,C-296,Pune,E-commerce,Beverages,Juice 1L,2,110,0
+TX-157,2025-05-07,C-16,Pune,E-commerce,Snacks,Chips 60g,1,22,0
+TX-158,2025-04-02,C-348,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-159,2025-02-21,C-82,Delhi,E-commerce,Beverages,Juice 1L,2,110,0
+TX-160,2025-06-12,C-36,Pune,E-commerce,Beverages,Juice 1L,4,110,0
+TX-161,2025-02-01,C-238,Bengaluru,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-162,2025-06-26,C-40,Mumbai,E-commerce,Beverages,Juice 1L,1,110,0
+TX-163,2025-05-21,C-63,Bengaluru,Store,Snacks,Chips 60g,2,22,0
+TX-164,2025-01-22,C-246,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-165,2025-05-07,C-39,Hyderabad,Store,Home Care,Detergent 1kg,2,140,0
+TX-166,2025-06-04,C-20,Mumbai,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-167,2025-03-01,C-52,Delhi,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-168,2025-04-07,C-2,Delhi,E-commerce,Beverages,Juice 1L,4,110,0
+TX-169,2025-04-05,C-3,Bengaluru,Store,Snacks,Chips 60g,4,22,0
+TX-170,2025-03-31,C-229,Hyderabad,Store,Snacks,Namkeen 200g,4,65,0
+TX-171,2025-04-05,C-251,Pune,Store,Snacks,Namkeen 200g,4,65,0
+TX-172,2025-04-05,C-207,Delhi,Store,Personal Care,Shampoo 180ml,3,160,15
+TX-173,2025-04-18,C-61,Pune,Store,Beverages,Juice 1L,2,110,0
+TX-174,2025-05-23,C-66,Pune,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-175,2025-02-16,C-290,Mumbai,E-commerce,Beverages,Juice 1L,4,110,0
+TX-176,2025-03-24,C-191,Pune,Store,Home Care,Detergent 1kg,4,140,8
+TX-177,2025-05-18,C-131,Pune,Store,Snacks,Namkeen 200g,1,65,23
+TX-178,2025-02-18,C-279,Hyderabad,Store,Beverages,Juice 1L,3,110,0
+TX-179,2025-02-01,C-84,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-180,2025-05-19,C-104,Hyderabad,E-commerce,Beverages,Juice 1L,1,110,19
+TX-181,2025-04-13,C-103,Bengaluru,Store,Personal Care,Shampoo 180ml,1,160,6
+TX-182,2025-05-16,C-324,Hyderabad,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-183,2025-03-02,C-100,Mumbai,E-commerce,Snacks,Namkeen 200g,3,65,8
+TX-184,2025-01-18,C-2,Delhi,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-185,2025-06-19,C-168,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,1,160,23
+TX-186,2025-04-19,C-278,Bengaluru,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-187,2025-01-25,C-237,Delhi,Store,Snacks,Namkeen 200g,1,65,0
+TX-188,2025-01-27,C-47,Delhi,Store,Beverages,Juice 1L,3,110,0
+TX-189,2025-02-12,C-207,Delhi,Store,Snacks,Namkeen 200g,1,65,0
+TX-190,2025-02-17,C-280,Mumbai,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-191,2025-06-20,C-252,Delhi,E-commerce,Beverages,Juice 1L,1,110,0
+TX-192,2025-01-27,C-186,Pune,E-commerce,Snacks,Namkeen 200g,3,65,21
+TX-193,2025-03-12,C-157,Delhi,Store,Home Care,Detergent 1kg,2,140,11
+TX-194,2025-04-06,C-26,Pune,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-195,2025-06-27,C-299,Hyderabad,Store,Beverages,Juice 1L,1,110,0
+TX-196,2025-05-05,C-262,Delhi,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-197,2025-02-06,C-130,Mumbai,E-commerce,Home Care,Detergent 1kg,2,140,0
+TX-198,2025-05-08,C-119,Hyderabad,Store,Home Care,Detergent 1kg,2,140,6
+TX-199,2025-01-09,C-316,Pune,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-200,2025-01-20,C-235,Mumbai,Store,Snacks,Namkeen 200g,3,65,0
+TX-201,2025-01-08,C-10,Mumbai,E-commerce,Beverages,Juice 1L,2,110,0
+TX-202,2025-05-05,C-99,Hyderabad,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-203,2025-04-14,C-324,Hyderabad,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-204,2025-04-16,C-110,Mumbai,E-commerce,Beverages,Juice 1L,4,110,0
+TX-205,2025-02-22,C-154,Hyderabad,E-commerce,Snacks,Namkeen 200g,1,65,25
+TX-206,2025-01-23,C-231,Pune,Store,Home Care,Detergent 1kg,2,140,13
+TX-207,2025-04-05,C-101,Pune,Store,Snacks,Chips 60g,2,22,0
+TX-208,2025-06-25,C-279,Hyderabad,Store,Home Care,Detergent 1kg,4,140,23
+TX-209,2025-03-13,C-73,Bengaluru,Store,Personal Care,Shampoo 180ml,1,160,24
+TX-210,2025-01-18,C-199,Hyderabad,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-211,2025-05-29,C-144,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-212,2025-05-14,C-341,Pune,Store,Snacks,Chips 60g,4,22,11
+TX-213,2025-06-19,C-8,Bengaluru,E-commerce,Home Care,Detergent 1kg,3,140,16
+TX-214,2025-01-02,C-189,Hyderabad,Store,Snacks,Chips 60g,4,22,0
+TX-215,2025-04-21,C-24,Hyderabad,E-commerce,Snacks,Chips 60g,4,22,12
+TX-216,2025-02-27,C-320,Mumbai,E-commerce,Beverages,Juice 1L,2,110,0
+TX-217,2025-02-27,C-307,Delhi,Store,Beverages,Juice 1L,3,110,0
+TX-218,2025-01-05,C-13,Bengaluru,Store,Snacks,Chips 60g,1,22,0
+TX-219,2025-02-18,C-70,Mumbai,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-220,2025-03-08,C-343,Bengaluru,Store,Beverages,Juice 1L,1,110,0
+TX-221,2025-06-16,C-197,Delhi,Store,Home Care,Detergent 1kg,3,140,0
+TX-222,2025-03-30,C-215,Mumbai,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-223,2025-02-10,C-66,Pune,E-commerce,Beverages,Juice 1L,2,110,0
+TX-224,2025-04-13,C-314,Hyderabad,E-commerce,Beverages,Juice 1L,1,110,0
+TX-225,2025-02-28,C-53,Bengaluru,Store,Personal Care,Shampoo 180ml,1,160,17
+TX-226,2025-01-19,C-58,Bengaluru,E-commerce,Beverages,Juice 1L,3,110,0
+TX-227,2025-01-06,C-338,Bengaluru,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-228,2025-05-02,C-164,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-229,2025-04-10,C-6,Pune,E-commerce,Snacks,Namkeen 200g,2,65,10
+TX-230,2025-01-06,C-228,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-231,2025-06-06,C-266,Pune,E-commerce,Snacks,Chips 60g,4,22,0
+TX-232,2025-04-20,C-189,Hyderabad,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-233,2025-01-03,C-45,Mumbai,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-234,2025-02-09,C-259,Hyderabad,Store,Snacks,Chips 60g,3,22,0
+TX-235,2025-06-10,C-208,Bengaluru,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-236,2025-06-13,C-284,Hyderabad,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-237,2025-02-03,C-338,Bengaluru,E-commerce,Home Care,Detergent 1kg,4,140,9
+TX-238,2025-03-05,C-338,Bengaluru,E-commerce,Snacks,Namkeen 200g,3,65,22
+TX-239,2025-01-15,C-134,Hyderabad,E-commerce,Beverages,Juice 1L,1,110,0
+TX-240,2025-03-08,C-160,Mumbai,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-241,2025-06-05,C-41,Pune,Store,Beverages,Juice 1L,4,110,0
+TX-242,2025-05-23,C-17,Delhi,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-243,2025-05-29,C-307,Delhi,Store,Beverages,Juice 1L,4,110,0
+TX-244,2025-05-29,C-325,Mumbai,Store,Beverages,Juice 1L,2,110,0
+TX-245,2025-05-12,C-13,Bengaluru,Store,Snacks,Chips 60g,4,22,0
+TX-246,2025-03-06,C-172,Delhi,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-247,2025-05-17,C-54,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,0
+TX-248,2025-05-23,C-173,Bengaluru,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-249,2025-04-30,C-6,Pune,E-commerce,Beverages,Juice 1L,3,110,0
+TX-250,2025-05-07,C-254,Hyderabad,E-commerce,Beverages,Juice 1L,4,110,0
+TX-251,2025-06-06,C-83,Bengaluru,Store,Home Care,Detergent 1kg,2,140,0
+TX-252,2025-02-12,C-67,Delhi,Store,Beverages,Juice 1L,3,110,0
+TX-253,2025-03-13,C-205,Mumbai,Store,Snacks,Namkeen 200g,4,65,0
+TX-254,2025-04-23,C-116,Pune,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-255,2025-01-05,C-92,Delhi,E-commerce,Snacks,Chips 60g,2,22,10
+TX-256,2025-05-28,C-210,Mumbai,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-257,2025-02-24,C-1,Pune,Store,Personal Care,Shampoo 180ml,4,160,21
+TX-258,2025-02-10,C-298,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-259,2025-02-28,C-211,Pune,Store,Snacks,Namkeen 200g,1,65,0
+TX-260,2025-05-03,C-234,Hyderabad,E-commerce,Beverages,Juice 1L,4,110,15
+TX-261,2025-05-01,C-204,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,1,160,22
+TX-262,2025-03-04,C-159,Hyderabad,Store,Personal Care,Shampoo 180ml,3,160,16
+TX-263,2025-05-13,C-276,Pune,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-264,2025-03-12,C-146,Pune,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-265,2025-03-15,C-35,Mumbai,Store,Beverages,Juice 1L,2,110,0
+TX-266,2025-05-03,C-53,Bengaluru,Store,Snacks,Namkeen 200g,1,65,20
+TX-267,2025-03-02,C-224,Hyderabad,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-268,2025-01-30,C-303,Bengaluru,Store,Home Care,Detergent 1kg,4,140,0
+TX-269,2025-01-18,C-233,Bengaluru,Store,Snacks,Namkeen 200g,4,65,0
+TX-270,2025-03-20,C-221,Pune,Store,Home Care,Detergent 1kg,3,140,0
+TX-271,2025-04-15,C-20,Mumbai,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-272,2025-03-12,C-330,Mumbai,E-commerce,Beverages,Juice 1L,1,110,0
+TX-273,2025-03-08,C-204,Hyderabad,E-commerce,Snacks,Chips 60g,1,22,0
+TX-274,2025-03-26,C-197,Delhi,Store,Snacks,Chips 60g,4,22,0
+TX-275,2025-02-03,C-49,Hyderabad,Store,Snacks,Namkeen 200g,2,65,0
+TX-276,2025-02-17,C-270,Mumbai,E-commerce,Snacks,Chips 60g,1,22,0
+TX-277,2025-03-18,C-187,Delhi,Store,Beverages,Juice 1L,2,110,0
+TX-278,2025-06-05,C-123,Bengaluru,Store,Beverages,Juice 1L,1,110,16
+TX-279,2025-05-29,C-77,Delhi,Store,Snacks,Chips 60g,2,22,0
+TX-280,2025-01-30,C-58,Bengaluru,E-commerce,Snacks,Chips 60g,1,22,0
+TX-281,2025-05-20,C-2,Delhi,E-commerce,Beverages,Juice 1L,2,110,0
+TX-282,2025-01-02,C-19,Hyderabad,Store,Beverages,Juice 1L,1,110,8
+TX-283,2025-04-21,C-263,Bengaluru,Store,Snacks,Namkeen 200g,4,65,0
+TX-284,2025-01-26,C-133,Bengaluru,Store,Beverages,Juice 1L,1,110,0
+TX-285,2025-04-24,C-295,Mumbai,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-286,2025-04-15,C-169,Hyderabad,Store,Beverages,Juice 1L,2,110,0
+TX-287,2025-03-27,C-19,Hyderabad,Store,Home Care,Detergent 1kg,2,140,0
+TX-288,2025-04-07,C-136,Pune,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-289,2025-01-24,C-127,Delhi,Store,Home Care,Detergent 1kg,4,140,0
+TX-290,2025-06-24,C-59,Hyderabad,Store,Home Care,Detergent 1kg,3,140,16
+TX-291,2025-02-20,C-201,Pune,Store,Beverages,Juice 1L,4,110,0
+TX-292,2025-01-08,C-125,Mumbai,Store,Snacks,Chips 60g,3,22,0
+TX-293,2025-05-27,C-12,Delhi,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-294,2025-05-22,C-6,Pune,E-commerce,Personal Care,Shampoo 180ml,1,160,24
+TX-295,2025-02-19,C-156,Pune,E-commerce,Personal Care,Shampoo 180ml,1,160,19
+TX-296,2025-05-07,C-47,Delhi,Store,Snacks,Chips 60g,2,22,13
+TX-297,2025-05-31,C-125,Mumbai,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-298,2025-04-28,C-223,Bengaluru,Store,Snacks,Chips 60g,2,22,0
+TX-299,2025-01-22,C-164,Hyderabad,E-commerce,Snacks,Chips 60g,3,22,0
+TX-300,2025-03-07,C-167,Delhi,Store,Home Care,Detergent 1kg,3,140,0
+TX-301,2025-03-18,C-255,Mumbai,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-302,2025-06-09,C-66,Pune,E-commerce,Beverages,Juice 1L,4,110,7
+TX-303,2025-03-08,C-117,Delhi,Store,Home Care,Detergent 1kg,4,140,0
+TX-304,2025-05-22,C-86,Pune,E-commerce,Snacks,Chips 60g,3,22,0
+TX-305,2025-04-02,C-323,Bengaluru,Store,Snacks,Namkeen 200g,4,65,0
+TX-306,2025-03-31,C-115,Mumbai,Store,Snacks,Namkeen 200g,1,65,0
+TX-307,2025-03-26,C-133,Bengaluru,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-308,2025-03-22,C-62,Delhi,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-309,2025-03-07,C-107,Delhi,Store,Snacks,Chips 60g,4,22,0
+TX-310,2025-05-08,C-214,Hyderabad,E-commerce,Snacks,Chips 60g,4,22,0
+TX-311,2025-01-29,C-133,Bengaluru,Store,Beverages,Juice 1L,4,110,0
+TX-312,2025-05-18,C-258,Bengaluru,E-commerce,Home Care,Detergent 1kg,2,140,0
+TX-313,2025-05-19,C-290,Mumbai,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-314,2025-05-12,C-319,Hyderabad,Store,Snacks,Chips 60g,2,22,0
+TX-315,2025-01-27,C-336,Pune,E-commerce,Beverages,Juice 1L,1,110,0
+TX-316,2025-01-09,C-303,Bengaluru,Store,Snacks,Namkeen 200g,3,65,0
+TX-317,2025-04-20,C-302,Delhi,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-318,2025-04-12,C-134,Hyderabad,E-commerce,Snacks,Chips 60g,3,22,18
+TX-319,2025-04-04,C-214,Hyderabad,E-commerce,Snacks,Chips 60g,2,22,0
+TX-320,2025-05-23,C-130,Mumbai,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-321,2025-05-28,C-311,Pune,Store,Personal Care,Shampoo 180ml,2,160,7
+TX-322,2025-04-22,C-238,Bengaluru,E-commerce,Snacks,Chips 60g,1,22,8
+TX-323,2025-04-13,C-173,Bengaluru,Store,Personal Care,Shampoo 180ml,3,160,8
+TX-324,2025-04-05,C-88,Bengaluru,E-commerce,Beverages,Juice 1L,1,110,0
+TX-325,2025-04-23,C-263,Bengaluru,Store,Snacks,Namkeen 200g,2,65,0
+TX-326,2025-02-24,C-116,Pune,E-commerce,Personal Care,Shampoo 180ml,1,160,11
+TX-327,2025-03-10,C-227,Delhi,Store,Home Care,Detergent 1kg,1,140,13
+TX-328,2025-03-17,C-44,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,0
+TX-329,2025-02-19,C-323,Bengaluru,Store,Home Care,Detergent 1kg,1,140,0
+TX-330,2025-03-14,C-115,Mumbai,Store,Beverages,Juice 1L,3,110,0
+TX-331,2025-01-03,C-329,Hyderabad,Store,Snacks,Chips 60g,1,22,0
+TX-332,2025-01-07,C-192,Delhi,E-commerce,Home Care,Detergent 1kg,4,140,14
+TX-333,2025-06-09,C-71,Pune,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-334,2025-05-23,C-71,Pune,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-335,2025-02-26,C-323,Bengaluru,Store,Home Care,Detergent 1kg,4,140,0
+TX-336,2025-04-24,C-32,Delhi,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-337,2025-01-03,C-12,Delhi,E-commerce,Snacks,Chips 60g,1,22,0
+TX-338,2025-06-09,C-77,Delhi,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-339,2025-04-06,C-280,Mumbai,E-commerce,Snacks,Chips 60g,3,22,0
+TX-340,2025-06-12,C-313,Bengaluru,Store,Snacks,Namkeen 200g,1,65,0
+TX-341,2025-06-23,C-345,Mumbai,Store,Snacks,Namkeen 200g,2,65,0
+TX-342,2025-06-27,C-29,Hyderabad,Store,Home Care,Detergent 1kg,2,140,0
+TX-343,2025-01-14,C-207,Delhi,Store,Snacks,Namkeen 200g,4,65,0
+TX-344,2025-05-26,C-218,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,2,160,18
+TX-345,2025-04-07,C-227,Delhi,Store,Snacks,Namkeen 200g,1,65,21
+TX-346,2025-04-24,C-348,Bengaluru,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-347,2025-05-15,C-256,Pune,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-348,2025-01-02,C-177,Delhi,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-349,2025-05-12,C-104,Hyderabad,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-350,2025-01-15,C-83,Bengaluru,Store,Home Care,Detergent 1kg,1,140,0
+TX-351,2025-06-26,C-301,Pune,Store,Beverages,Juice 1L,3,110,0
+TX-352,2025-05-12,C-188,Bengaluru,E-commerce,Snacks,Chips 60g,3,22,0
+TX-353,2025-01-26,C-145,Mumbai,Store,Beverages,Juice 1L,3,110,22
+TX-354,2025-06-24,C-274,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,3,160,19
+TX-355,2025-04-10,C-85,Mumbai,Store,Home Care,Detergent 1kg,1,140,21
+TX-356,2025-06-21,C-300,Mumbai,E-commerce,Beverages,Juice 1L,4,110,0
+TX-357,2025-01-26,C-235,Mumbai,Store,Home Care,Detergent 1kg,2,140,0
+TX-358,2025-05-02,C-325,Mumbai,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-359,2025-06-28,C-166,Pune,E-commerce,Beverages,Juice 1L,4,110,0
+TX-360,2025-01-29,C-60,Mumbai,E-commerce,Snacks,Chips 60g,2,22,15
+TX-361,2025-06-02,C-169,Hyderabad,Store,Home Care,Detergent 1kg,2,140,8
+TX-362,2025-03-08,C-66,Pune,E-commerce,Snacks,Chips 60g,1,22,0
+TX-363,2025-06-06,C-327,Delhi,Store,Snacks,Namkeen 200g,3,65,10
+TX-364,2025-03-29,C-221,Pune,Store,Home Care,Detergent 1kg,2,140,0
+TX-365,2025-01-14,C-57,Delhi,Store,Snacks,Chips 60g,3,22,0
+TX-366,2025-03-03,C-235,Mumbai,Store,Home Care,Detergent 1kg,3,140,9
+TX-367,2025-06-17,C-190,Mumbai,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-368,2025-05-11,C-24,Hyderabad,E-commerce,Snacks,Chips 60g,1,22,0
+TX-369,2025-05-18,C-192,Delhi,E-commerce,Snacks,Chips 60g,3,22,0
+TX-370,2025-02-23,C-234,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,3,160,14
+TX-371,2025-04-13,C-139,Hyderabad,Store,Snacks,Chips 60g,1,22,17
+TX-372,2025-04-02,C-262,Delhi,E-commerce,Snacks,Chips 60g,3,22,0
+TX-373,2025-02-24,C-143,Bengaluru,Store,Snacks,Namkeen 200g,1,65,0
+TX-374,2025-06-21,C-29,Hyderabad,Store,Home Care,Detergent 1kg,2,140,20
+TX-375,2025-05-06,C-317,Delhi,Store,Home Care,Detergent 1kg,3,140,0
+TX-376,2025-04-20,C-319,Hyderabad,Store,Beverages,Juice 1L,1,110,0
+TX-377,2025-06-10,C-195,Mumbai,Store,Beverages,Juice 1L,2,110,0
+TX-378,2025-06-04,C-101,Pune,Store,Snacks,Namkeen 200g,3,65,0
+TX-379,2025-02-02,C-192,Delhi,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-380,2025-06-26,C-123,Bengaluru,Store,Snacks,Namkeen 200g,3,65,19
+TX-381,2025-01-25,C-47,Delhi,Store,Snacks,Namkeen 200g,1,65,0
+TX-382,2025-04-20,C-235,Mumbai,Store,Home Care,Detergent 1kg,2,140,0
+TX-383,2025-06-18,C-198,Bengaluru,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-384,2025-05-17,C-339,Hyderabad,Store,Snacks,Chips 60g,2,22,10
+TX-385,2025-05-27,C-91,Pune,Store,Snacks,Namkeen 200g,3,65,0
+TX-386,2025-06-26,C-185,Mumbai,Store,Snacks,Namkeen 200g,4,65,0
+TX-387,2025-06-14,C-130,Mumbai,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-388,2025-01-25,C-311,Pune,Store,Snacks,Namkeen 200g,2,65,0
+TX-389,2025-01-17,C-104,Hyderabad,E-commerce,Home Care,Detergent 1kg,2,140,14
+TX-390,2025-05-28,C-104,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-391,2025-04-06,C-5,Mumbai,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-392,2025-06-20,C-197,Delhi,Store,Beverages,Juice 1L,4,110,0
+TX-393,2025-04-07,C-161,Pune,Store,Snacks,Namkeen 200g,1,65,0
+TX-394,2025-05-31,C-106,Pune,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-395,2025-04-07,C-122,Delhi,E-commerce,Snacks,Chips 60g,1,22,13
+TX-396,2025-02-08,C-182,Delhi,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-397,2025-04-05,C-139,Hyderabad,Store,Home Care,Detergent 1kg,2,140,0
+TX-398,2025-04-26,C-237,Delhi,Store,Snacks,Namkeen 200g,3,65,0
+TX-399,2025-06-27,C-198,Bengaluru,E-commerce,Beverages,Juice 1L,1,110,0
+TX-400,2025-03-26,C-1,Pune,Store,Personal Care,Shampoo 180ml,3,160,13
+TX-401,2025-05-04,C-337,Delhi,Store,Home Care,Detergent 1kg,4,140,22
+TX-402,2025-04-27,C-33,Bengaluru,Store,Snacks,Namkeen 200g,3,65,0
+TX-403,2025-01-02,C-43,Bengaluru,Store,Home Care,Detergent 1kg,2,140,14
+TX-404,2025-04-05,C-263,Bengaluru,Store,Snacks,Chips 60g,1,22,0
+TX-405,2025-01-19,C-231,Pune,Store,Beverages,Juice 1L,1,110,0
+TX-406,2025-02-26,C-187,Delhi,Store,Snacks,Chips 60g,1,22,0
+TX-407,2025-02-11,C-75,Mumbai,Store,Home Care,Detergent 1kg,3,140,0
+TX-408,2025-06-23,C-64,Hyderabad,E-commerce,Beverages,Juice 1L,3,110,13
+TX-409,2025-02-13,C-15,Mumbai,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-410,2025-06-11,C-325,Mumbai,Store,Beverages,Juice 1L,2,110,0
+TX-411,2025-03-05,C-115,Mumbai,Store,Beverages,Juice 1L,2,110,14
+TX-412,2025-05-19,C-339,Hyderabad,Store,Home Care,Detergent 1kg,4,140,0
+TX-413,2025-03-27,C-250,Mumbai,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-414,2025-06-20,C-283,Bengaluru,Store,Home Care,Detergent 1kg,3,140,18
+TX-415,2025-04-09,C-317,Delhi,Store,Home Care,Detergent 1kg,4,140,0
+TX-416,2025-05-25,C-326,Pune,E-commerce,Snacks,Chips 60g,4,22,0
+TX-417,2025-05-10,C-164,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,0
+TX-418,2025-06-15,C-332,Delhi,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-419,2025-03-07,C-323,Bengaluru,Store,Beverages,Juice 1L,4,110,0
+TX-420,2025-05-25,C-85,Mumbai,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-421,2025-06-24,C-21,Pune,Store,Home Care,Detergent 1kg,2,140,0
+TX-422,2025-02-13,C-284,Hyderabad,E-commerce,Beverages,Juice 1L,3,110,0
+TX-423,2025-06-24,C-252,Delhi,E-commerce,Personal Care,Shampoo 180ml,3,160,6
+TX-424,2025-02-17,C-341,Pune,Store,Beverages,Juice 1L,2,110,0
+TX-425,2025-04-21,C-325,Mumbai,Store,Home Care,Detergent 1kg,4,140,0
+TX-426,2025-03-24,C-340,Mumbai,E-commerce,Snacks,Namkeen 200g,4,65,6
+TX-427,2025-01-04,C-215,Mumbai,Store,Snacks,Chips 60g,3,22,0
+TX-428,2025-04-19,C-266,Pune,E-commerce,Beverages,Juice 1L,2,110,0
+TX-429,2025-04-06,C-213,Bengaluru,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-430,2025-05-14,C-155,Mumbai,Store,Snacks,Chips 60g,1,22,6
+TX-431,2025-06-28,C-199,Hyderabad,Store,Home Care,Detergent 1kg,3,140,0
+TX-432,2025-03-07,C-271,Pune,Store,Snacks,Chips 60g,4,22,0
+TX-433,2025-05-16,C-79,Hyderabad,Store,Personal Care,Shampoo 180ml,2,160,8
+TX-434,2025-05-06,C-16,Pune,E-commerce,Snacks,Chips 60g,4,22,0
+TX-435,2025-03-29,C-102,Delhi,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-436,2025-02-21,C-148,Bengaluru,E-commerce,Snacks,Chips 60g,4,22,0
+TX-437,2025-02-14,C-296,Pune,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-438,2025-04-15,C-109,Hyderabad,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-439,2025-01-31,C-175,Mumbai,Store,Snacks,Namkeen 200g,2,65,0
+TX-440,2025-05-19,C-266,Pune,E-commerce,Personal Care,Shampoo 180ml,3,160,21
+TX-441,2025-03-03,C-313,Bengaluru,Store,Home Care,Detergent 1kg,4,140,0
+TX-442,2025-01-13,C-287,Delhi,Store,Beverages,Juice 1L,3,110,8
+TX-443,2025-02-16,C-303,Bengaluru,Store,Snacks,Chips 60g,3,22,0
+TX-444,2025-06-17,C-137,Delhi,Store,Snacks,Namkeen 200g,4,65,0
+TX-445,2025-04-12,C-198,Bengaluru,E-commerce,Snacks,Chips 60g,2,22,0
+TX-446,2025-06-05,C-334,Hyderabad,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-447,2025-01-11,C-144,Hyderabad,E-commerce,Snacks,Chips 60g,1,22,10
+TX-448,2025-02-16,C-67,Delhi,Store,Snacks,Chips 60g,3,22,19
+TX-449,2025-05-04,C-159,Hyderabad,Store,Snacks,Namkeen 200g,3,65,0
+TX-450,2025-06-16,C-229,Hyderabad,Store,Snacks,Chips 60g,1,22,0
+TX-451,2025-03-22,C-14,Hyderabad,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-452,2025-01-17,C-286,Pune,E-commerce,Beverages,Juice 1L,3,110,0
+TX-453,2025-05-06,C-101,Pune,Store,Home Care,Detergent 1kg,1,140,0
+TX-454,2025-06-28,C-325,Mumbai,Store,Home Care,Detergent 1kg,3,140,7
+TX-455,2025-01-07,C-144,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,0
+TX-456,2025-05-30,C-184,Hyderabad,E-commerce,Snacks,Namkeen 200g,2,65,8
+TX-457,2025-02-14,C-211,Pune,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-458,2025-01-06,C-64,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-459,2025-02-11,C-130,Mumbai,E-commerce,Snacks,Chips 60g,1,22,0
+TX-460,2025-05-10,C-350,Mumbai,E-commerce,Beverages,Juice 1L,4,110,6
+TX-461,2025-05-01,C-60,Mumbai,E-commerce,Snacks,Chips 60g,2,22,0
+TX-462,2025-05-11,C-62,Delhi,E-commerce,Snacks,Chips 60g,4,22,7
+TX-463,2025-02-18,C-74,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-464,2025-01-18,C-207,Delhi,Store,Personal Care,Shampoo 180ml,4,160,5
+TX-465,2025-05-25,C-38,Bengaluru,E-commerce,Home Care,Detergent 1kg,3,140,23
+TX-466,2025-04-07,C-181,Pune,Store,Home Care,Detergent 1kg,1,140,0
+TX-467,2025-04-22,C-41,Pune,Store,Snacks,Chips 60g,2,22,14
+TX-468,2025-03-17,C-348,Bengaluru,E-commerce,Beverages,Juice 1L,3,110,12
+TX-469,2025-05-07,C-255,Mumbai,Store,Snacks,Chips 60g,2,22,16
+TX-470,2025-06-18,C-318,Bengaluru,E-commerce,Snacks,Chips 60g,1,22,0
+TX-471,2025-03-22,C-68,Bengaluru,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-472,2025-03-17,C-284,Hyderabad,E-commerce,Home Care,Detergent 1kg,1,140,13
+TX-473,2025-05-22,C-239,Hyderabad,Store,Snacks,Chips 60g,4,22,0
+TX-474,2025-01-12,C-305,Mumbai,Store,Home Care,Detergent 1kg,3,140,0
+TX-475,2025-04-12,C-249,Hyderabad,Store,Beverages,Juice 1L,1,110,0
+TX-476,2025-06-25,C-150,Mumbai,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-477,2025-05-31,C-149,Hyderabad,Store,Home Care,Detergent 1kg,1,140,0
+TX-478,2025-04-13,C-212,Delhi,E-commerce,Beverages,Juice 1L,1,110,0
+TX-479,2025-03-26,C-212,Delhi,E-commerce,Beverages,Juice 1L,4,110,0
+TX-480,2025-06-29,C-116,Pune,E-commerce,Beverages,Juice 1L,1,110,0
+TX-481,2025-02-06,C-265,Mumbai,Store,Home Care,Detergent 1kg,2,140,0
+TX-482,2025-04-28,C-1,Pune,Store,Snacks,Chips 60g,2,22,17
+TX-483,2025-06-26,C-236,Pune,E-commerce,Snacks,Namkeen 200g,4,65,10
+TX-484,2025-04-19,C-60,Mumbai,E-commerce,Personal Care,Shampoo 180ml,3,160,17
+TX-485,2025-02-09,C-227,Delhi,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-486,2025-06-09,C-349,Hyderabad,Store,Beverages,Juice 1L,2,110,0
+TX-487,2025-03-07,C-99,Hyderabad,Store,Beverages,Juice 1L,4,110,11
+TX-488,2025-01-22,C-334,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,3,160,13
+TX-489,2025-06-27,C-122,Delhi,E-commerce,Beverages,Juice 1L,3,110,0
+TX-490,2025-04-16,C-207,Delhi,Store,Snacks,Chips 60g,4,22,0
+TX-491,2025-03-20,C-261,Pune,Store,Beverages,Juice 1L,3,110,21
+TX-492,2025-04-26,C-97,Delhi,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-493,2025-04-23,C-44,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,2,160,22
+TX-494,2025-01-10,C-81,Pune,Store,Beverages,Juice 1L,4,110,0
+TX-495,2025-03-11,C-125,Mumbai,Store,Snacks,Chips 60g,3,22,0
+TX-496,2025-05-25,C-242,Delhi,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-497,2025-03-17,C-64,Hyderabad,E-commerce,Home Care,Detergent 1kg,1,140,16
+TX-498,2025-06-14,C-180,Mumbai,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-499,2025-06-25,C-340,Mumbai,E-commerce,Snacks,Chips 60g,3,22,0
+TX-500,2025-03-14,C-283,Bengaluru,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-501,2025-01-01,C-150,Mumbai,E-commerce,Beverages,Juice 1L,4,110,8
+TX-502,2025-01-23,C-312,Delhi,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-503,2025-01-13,C-177,Delhi,Store,Home Care,Detergent 1kg,4,140,0
+TX-504,2025-03-21,C-161,Pune,Store,Snacks,Chips 60g,1,22,22
+TX-505,2025-03-07,C-63,Bengaluru,Store,Home Care,Detergent 1kg,3,140,24
+TX-506,2025-02-24,C-263,Bengaluru,Store,Beverages,Juice 1L,3,110,0
+TX-507,2025-03-23,C-170,Mumbai,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-508,2025-01-09,C-327,Delhi,Store,Snacks,Namkeen 200g,4,65,0
+TX-509,2025-02-12,C-31,Pune,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-510,2025-05-28,C-238,Bengaluru,E-commerce,Snacks,Namkeen 200g,4,65,9
+TX-511,2025-05-23,C-65,Mumbai,Store,Snacks,Chips 60g,1,22,12
+TX-512,2025-05-24,C-336,Pune,E-commerce,Beverages,Juice 1L,3,110,0
+TX-513,2025-03-15,C-71,Pune,Store,Beverages,Juice 1L,4,110,0
+TX-514,2025-04-14,C-159,Hyderabad,Store,Snacks,Namkeen 200g,2,65,8
+TX-515,2025-01-18,C-158,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-516,2025-06-09,C-138,Bengaluru,E-commerce,Snacks,Chips 60g,3,22,0
+TX-517,2025-05-19,C-112,Delhi,E-commerce,Snacks,Namkeen 200g,1,65,23
+TX-518,2025-04-13,C-177,Delhi,Store,Home Care,Detergent 1kg,4,140,0
+TX-519,2025-03-10,C-267,Delhi,Store,Home Care,Detergent 1kg,2,140,0
+TX-520,2025-02-10,C-341,Pune,Store,Beverages,Juice 1L,4,110,19
+TX-521,2025-05-03,C-144,Hyderabad,E-commerce,Snacks,Chips 60g,1,22,0
+TX-522,2025-01-02,C-205,Mumbai,Store,Snacks,Namkeen 200g,2,65,21
+TX-523,2025-02-14,C-199,Hyderabad,Store,Snacks,Chips 60g,1,22,0
+TX-524,2025-06-05,C-131,Pune,Store,Home Care,Detergent 1kg,3,140,0
+TX-525,2025-03-03,C-340,Mumbai,E-commerce,Beverages,Juice 1L,4,110,0
+TX-526,2025-01-08,C-319,Hyderabad,Store,Snacks,Namkeen 200g,2,65,0
+TX-527,2025-05-03,C-206,Pune,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-528,2025-05-24,C-103,Bengaluru,Store,Personal Care,Shampoo 180ml,3,160,7
+TX-529,2025-01-02,C-258,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-530,2025-05-21,C-343,Bengaluru,Store,Snacks,Chips 60g,2,22,17
+TX-531,2025-04-15,C-296,Pune,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-532,2025-04-14,C-200,Mumbai,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-533,2025-04-03,C-188,Bengaluru,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-534,2025-03-23,C-320,Mumbai,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-535,2025-05-28,C-258,Bengaluru,E-commerce,Beverages,Juice 1L,4,110,0
+TX-536,2025-06-01,C-36,Pune,E-commerce,Snacks,Chips 60g,2,22,7
+TX-537,2025-03-02,C-212,Delhi,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-538,2025-01-31,C-322,Delhi,E-commerce,Beverages,Juice 1L,4,110,0
+TX-539,2025-06-18,C-56,Pune,E-commerce,Beverages,Juice 1L,2,110,0
+TX-540,2025-01-19,C-86,Pune,E-commerce,Snacks,Namkeen 200g,3,65,10
+TX-541,2025-02-25,C-132,Delhi,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-542,2025-02-12,C-271,Pune,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-543,2025-04-25,C-48,Bengaluru,E-commerce,Snacks,Chips 60g,4,22,0
+TX-544,2025-05-12,C-29,Hyderabad,Store,Snacks,Chips 60g,3,22,0
+TX-545,2025-03-24,C-125,Mumbai,Store,Personal Care,Shampoo 180ml,1,160,23
+TX-546,2025-05-26,C-251,Pune,Store,Snacks,Namkeen 200g,3,65,22
+TX-547,2025-06-29,C-308,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-548,2025-04-09,C-12,Delhi,E-commerce,Snacks,Namkeen 200g,3,65,13
+TX-549,2025-01-17,C-273,Bengaluru,Store,Home Care,Detergent 1kg,4,140,0
+TX-550,2025-05-15,C-124,Hyderabad,E-commerce,Snacks,Chips 60g,3,22,0
+TX-551,2025-05-12,C-13,Bengaluru,Store,Snacks,Namkeen 200g,4,65,0
+TX-552,2025-01-13,C-181,Pune,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-553,2025-03-23,C-225,Mumbai,Store,Home Care,Detergent 1kg,2,140,0
+TX-554,2025-05-17,C-235,Mumbai,Store,Home Care,Detergent 1kg,3,140,15
+TX-555,2025-02-21,C-131,Pune,Store,Beverages,Juice 1L,4,110,0
+TX-556,2025-05-09,C-139,Hyderabad,Store,Snacks,Namkeen 200g,2,65,0
+TX-557,2025-04-05,C-183,Bengaluru,Store,Beverages,Juice 1L,3,110,22
+TX-558,2025-01-10,C-289,Hyderabad,Store,Snacks,Namkeen 200g,1,65,0
+TX-559,2025-04-02,C-270,Mumbai,E-commerce,Snacks,Chips 60g,2,22,0
+TX-560,2025-01-10,C-269,Hyderabad,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-561,2025-02-02,C-63,Bengaluru,Store,Home Care,Detergent 1kg,3,140,0
+TX-562,2025-03-03,C-78,Bengaluru,E-commerce,Beverages,Juice 1L,3,110,14
+TX-563,2025-01-01,C-5,Mumbai,Store,Snacks,Namkeen 200g,2,65,0
+TX-564,2025-04-30,C-215,Mumbai,Store,Snacks,Namkeen 200g,1,65,0
+TX-565,2025-01-22,C-15,Mumbai,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-566,2025-04-10,C-80,Mumbai,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-567,2025-02-07,C-172,Delhi,E-commerce,Beverages,Juice 1L,2,110,25
+TX-568,2025-02-09,C-239,Hyderabad,Store,Personal Care,Shampoo 180ml,1,160,20
+TX-569,2025-01-09,C-234,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-570,2025-03-30,C-7,Delhi,Store,Beverages,Juice 1L,4,110,0
+TX-571,2025-06-08,C-32,Delhi,E-commerce,Snacks,Chips 60g,2,22,12
+TX-572,2025-04-19,C-173,Bengaluru,Store,Beverages,Juice 1L,3,110,0
+TX-573,2025-03-13,C-233,Bengaluru,Store,Snacks,Chips 60g,1,22,0
+TX-574,2025-05-14,C-233,Bengaluru,Store,Beverages,Juice 1L,1,110,7
+TX-575,2025-01-26,C-273,Bengaluru,Store,Home Care,Detergent 1kg,4,140,0
+TX-576,2025-05-01,C-311,Pune,Store,Snacks,Namkeen 200g,1,65,17
+TX-577,2025-06-10,C-96,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-578,2025-03-02,C-76,Pune,E-commerce,Snacks,Chips 60g,1,22,0
+TX-579,2025-05-03,C-218,Bengaluru,E-commerce,Snacks,Chips 60g,1,22,0
+TX-580,2025-04-07,C-30,Mumbai,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-581,2025-06-14,C-43,Bengaluru,Store,Snacks,Chips 60g,3,22,0
+TX-582,2025-04-08,C-94,Hyderabad,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-583,2025-01-24,C-205,Mumbai,Store,Snacks,Namkeen 200g,1,65,0
+TX-584,2025-03-15,C-44,Hyderabad,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-585,2025-01-25,C-262,Delhi,E-commerce,Personal Care,Shampoo 180ml,1,160,23
+TX-586,2025-02-28,C-331,Pune,Store,Beverages,Juice 1L,3,110,0
+TX-587,2025-01-16,C-266,Pune,E-commerce,Beverages,Juice 1L,3,110,0
+TX-588,2025-02-20,C-30,Mumbai,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-589,2025-04-07,C-79,Hyderabad,Store,Snacks,Namkeen 200g,2,65,13
+TX-590,2025-03-10,C-270,Mumbai,E-commerce,Snacks,Chips 60g,1,22,0
+TX-591,2025-05-18,C-34,Hyderabad,E-commerce,Snacks,Chips 60g,4,22,19
+TX-592,2025-06-10,C-146,Pune,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-593,2025-03-11,C-233,Bengaluru,Store,Home Care,Detergent 1kg,1,140,0
+TX-594,2025-03-14,C-163,Bengaluru,Store,Snacks,Chips 60g,2,22,17
+TX-595,2025-04-28,C-229,Hyderabad,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-596,2025-01-24,C-101,Pune,Store,Snacks,Namkeen 200g,4,65,0
+TX-597,2025-03-22,C-106,Pune,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-598,2025-01-19,C-240,Mumbai,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-599,2025-06-24,C-157,Delhi,Store,Beverages,Juice 1L,2,110,0
+TX-600,2025-05-06,C-243,Bengaluru,Store,Beverages,Juice 1L,1,110,0
+TX-601,2025-01-13,C-166,Pune,E-commerce,Personal Care,Shampoo 180ml,3,160,19
+TX-602,2025-02-06,C-220,Mumbai,E-commerce,Personal Care,Shampoo 180ml,2,160,20
+TX-603,2025-04-04,C-104,Hyderabad,E-commerce,Home Care,Detergent 1kg,3,140,11
+TX-604,2025-02-09,C-148,Bengaluru,E-commerce,Beverages,Juice 1L,3,110,0
+TX-605,2025-05-31,C-286,Pune,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-606,2025-03-21,C-123,Bengaluru,Store,Snacks,Namkeen 200g,2,65,8
+TX-607,2025-02-05,C-342,Delhi,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-608,2025-04-08,C-266,Pune,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-609,2025-05-07,C-276,Pune,E-commerce,Beverages,Juice 1L,1,110,0
+TX-610,2025-06-17,C-88,Bengaluru,E-commerce,Beverages,Juice 1L,1,110,0
+TX-611,2025-05-01,C-322,Delhi,E-commerce,Snacks,Namkeen 200g,2,65,10
+TX-612,2025-02-25,C-268,Bengaluru,E-commerce,Beverages,Juice 1L,2,110,0
+TX-613,2025-03-06,C-30,Mumbai,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-614,2025-01-27,C-177,Delhi,Store,Home Care,Detergent 1kg,3,140,0
+TX-615,2025-01-17,C-283,Bengaluru,Store,Snacks,Chips 60g,1,22,0
+TX-616,2025-02-05,C-304,Hyderabad,E-commerce,Snacks,Chips 60g,3,22,0
+TX-617,2025-06-27,C-145,Mumbai,Store,Home Care,Detergent 1kg,1,140,0
+TX-618,2025-01-07,C-96,Pune,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-619,2025-05-01,C-325,Mumbai,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-620,2025-02-04,C-147,Delhi,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-621,2025-05-14,C-264,Hyderabad,E-commerce,Snacks,Namkeen 200g,4,65,10
+TX-622,2025-04-21,C-339,Hyderabad,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-623,2025-03-05,C-284,Hyderabad,E-commerce,Snacks,Chips 60g,3,22,0
+TX-624,2025-01-26,C-293,Bengaluru,Store,Snacks,Namkeen 200g,3,65,0
+TX-625,2025-02-05,C-187,Delhi,Store,Snacks,Chips 60g,2,22,0
+TX-626,2025-01-16,C-59,Hyderabad,Store,Home Care,Detergent 1kg,1,140,0
+TX-627,2025-01-25,C-107,Delhi,Store,Beverages,Juice 1L,1,110,0
+TX-628,2025-06-17,C-340,Mumbai,E-commerce,Beverages,Juice 1L,1,110,0
+TX-629,2025-02-27,C-257,Delhi,Store,Snacks,Namkeen 200g,4,65,0
+TX-630,2025-03-21,C-187,Delhi,Store,Snacks,Chips 60g,3,22,13
+TX-631,2025-02-24,C-99,Hyderabad,Store,Beverages,Juice 1L,4,110,0
+TX-632,2025-02-10,C-296,Pune,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-633,2025-01-26,C-209,Hyderabad,Store,Beverages,Juice 1L,2,110,0
+TX-634,2025-05-06,C-198,Bengaluru,E-commerce,Beverages,Juice 1L,4,110,0
+TX-635,2025-05-09,C-19,Hyderabad,Store,Home Care,Detergent 1kg,1,140,0
+TX-636,2025-01-27,C-224,Hyderabad,E-commerce,Snacks,Chips 60g,1,22,17
+TX-637,2025-01-06,C-184,Hyderabad,E-commerce,Home Care,Detergent 1kg,2,140,0
+TX-638,2025-02-23,C-157,Delhi,Store,Snacks,Chips 60g,4,22,0
+TX-639,2025-01-20,C-90,Mumbai,E-commerce,Snacks,Chips 60g,3,22,23
+TX-640,2025-06-24,C-307,Delhi,Store,Home Care,Detergent 1kg,4,140,0
+TX-641,2025-02-15,C-120,Mumbai,E-commerce,Snacks,Chips 60g,1,22,0
+TX-642,2025-06-16,C-314,Hyderabad,E-commerce,Beverages,Juice 1L,4,110,0
+TX-643,2025-06-21,C-29,Hyderabad,Store,Home Care,Detergent 1kg,1,140,0
+TX-644,2025-05-16,C-125,Mumbai,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-645,2025-04-12,C-97,Delhi,Store,Home Care,Detergent 1kg,3,140,0
+TX-646,2025-06-26,C-99,Hyderabad,Store,Snacks,Chips 60g,1,22,0
+TX-647,2025-01-18,C-47,Delhi,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-648,2025-06-12,C-199,Hyderabad,Store,Snacks,Chips 60g,2,22,0
+TX-649,2025-01-07,C-234,Hyderabad,E-commerce,Snacks,Chips 60g,4,22,0
+TX-650,2025-06-26,C-76,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-651,2025-01-21,C-119,Hyderabad,Store,Personal Care,Shampoo 180ml,2,160,9
+TX-652,2025-02-11,C-172,Delhi,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-653,2025-01-25,C-328,Bengaluru,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-654,2025-01-27,C-279,Hyderabad,Store,Snacks,Namkeen 200g,4,65,0
+TX-655,2025-06-14,C-319,Hyderabad,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-656,2025-05-02,C-137,Delhi,Store,Snacks,Namkeen 200g,4,65,18
+TX-657,2025-01-03,C-92,Delhi,E-commerce,Home Care,Detergent 1kg,3,140,17
+TX-658,2025-06-12,C-65,Mumbai,Store,Home Care,Detergent 1kg,3,140,0
+TX-659,2025-05-06,C-330,Mumbai,E-commerce,Snacks,Namkeen 200g,3,65,22
+TX-660,2025-04-08,C-117,Delhi,Store,Home Care,Detergent 1kg,1,140,0
+TX-661,2025-01-29,C-30,Mumbai,E-commerce,Home Care,Detergent 1kg,2,140,0
+TX-662,2025-06-12,C-265,Mumbai,Store,Snacks,Chips 60g,1,22,0
+TX-663,2025-03-24,C-51,Pune,Store,Home Care,Detergent 1kg,1,140,0
+TX-664,2025-05-29,C-204,Hyderabad,E-commerce,Beverages,Juice 1L,4,110,0
+TX-665,2025-06-26,C-50,Mumbai,E-commerce,Beverages,Juice 1L,3,110,0
+TX-666,2025-03-30,C-212,Delhi,E-commerce,Personal Care,Shampoo 180ml,2,160,22
+TX-667,2025-04-30,C-55,Mumbai,Store,Personal Care,Shampoo 180ml,2,160,10
+TX-668,2025-03-06,C-92,Delhi,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-669,2025-03-09,C-318,Bengaluru,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-670,2025-03-08,C-182,Delhi,E-commerce,Snacks,Namkeen 200g,4,65,19
+TX-671,2025-02-12,C-68,Bengaluru,E-commerce,Beverages,Juice 1L,2,110,0
+TX-672,2025-01-11,C-9,Hyderabad,Store,Snacks,Chips 60g,1,22,0
+TX-673,2025-05-11,C-242,Delhi,E-commerce,Snacks,Chips 60g,4,22,0
+TX-674,2025-03-31,C-215,Mumbai,Store,Home Care,Detergent 1kg,4,140,0
+TX-675,2025-01-05,C-4,Hyderabad,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-676,2025-03-11,C-122,Delhi,E-commerce,Snacks,Chips 60g,3,22,0
+TX-677,2025-01-16,C-134,Hyderabad,E-commerce,Beverages,Juice 1L,1,110,0
+TX-678,2025-02-01,C-228,Bengaluru,E-commerce,Beverages,Juice 1L,3,110,0
+TX-679,2025-06-11,C-184,Hyderabad,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-680,2025-03-08,C-172,Delhi,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-681,2025-05-24,C-102,Delhi,E-commerce,Beverages,Juice 1L,2,110,18
+TX-682,2025-04-02,C-240,Mumbai,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-683,2025-02-03,C-126,Pune,E-commerce,Snacks,Chips 60g,2,22,6
+TX-684,2025-04-17,C-314,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-685,2025-02-09,C-243,Bengaluru,Store,Snacks,Chips 60g,3,22,0
+TX-686,2025-06-29,C-164,Hyderabad,E-commerce,Snacks,Chips 60g,4,22,5
+TX-687,2025-05-04,C-206,Pune,E-commerce,Snacks,Chips 60g,2,22,25
+TX-688,2025-02-03,C-83,Bengaluru,Store,Snacks,Namkeen 200g,1,65,0
+TX-689,2025-03-28,C-223,Bengaluru,Store,Home Care,Detergent 1kg,1,140,13
+TX-690,2025-04-11,C-44,Hyderabad,E-commerce,Beverages,Juice 1L,1,110,9
+TX-691,2025-02-14,C-215,Mumbai,Store,Snacks,Namkeen 200g,1,65,0
+TX-692,2025-06-01,C-329,Hyderabad,Store,Snacks,Namkeen 200g,4,65,14
+TX-693,2025-03-11,C-284,Hyderabad,E-commerce,Snacks,Chips 60g,2,22,8
+TX-694,2025-01-24,C-89,Hyderabad,Store,Snacks,Namkeen 200g,3,65,24
+TX-695,2025-04-26,C-151,Pune,Store,Snacks,Chips 60g,2,22,0
+TX-696,2025-02-11,C-200,Mumbai,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-697,2025-02-22,C-109,Hyderabad,Store,Home Care,Detergent 1kg,1,140,0
+TX-698,2025-02-13,C-316,Pune,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-699,2025-04-14,C-131,Pune,Store,Home Care,Detergent 1kg,4,140,0
+TX-700,2025-02-20,C-22,Delhi,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-701,2025-02-20,C-31,Pune,Store,Snacks,Chips 60g,1,22,0
+TX-702,2025-03-25,C-34,Hyderabad,E-commerce,Snacks,Chips 60g,3,22,19
+TX-703,2025-03-09,C-17,Delhi,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-704,2025-02-09,C-113,Bengaluru,Store,Snacks,Namkeen 200g,1,65,0
+TX-705,2025-04-28,C-271,Pune,Store,Snacks,Chips 60g,2,22,0
+TX-706,2025-04-03,C-170,Mumbai,E-commerce,Snacks,Chips 60g,1,22,0
+TX-707,2025-03-22,C-135,Mumbai,Store,Snacks,Chips 60g,1,22,13
+TX-708,2025-05-05,C-98,Bengaluru,E-commerce,Snacks,Chips 60g,3,22,14
+TX-709,2025-04-02,C-203,Bengaluru,Store,Beverages,Juice 1L,1,110,0
+TX-710,2025-01-06,C-149,Hyderabad,Store,Home Care,Detergent 1kg,1,140,0
+TX-711,2025-03-17,C-293,Bengaluru,Store,Personal Care,Shampoo 180ml,4,160,10
+TX-712,2025-06-11,C-210,Mumbai,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-713,2025-01-09,C-158,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-714,2025-06-27,C-274,Hyderabad,E-commerce,Snacks,Namkeen 200g,4,65,7
+TX-715,2025-03-03,C-63,Bengaluru,Store,Snacks,Namkeen 200g,4,65,0
+TX-716,2025-04-02,C-58,Bengaluru,E-commerce,Snacks,Chips 60g,3,22,0
+TX-717,2025-06-22,C-40,Mumbai,E-commerce,Snacks,Chips 60g,3,22,0
+TX-718,2025-04-10,C-339,Hyderabad,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-719,2025-01-09,C-88,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,4,160,8
+TX-720,2025-03-01,C-19,Hyderabad,Store,Personal Care,Shampoo 180ml,3,160,8
+TX-721,2025-04-09,C-135,Mumbai,Store,Beverages,Juice 1L,3,110,0
+TX-722,2025-06-21,C-263,Bengaluru,Store,Home Care,Detergent 1kg,4,140,0
+TX-723,2025-04-26,C-217,Delhi,Store,Snacks,Namkeen 200g,3,65,0
+TX-724,2025-05-13,C-86,Pune,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-725,2025-03-12,C-17,Delhi,Store,Personal Care,Shampoo 180ml,1,160,19
+TX-726,2025-06-26,C-62,Delhi,E-commerce,Snacks,Chips 60g,2,22,0
+TX-727,2025-05-03,C-271,Pune,Store,Snacks,Chips 60g,4,22,0
+TX-728,2025-06-01,C-105,Mumbai,Store,Snacks,Chips 60g,3,22,0
+TX-729,2025-04-10,C-19,Hyderabad,Store,Beverages,Juice 1L,1,110,0
+TX-730,2025-01-18,C-308,Bengaluru,E-commerce,Snacks,Chips 60g,4,22,0
+TX-731,2025-05-30,C-330,Mumbai,E-commerce,Beverages,Juice 1L,2,110,0
+TX-732,2025-06-07,C-112,Delhi,E-commerce,Snacks,Chips 60g,1,22,0
+TX-733,2025-05-15,C-44,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,0
+TX-734,2025-04-05,C-151,Pune,Store,Home Care,Detergent 1kg,1,140,11
+TX-735,2025-04-15,C-14,Hyderabad,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-736,2025-06-06,C-348,Bengaluru,E-commerce,Beverages,Juice 1L,4,110,0
+TX-737,2025-03-21,C-256,Pune,E-commerce,Beverages,Juice 1L,2,110,0
+TX-738,2025-05-01,C-157,Delhi,Store,Snacks,Namkeen 200g,3,65,0
+TX-739,2025-02-15,C-189,Hyderabad,Store,Beverages,Juice 1L,2,110,0
+TX-740,2025-02-07,C-24,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,23
+TX-741,2025-02-24,C-49,Hyderabad,Store,Snacks,Chips 60g,2,22,10
+TX-742,2025-03-05,C-181,Pune,Store,Snacks,Namkeen 200g,4,65,0
+TX-743,2025-03-08,C-150,Mumbai,E-commerce,Personal Care,Shampoo 180ml,3,160,7
+TX-744,2025-01-21,C-235,Mumbai,Store,Beverages,Juice 1L,4,110,0
+TX-745,2025-04-09,C-77,Delhi,Store,Snacks,Namkeen 200g,1,65,11
+TX-746,2025-02-02,C-272,Delhi,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-747,2025-04-27,C-112,Delhi,E-commerce,Beverages,Juice 1L,4,110,0
+TX-748,2025-05-03,C-317,Delhi,Store,Snacks,Chips 60g,4,22,7
+TX-749,2025-05-15,C-329,Hyderabad,Store,Snacks,Chips 60g,1,22,5
+TX-750,2025-05-25,C-333,Bengaluru,Store,Snacks,Chips 60g,1,22,0
+TX-751,2025-03-10,C-213,Bengaluru,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-752,2025-04-09,C-242,Delhi,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-753,2025-06-20,C-229,Hyderabad,Store,Home Care,Detergent 1kg,1,140,0
+TX-754,2025-03-06,C-156,Pune,E-commerce,Beverages,Juice 1L,3,110,0
+TX-755,2025-02-15,C-342,Delhi,E-commerce,Beverages,Juice 1L,1,110,0
+TX-756,2025-04-27,C-301,Pune,Store,Home Care,Detergent 1kg,2,140,0
+TX-757,2025-03-08,C-99,Hyderabad,Store,Home Care,Detergent 1kg,1,140,0
+TX-758,2025-02-20,C-121,Pune,Store,Home Care,Detergent 1kg,4,140,8
+TX-759,2025-02-11,C-344,Hyderabad,E-commerce,Snacks,Chips 60g,1,22,0
+TX-760,2025-05-14,C-10,Mumbai,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-761,2025-02-15,C-106,Pune,E-commerce,Snacks,Chips 60g,1,22,0
+TX-762,2025-05-24,C-198,Bengaluru,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-763,2025-05-19,C-281,Pune,Store,Snacks,Namkeen 200g,2,65,8
+TX-764,2025-05-08,C-7,Delhi,Store,Snacks,Namkeen 200g,4,65,0
+TX-765,2025-05-30,C-7,Delhi,Store,Snacks,Namkeen 200g,3,65,0
+TX-766,2025-03-03,C-8,Bengaluru,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-767,2025-05-06,C-187,Delhi,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-768,2025-05-14,C-347,Delhi,Store,Snacks,Chips 60g,2,22,0
+TX-769,2025-02-01,C-199,Hyderabad,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-770,2025-06-09,C-319,Hyderabad,Store,Home Care,Detergent 1kg,4,140,0
+TX-771,2025-01-07,C-226,Pune,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-772,2025-03-30,C-282,Delhi,E-commerce,Beverages,Juice 1L,3,110,0
+TX-773,2025-04-08,C-345,Mumbai,Store,Snacks,Chips 60g,1,22,0
+TX-774,2025-04-29,C-102,Delhi,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-775,2025-03-21,C-19,Hyderabad,Store,Snacks,Chips 60g,4,22,0
+TX-776,2025-04-04,C-177,Delhi,Store,Home Care,Detergent 1kg,2,140,0
+TX-777,2025-05-01,C-229,Hyderabad,Store,Snacks,Namkeen 200g,1,65,0
+TX-778,2025-03-01,C-5,Mumbai,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-779,2025-01-04,C-7,Delhi,Store,Home Care,Detergent 1kg,1,140,0
+TX-780,2025-03-03,C-89,Hyderabad,Store,Snacks,Namkeen 200g,1,65,0
+TX-781,2025-02-17,C-204,Hyderabad,E-commerce,Beverages,Juice 1L,4,110,0
+TX-782,2025-05-12,C-235,Mumbai,Store,Snacks,Namkeen 200g,1,65,16
+TX-783,2025-06-25,C-323,Bengaluru,Store,Beverages,Juice 1L,1,110,0
+TX-784,2025-05-02,C-243,Bengaluru,Store,Snacks,Chips 60g,4,22,0
+TX-785,2025-05-29,C-211,Pune,Store,Snacks,Namkeen 200g,2,65,0
+TX-786,2025-03-22,C-15,Mumbai,Store,Snacks,Chips 60g,3,22,0
+TX-787,2025-02-25,C-194,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-788,2025-01-07,C-9,Hyderabad,Store,Home Care,Detergent 1kg,3,140,0
+TX-789,2025-02-04,C-312,Delhi,E-commerce,Snacks,Chips 60g,3,22,0
+TX-790,2025-06-19,C-104,Hyderabad,E-commerce,Snacks,Namkeen 200g,4,65,11
+TX-791,2025-05-13,C-281,Pune,Store,Snacks,Namkeen 200g,2,65,0
+TX-792,2025-04-09,C-171,Pune,Store,Home Care,Detergent 1kg,1,140,9
+TX-793,2025-03-25,C-236,Pune,E-commerce,Snacks,Chips 60g,1,22,0
+TX-794,2025-05-19,C-124,Hyderabad,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-795,2025-06-08,C-44,Hyderabad,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-796,2025-04-05,C-260,Mumbai,E-commerce,Snacks,Chips 60g,1,22,0
+TX-797,2025-02-25,C-270,Mumbai,E-commerce,Snacks,Chips 60g,4,22,0
+TX-798,2025-03-19,C-219,Hyderabad,Store,Home Care,Detergent 1kg,2,140,0
+TX-799,2025-01-17,C-277,Delhi,Store,Beverages,Juice 1L,1,110,5
+TX-800,2025-05-02,C-16,Pune,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-801,2025-06-24,C-205,Mumbai,Store,Snacks,Namkeen 200g,2,65,23
+TX-802,2025-05-09,C-40,Mumbai,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-803,2025-01-02,C-185,Mumbai,Store,Personal Care,Shampoo 180ml,4,160,25
+TX-804,2025-03-27,C-347,Delhi,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-805,2025-04-07,C-89,Hyderabad,Store,Personal Care,Shampoo 180ml,3,160,7
+TX-806,2025-01-29,C-332,Delhi,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-807,2025-03-23,C-64,Hyderabad,E-commerce,Snacks,Namkeen 200g,2,65,20
+TX-808,2025-03-15,C-141,Pune,Store,Beverages,Juice 1L,3,110,20
+TX-809,2025-02-13,C-162,Delhi,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-810,2025-05-12,C-222,Delhi,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-811,2025-01-18,C-34,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,0
+TX-812,2025-03-30,C-239,Hyderabad,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-813,2025-01-14,C-329,Hyderabad,Store,Beverages,Juice 1L,4,110,20
+TX-814,2025-03-13,C-116,Pune,E-commerce,Snacks,Namkeen 200g,3,65,6
+TX-815,2025-02-20,C-165,Mumbai,Store,Home Care,Detergent 1kg,3,140,23
+TX-816,2025-04-10,C-56,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,20
+TX-817,2025-01-19,C-329,Hyderabad,Store,Snacks,Chips 60g,2,22,0
+TX-818,2025-05-22,C-288,Bengaluru,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-819,2025-06-05,C-201,Pune,Store,Snacks,Chips 60g,4,22,17
+TX-820,2025-05-04,C-227,Delhi,Store,Beverages,Juice 1L,1,110,18
+TX-821,2025-06-13,C-157,Delhi,Store,Personal Care,Shampoo 180ml,4,160,12
+TX-822,2025-04-27,C-167,Delhi,Store,Personal Care,Shampoo 180ml,4,160,15
+TX-823,2025-05-09,C-119,Hyderabad,Store,Home Care,Detergent 1kg,3,140,0
+TX-824,2025-02-04,C-336,Pune,E-commerce,Beverages,Juice 1L,1,110,14
+TX-825,2025-05-30,C-26,Pune,E-commerce,Snacks,Chips 60g,4,22,0
+TX-826,2025-06-28,C-257,Delhi,Store,Home Care,Detergent 1kg,4,140,0
+TX-827,2025-02-09,C-231,Pune,Store,Snacks,Chips 60g,4,22,0
+TX-828,2025-01-13,C-306,Pune,E-commerce,Beverages,Juice 1L,2,110,0
+TX-829,2025-06-08,C-332,Delhi,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-830,2025-06-10,C-203,Bengaluru,Store,Snacks,Namkeen 200g,4,65,0
+TX-831,2025-03-19,C-144,Hyderabad,E-commerce,Snacks,Chips 60g,4,22,0
+TX-832,2025-04-25,C-160,Mumbai,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-833,2025-01-29,C-199,Hyderabad,Store,Home Care,Detergent 1kg,2,140,0
+TX-834,2025-05-03,C-152,Delhi,E-commerce,Snacks,Namkeen 200g,2,65,15
+TX-835,2025-01-21,C-3,Bengaluru,Store,Snacks,Chips 60g,1,22,0
+TX-836,2025-02-25,C-38,Bengaluru,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-837,2025-03-03,C-45,Mumbai,Store,Home Care,Detergent 1kg,1,140,0
+TX-838,2025-03-10,C-178,Bengaluru,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-839,2025-01-18,C-194,Hyderabad,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-840,2025-06-25,C-89,Hyderabad,Store,Home Care,Detergent 1kg,3,140,9
+TX-841,2025-03-28,C-216,Pune,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-842,2025-05-10,C-20,Mumbai,E-commerce,Beverages,Juice 1L,1,110,0
+TX-843,2025-04-25,C-246,Pune,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-844,2025-05-12,C-237,Delhi,Store,Home Care,Detergent 1kg,1,140,0
+TX-845,2025-03-12,C-128,Bengaluru,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-846,2025-01-23,C-237,Delhi,Store,Beverages,Juice 1L,4,110,0
+TX-847,2025-05-14,C-40,Mumbai,E-commerce,Snacks,Namkeen 200g,1,65,14
+TX-848,2025-02-12,C-105,Mumbai,Store,Snacks,Chips 60g,2,22,0
+TX-849,2025-02-20,C-256,Pune,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-850,2025-04-12,C-195,Mumbai,Store,Beverages,Juice 1L,1,110,0
+TX-851,2025-03-09,C-237,Delhi,Store,Personal Care,Shampoo 180ml,2,160,17
+TX-852,2025-05-12,C-243,Bengaluru,Store,Snacks,Namkeen 200g,2,65,0
+TX-853,2025-02-13,C-156,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,17
+TX-854,2025-03-11,C-180,Mumbai,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-855,2025-02-23,C-85,Mumbai,Store,Snacks,Namkeen 200g,2,65,0
+TX-856,2025-02-12,C-94,Hyderabad,E-commerce,Snacks,Chips 60g,3,22,9
+TX-857,2025-05-03,C-196,Pune,E-commerce,Snacks,Chips 60g,4,22,0
+TX-858,2025-04-18,C-92,Delhi,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-859,2025-06-03,C-108,Bengaluru,E-commerce,Beverages,Juice 1L,3,110,0
+TX-860,2025-05-04,C-244,Hyderabad,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-861,2025-02-17,C-214,Hyderabad,E-commerce,Beverages,Juice 1L,4,110,0
+TX-862,2025-02-04,C-256,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-863,2025-06-03,C-143,Bengaluru,Store,Snacks,Chips 60g,4,22,11
+TX-864,2025-06-13,C-132,Delhi,E-commerce,Snacks,Chips 60g,3,22,0
+TX-865,2025-02-08,C-137,Delhi,Store,Home Care,Detergent 1kg,3,140,0
+TX-866,2025-01-31,C-180,Mumbai,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-867,2025-01-07,C-69,Hyderabad,Store,Home Care,Detergent 1kg,4,140,0
+TX-868,2025-06-11,C-178,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-869,2025-02-20,C-179,Hyderabad,Store,Home Care,Detergent 1kg,4,140,9
+TX-870,2025-02-25,C-95,Mumbai,Store,Snacks,Chips 60g,3,22,0
+TX-871,2025-05-30,C-350,Mumbai,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-872,2025-04-10,C-228,Bengaluru,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-873,2025-05-31,C-44,Hyderabad,E-commerce,Beverages,Juice 1L,4,110,0
+TX-874,2025-01-20,C-130,Mumbai,E-commerce,Beverages,Juice 1L,3,110,0
+TX-875,2025-02-14,C-81,Pune,Store,Snacks,Chips 60g,1,22,0
+TX-876,2025-01-27,C-330,Mumbai,E-commerce,Beverages,Juice 1L,2,110,0
+TX-877,2025-06-24,C-306,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-878,2025-05-24,C-100,Mumbai,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-879,2025-06-11,C-276,Pune,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-880,2025-04-12,C-51,Pune,Store,Home Care,Detergent 1kg,3,140,0
+TX-881,2025-03-20,C-91,Pune,Store,Snacks,Chips 60g,1,22,16
+TX-882,2025-01-05,C-44,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,3,160,7
+TX-883,2025-04-19,C-31,Pune,Store,Beverages,Juice 1L,4,110,0
+TX-884,2025-06-03,C-239,Hyderabad,Store,Snacks,Namkeen 200g,4,65,0
+TX-885,2025-05-28,C-215,Mumbai,Store,Beverages,Juice 1L,3,110,0
+TX-886,2025-05-03,C-77,Delhi,Store,Snacks,Chips 60g,4,22,0
+TX-887,2025-01-31,C-88,Bengaluru,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-888,2025-03-11,C-315,Mumbai,Store,Snacks,Chips 60g,3,22,8
+TX-889,2025-04-03,C-278,Bengaluru,E-commerce,Snacks,Chips 60g,1,22,0
+TX-890,2025-06-02,C-165,Mumbai,Store,Snacks,Namkeen 200g,3,65,0
+TX-891,2025-05-17,C-138,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,2,160,14
+TX-892,2025-04-15,C-283,Bengaluru,Store,Snacks,Namkeen 200g,1,65,0
+TX-893,2025-04-12,C-210,Mumbai,E-commerce,Snacks,Chips 60g,1,22,13
+TX-894,2025-03-12,C-38,Bengaluru,E-commerce,Snacks,Namkeen 200g,2,65,9
+TX-895,2025-01-24,C-287,Delhi,Store,Snacks,Chips 60g,1,22,0
+TX-896,2025-04-05,C-25,Mumbai,Store,Home Care,Detergent 1kg,2,140,0
+TX-897,2025-01-11,C-71,Pune,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-898,2025-05-30,C-93,Bengaluru,Store,Beverages,Juice 1L,2,110,0
+TX-899,2025-01-28,C-45,Mumbai,Store,Beverages,Juice 1L,3,110,0
+TX-900,2025-03-29,C-235,Mumbai,Store,Snacks,Chips 60g,3,22,16
+TX-901,2025-06-15,C-274,Hyderabad,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-902,2025-03-26,C-312,Delhi,E-commerce,Snacks,Chips 60g,4,22,0
+TX-903,2025-03-06,C-327,Delhi,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-904,2025-05-31,C-13,Bengaluru,Store,Home Care,Detergent 1kg,3,140,0
+TX-905,2025-03-25,C-312,Delhi,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-906,2025-01-10,C-317,Delhi,Store,Home Care,Detergent 1kg,1,140,0
+TX-907,2025-03-21,C-149,Hyderabad,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-908,2025-02-16,C-194,Hyderabad,E-commerce,Snacks,Chips 60g,3,22,0
+TX-909,2025-01-01,C-43,Bengaluru,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-910,2025-04-30,C-152,Delhi,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-911,2025-04-02,C-46,Pune,E-commerce,Beverages,Juice 1L,4,110,0
+TX-912,2025-01-03,C-338,Bengaluru,E-commerce,Beverages,Juice 1L,3,110,19
+TX-913,2025-04-24,C-135,Mumbai,Store,Beverages,Juice 1L,3,110,0
+TX-914,2025-06-11,C-22,Delhi,E-commerce,Home Care,Detergent 1kg,2,140,0
+TX-915,2025-03-15,C-296,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-916,2025-04-22,C-184,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,4,160,10
+TX-917,2025-01-06,C-288,Bengaluru,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-918,2025-02-07,C-71,Pune,Store,Snacks,Namkeen 200g,2,65,0
+TX-919,2025-05-27,C-248,Bengaluru,E-commerce,Beverages,Juice 1L,3,110,0
+TX-920,2025-01-14,C-14,Hyderabad,E-commerce,Home Care,Detergent 1kg,4,140,8
+TX-921,2025-03-15,C-70,Mumbai,E-commerce,Snacks,Chips 60g,4,22,11
+TX-922,2025-05-04,C-278,Bengaluru,E-commerce,Snacks,Chips 60g,4,22,0
+TX-923,2025-01-24,C-49,Hyderabad,Store,Snacks,Namkeen 200g,1,65,0
+TX-924,2025-05-14,C-227,Delhi,Store,Snacks,Namkeen 200g,1,65,0
+TX-925,2025-03-16,C-278,Bengaluru,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-926,2025-02-02,C-4,Hyderabad,E-commerce,Snacks,Chips 60g,3,22,11
+TX-927,2025-05-16,C-203,Bengaluru,Store,Home Care,Detergent 1kg,3,140,11
+TX-928,2025-04-15,C-182,Delhi,E-commerce,Snacks,Chips 60g,2,22,0
+TX-929,2025-03-01,C-56,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-930,2025-06-06,C-276,Pune,E-commerce,Home Care,Detergent 1kg,2,140,0
+TX-931,2025-03-06,C-1,Pune,Store,Home Care,Detergent 1kg,3,140,0
+TX-932,2025-01-30,C-44,Hyderabad,E-commerce,Beverages,Juice 1L,1,110,0
+TX-933,2025-01-31,C-75,Mumbai,Store,Home Care,Detergent 1kg,2,140,21
+TX-934,2025-03-28,C-146,Pune,E-commerce,Snacks,Chips 60g,3,22,0
+TX-935,2025-04-30,C-269,Hyderabad,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-936,2025-02-20,C-172,Delhi,E-commerce,Home Care,Detergent 1kg,4,140,11
+TX-937,2025-04-05,C-245,Mumbai,Store,Snacks,Namkeen 200g,2,65,0
+TX-938,2025-03-18,C-167,Delhi,Store,Snacks,Chips 60g,4,22,18
+TX-939,2025-04-06,C-183,Bengaluru,Store,Snacks,Namkeen 200g,4,65,24
+TX-940,2025-04-14,C-170,Mumbai,E-commerce,Snacks,Chips 60g,3,22,0
+TX-941,2025-02-13,C-48,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-942,2025-01-03,C-10,Mumbai,E-commerce,Personal Care,Shampoo 180ml,4,160,16
+TX-943,2025-03-18,C-300,Mumbai,E-commerce,Snacks,Chips 60g,3,22,0
+TX-944,2025-01-14,C-329,Hyderabad,Store,Home Care,Detergent 1kg,4,140,0
+TX-945,2025-01-10,C-40,Mumbai,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-946,2025-03-20,C-182,Delhi,E-commerce,Beverages,Juice 1L,3,110,0
+TX-947,2025-05-16,C-320,Mumbai,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-948,2025-05-04,C-230,Mumbai,E-commerce,Beverages,Juice 1L,3,110,0
+TX-949,2025-03-12,C-84,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-950,2025-06-04,C-197,Delhi,Store,Snacks,Namkeen 200g,1,65,0
+TX-951,2025-05-21,C-230,Mumbai,E-commerce,Beverages,Juice 1L,3,110,23
+TX-952,2025-01-26,C-323,Bengaluru,Store,Beverages,Juice 1L,1,110,11
+TX-953,2025-05-01,C-198,Bengaluru,E-commerce,Home Care,Detergent 1kg,2,140,0
+TX-954,2025-04-29,C-283,Bengaluru,Store,Home Care,Detergent 1kg,1,140,0
+TX-955,2025-01-01,C-273,Bengaluru,Store,Snacks,Chips 60g,4,22,0
+TX-956,2025-04-06,C-81,Pune,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-957,2025-04-04,C-188,Bengaluru,E-commerce,Snacks,Chips 60g,3,22,0
+TX-958,2025-05-22,C-240,Mumbai,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-959,2025-06-23,C-38,Bengaluru,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-960,2025-04-06,C-310,Mumbai,E-commerce,Beverages,Juice 1L,1,110,0
+TX-961,2025-05-26,C-204,Hyderabad,E-commerce,Beverages,Juice 1L,1,110,0
+TX-962,2025-05-11,C-238,Bengaluru,E-commerce,Snacks,Namkeen 200g,1,65,13
+TX-963,2025-06-09,C-141,Pune,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-964,2025-04-21,C-334,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,5
+TX-965,2025-02-18,C-328,Bengaluru,E-commerce,Snacks,Chips 60g,1,22,23
+TX-966,2025-03-07,C-263,Bengaluru,Store,Beverages,Juice 1L,4,110,0
+TX-967,2025-02-08,C-304,Hyderabad,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-968,2025-01-20,C-15,Mumbai,Store,Personal Care,Shampoo 180ml,3,160,19
+TX-969,2025-01-20,C-342,Delhi,E-commerce,Snacks,Chips 60g,2,22,22
+TX-970,2025-05-09,C-336,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,24
+TX-971,2025-02-03,C-55,Mumbai,Store,Beverages,Juice 1L,4,110,5
+TX-972,2025-03-26,C-227,Delhi,Store,Snacks,Namkeen 200g,4,65,0
+TX-973,2025-01-12,C-300,Mumbai,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-974,2025-04-19,C-241,Pune,Store,Home Care,Detergent 1kg,2,140,24
+TX-975,2025-01-01,C-313,Bengaluru,Store,Personal Care,Shampoo 180ml,3,160,23
+TX-976,2025-05-27,C-227,Delhi,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-977,2025-05-23,C-7,Delhi,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-978,2025-04-13,C-190,Mumbai,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-979,2025-02-15,C-253,Bengaluru,Store,Snacks,Namkeen 200g,3,65,0
+TX-980,2025-01-23,C-206,Pune,E-commerce,Snacks,Chips 60g,1,22,0
+TX-981,2025-02-16,C-165,Mumbai,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-982,2025-03-16,C-138,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-983,2025-06-09,C-241,Pune,Store,Snacks,Namkeen 200g,2,65,0
+TX-984,2025-01-07,C-314,Hyderabad,E-commerce,Snacks,Chips 60g,1,22,0
+TX-985,2025-05-25,C-106,Pune,E-commerce,Snacks,Chips 60g,1,22,0
+TX-986,2025-01-04,C-320,Mumbai,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-987,2025-02-05,C-305,Mumbai,Store,Snacks,Namkeen 200g,1,65,11
+TX-988,2025-06-24,C-64,Hyderabad,E-commerce,Beverages,Juice 1L,3,110,0
+TX-989,2025-06-01,C-325,Mumbai,Store,Snacks,Chips 60g,4,22,0
+TX-990,2025-06-17,C-195,Mumbai,Store,Beverages,Juice 1L,3,110,0
+TX-991,2025-02-02,C-35,Mumbai,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-992,2025-06-23,C-44,Hyderabad,E-commerce,Beverages,Juice 1L,3,110,0
+TX-993,2025-06-06,C-248,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,3,160,8
+TX-994,2025-04-24,C-334,Hyderabad,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-995,2025-06-28,C-57,Delhi,Store,Snacks,Chips 60g,1,22,0
+TX-996,2025-06-10,C-133,Bengaluru,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-997,2025-03-22,C-319,Hyderabad,Store,Snacks,Chips 60g,1,22,12
+TX-998,2025-03-05,C-56,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-999,2025-05-24,C-90,Mumbai,E-commerce,Snacks,Chips 60g,4,22,0
+TX-1000,2025-03-02,C-214,Hyderabad,E-commerce,Beverages,Juice 1L,4,110,21
+TX-1001,2025-06-22,C-209,Hyderabad,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-1002,2025-06-07,C-331,Pune,Store,Snacks,Namkeen 200g,1,65,0
+TX-1003,2025-02-19,C-38,Bengaluru,E-commerce,Home Care,Detergent 1kg,2,140,9
+TX-1004,2025-06-19,C-322,Delhi,E-commerce,Home Care,Detergent 1kg,2,140,22
+TX-1005,2025-02-15,C-149,Hyderabad,Store,Snacks,Chips 60g,3,22,0
+TX-1006,2025-03-18,C-69,Hyderabad,Store,Home Care,Detergent 1kg,2,140,0
+TX-1007,2025-06-23,C-123,Bengaluru,Store,Home Care,Detergent 1kg,3,140,0
+TX-1008,2025-05-11,C-300,Mumbai,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1009,2025-03-28,C-35,Mumbai,Store,Beverages,Juice 1L,1,110,0
+TX-1010,2025-06-05,C-95,Mumbai,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1011,2025-02-06,C-268,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,2,160,22
+TX-1012,2025-02-05,C-157,Delhi,Store,Snacks,Chips 60g,2,22,19
+TX-1013,2025-03-01,C-76,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1014,2025-05-26,C-187,Delhi,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-1015,2025-03-28,C-324,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1016,2025-01-21,C-239,Hyderabad,Store,Snacks,Chips 60g,2,22,0
+TX-1017,2025-03-09,C-254,Hyderabad,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1018,2025-03-28,C-220,Mumbai,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-1019,2025-03-19,C-243,Bengaluru,Store,Snacks,Namkeen 200g,3,65,0
+TX-1020,2025-04-07,C-282,Delhi,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1021,2025-05-07,C-132,Delhi,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-1022,2025-05-28,C-36,Pune,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1023,2025-02-16,C-275,Mumbai,Store,Snacks,Namkeen 200g,4,65,0
+TX-1024,2025-01-26,C-143,Bengaluru,Store,Beverages,Juice 1L,4,110,6
+TX-1025,2025-03-03,C-305,Mumbai,Store,Beverages,Juice 1L,3,110,0
+TX-1026,2025-06-22,C-134,Hyderabad,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-1027,2025-02-16,C-344,Hyderabad,E-commerce,Snacks,Chips 60g,3,22,15
+TX-1028,2025-03-01,C-251,Pune,Store,Snacks,Chips 60g,1,22,0
+TX-1029,2025-02-21,C-326,Pune,E-commerce,Home Care,Detergent 1kg,1,140,19
+TX-1030,2025-03-19,C-96,Pune,E-commerce,Beverages,Juice 1L,4,110,0
+TX-1031,2025-03-17,C-310,Mumbai,E-commerce,Snacks,Chips 60g,1,22,0
+TX-1032,2025-01-31,C-221,Pune,Store,Snacks,Namkeen 200g,2,65,0
+TX-1033,2025-03-08,C-222,Delhi,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1034,2025-01-02,C-121,Pune,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-1035,2025-06-18,C-124,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1036,2025-03-15,C-154,Hyderabad,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1037,2025-04-11,C-115,Mumbai,Store,Snacks,Chips 60g,1,22,0
+TX-1038,2025-03-07,C-128,Bengaluru,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1039,2025-04-27,C-56,Pune,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1040,2025-04-29,C-52,Delhi,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1041,2025-05-07,C-149,Hyderabad,Store,Personal Care,Shampoo 180ml,4,160,7
+TX-1042,2025-02-13,C-88,Bengaluru,E-commerce,Home Care,Detergent 1kg,2,140,0
+TX-1043,2025-02-05,C-325,Mumbai,Store,Snacks,Chips 60g,2,22,6
+TX-1044,2025-05-25,C-154,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,4,160,22
+TX-1045,2025-04-19,C-200,Mumbai,E-commerce,Snacks,Chips 60g,4,22,0
+TX-1046,2025-02-10,C-328,Bengaluru,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1047,2025-03-25,C-230,Mumbai,E-commerce,Beverages,Juice 1L,1,110,23
+TX-1048,2025-03-14,C-89,Hyderabad,Store,Snacks,Chips 60g,4,22,0
+TX-1049,2025-01-21,C-283,Bengaluru,Store,Beverages,Juice 1L,4,110,22
+TX-1050,2025-05-17,C-34,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-1051,2025-02-02,C-176,Pune,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1052,2025-01-31,C-199,Hyderabad,Store,Home Care,Detergent 1kg,4,140,0
+TX-1053,2025-06-10,C-154,Hyderabad,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1054,2025-02-26,C-131,Pune,Store,Home Care,Detergent 1kg,1,140,12
+TX-1055,2025-05-09,C-129,Hyderabad,Store,Home Care,Detergent 1kg,3,140,0
+TX-1056,2025-04-19,C-203,Bengaluru,Store,Home Care,Detergent 1kg,4,140,0
+TX-1057,2025-04-24,C-94,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1058,2025-04-22,C-348,Bengaluru,E-commerce,Snacks,Namkeen 200g,3,65,25
+TX-1059,2025-03-30,C-17,Delhi,Store,Snacks,Namkeen 200g,3,65,0
+TX-1060,2025-03-12,C-290,Mumbai,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-1061,2025-01-01,C-23,Bengaluru,Store,Snacks,Chips 60g,2,22,11
+TX-1062,2025-02-24,C-7,Delhi,Store,Snacks,Chips 60g,2,22,0
+TX-1063,2025-05-07,C-336,Pune,E-commerce,Snacks,Namkeen 200g,4,65,13
+TX-1064,2025-05-19,C-146,Pune,E-commerce,Beverages,Juice 1L,1,110,0
+TX-1065,2025-02-18,C-307,Delhi,Store,Home Care,Detergent 1kg,2,140,0
+TX-1066,2025-05-13,C-226,Pune,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1067,2025-05-05,C-134,Hyderabad,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1068,2025-05-02,C-193,Bengaluru,Store,Beverages,Juice 1L,2,110,0
+TX-1069,2025-03-30,C-151,Pune,Store,Home Care,Detergent 1kg,4,140,0
+TX-1070,2025-06-04,C-224,Hyderabad,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-1071,2025-05-17,C-307,Delhi,Store,Beverages,Juice 1L,1,110,0
+TX-1072,2025-02-28,C-324,Hyderabad,E-commerce,Snacks,Chips 60g,2,22,13
+TX-1073,2025-04-04,C-307,Delhi,Store,Snacks,Chips 60g,3,22,0
+TX-1074,2025-06-21,C-8,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1075,2025-05-07,C-257,Delhi,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-1076,2025-01-25,C-224,Hyderabad,E-commerce,Home Care,Detergent 1kg,4,140,7
+TX-1077,2025-06-29,C-325,Mumbai,Store,Snacks,Namkeen 200g,2,65,6
+TX-1078,2025-02-27,C-38,Bengaluru,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-1079,2025-04-28,C-112,Delhi,E-commerce,Beverages,Juice 1L,4,110,0
+TX-1080,2025-04-08,C-206,Pune,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1081,2025-04-09,C-304,Hyderabad,E-commerce,Snacks,Chips 60g,4,22,0
+TX-1082,2025-02-13,C-130,Mumbai,E-commerce,Beverages,Juice 1L,4,110,13
+TX-1083,2025-03-02,C-223,Bengaluru,Store,Beverages,Juice 1L,2,110,0
+TX-1084,2025-01-02,C-99,Hyderabad,Store,Home Care,Detergent 1kg,4,140,6
+TX-1085,2025-04-29,C-296,Pune,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1086,2025-01-05,C-237,Delhi,Store,Home Care,Detergent 1kg,3,140,14
+TX-1087,2025-05-24,C-129,Hyderabad,Store,Beverages,Juice 1L,4,110,0
+TX-1088,2025-06-12,C-320,Mumbai,E-commerce,Personal Care,Shampoo 180ml,2,160,16
+TX-1089,2025-06-04,C-229,Hyderabad,Store,Snacks,Namkeen 200g,2,65,0
+TX-1090,2025-04-05,C-110,Mumbai,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1091,2025-06-23,C-11,Pune,Store,Home Care,Detergent 1kg,2,140,0
+TX-1092,2025-01-14,C-272,Delhi,E-commerce,Beverages,Juice 1L,4,110,0
+TX-1093,2025-05-05,C-150,Mumbai,E-commerce,Beverages,Juice 1L,4,110,0
+TX-1094,2025-05-23,C-225,Mumbai,Store,Beverages,Juice 1L,2,110,0
+TX-1095,2025-03-03,C-139,Hyderabad,Store,Personal Care,Shampoo 180ml,3,160,9
+TX-1096,2025-05-07,C-213,Bengaluru,Store,Snacks,Chips 60g,1,22,0
+TX-1097,2025-05-22,C-238,Bengaluru,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1098,2025-06-23,C-56,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,5
+TX-1099,2025-04-24,C-121,Pune,Store,Snacks,Namkeen 200g,3,65,0
+TX-1100,2025-03-19,C-295,Mumbai,Store,Beverages,Juice 1L,1,110,24
+TX-1101,2025-02-10,C-11,Pune,Store,Snacks,Namkeen 200g,4,65,0
+TX-1102,2025-02-03,C-71,Pune,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-1103,2025-01-20,C-268,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,1,160,10
+TX-1104,2025-06-07,C-196,Pune,E-commerce,Personal Care,Shampoo 180ml,2,160,9
+TX-1105,2025-05-07,C-275,Mumbai,Store,Home Care,Detergent 1kg,4,140,0
+TX-1106,2025-05-05,C-242,Delhi,E-commerce,Snacks,Namkeen 200g,2,65,12
+TX-1107,2025-05-25,C-213,Bengaluru,Store,Home Care,Detergent 1kg,4,140,0
+TX-1108,2025-06-23,C-269,Hyderabad,Store,Home Care,Detergent 1kg,4,140,0
+TX-1109,2025-01-27,C-92,Delhi,E-commerce,Snacks,Namkeen 200g,2,65,22
+TX-1110,2025-05-26,C-26,Pune,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1111,2025-03-26,C-202,Delhi,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1112,2025-06-24,C-14,Hyderabad,E-commerce,Home Care,Detergent 1kg,2,140,13
+TX-1113,2025-04-11,C-230,Mumbai,E-commerce,Home Care,Detergent 1kg,2,140,0
+TX-1114,2025-03-31,C-48,Bengaluru,E-commerce,Beverages,Juice 1L,4,110,0
+TX-1115,2025-02-05,C-261,Pune,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-1116,2025-03-16,C-124,Hyderabad,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-1117,2025-04-24,C-165,Mumbai,Store,Snacks,Chips 60g,1,22,0
+TX-1118,2025-04-19,C-231,Pune,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1119,2025-05-15,C-117,Delhi,Store,Home Care,Detergent 1kg,2,140,0
+TX-1120,2025-02-27,C-36,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1121,2025-05-01,C-212,Delhi,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1122,2025-02-04,C-27,Delhi,Store,Snacks,Namkeen 200g,3,65,0
+TX-1123,2025-03-27,C-270,Mumbai,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-1124,2025-06-10,C-200,Mumbai,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1125,2025-02-04,C-167,Delhi,Store,Beverages,Juice 1L,1,110,0
+TX-1126,2025-05-14,C-165,Mumbai,Store,Home Care,Detergent 1kg,1,140,0
+TX-1127,2025-06-24,C-26,Pune,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1128,2025-02-02,C-106,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1129,2025-04-23,C-57,Delhi,Store,Home Care,Detergent 1kg,2,140,0
+TX-1130,2025-05-19,C-52,Delhi,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1131,2025-02-14,C-221,Pune,Store,Beverages,Juice 1L,1,110,0
+TX-1132,2025-06-12,C-348,Bengaluru,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1133,2025-01-05,C-45,Mumbai,Store,Home Care,Detergent 1kg,1,140,0
+TX-1134,2025-04-12,C-349,Hyderabad,Store,Snacks,Namkeen 200g,2,65,0
+TX-1135,2025-01-09,C-285,Mumbai,Store,Snacks,Namkeen 200g,3,65,20
+TX-1136,2025-03-06,C-235,Mumbai,Store,Personal Care,Shampoo 180ml,2,160,11
+TX-1137,2025-05-14,C-321,Pune,Store,Personal Care,Shampoo 180ml,4,160,16
+TX-1138,2025-01-19,C-209,Hyderabad,Store,Home Care,Detergent 1kg,4,140,0
+TX-1139,2025-01-31,C-22,Delhi,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-1140,2025-02-05,C-100,Mumbai,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1141,2025-06-10,C-299,Hyderabad,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-1142,2025-04-01,C-200,Mumbai,E-commerce,Home Care,Detergent 1kg,4,140,15
+TX-1143,2025-05-20,C-296,Pune,E-commerce,Beverages,Juice 1L,4,110,8
+TX-1144,2025-02-15,C-183,Bengaluru,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-1145,2025-01-15,C-116,Pune,E-commerce,Beverages,Juice 1L,1,110,0
+TX-1146,2025-06-02,C-47,Delhi,Store,Home Care,Detergent 1kg,3,140,0
+TX-1147,2025-03-02,C-284,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,1,160,5
+TX-1148,2025-04-04,C-106,Pune,E-commerce,Beverages,Juice 1L,4,110,0
+TX-1149,2025-01-29,C-336,Pune,E-commerce,Snacks,Namkeen 200g,4,65,20
+TX-1150,2025-04-16,C-230,Mumbai,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1151,2025-06-18,C-120,Mumbai,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1152,2025-06-11,C-337,Delhi,Store,Snacks,Chips 60g,2,22,0
+TX-1153,2025-01-09,C-222,Delhi,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1154,2025-01-02,C-49,Hyderabad,Store,Snacks,Namkeen 200g,3,65,0
+TX-1155,2025-01-26,C-153,Bengaluru,Store,Beverages,Juice 1L,3,110,0
+TX-1156,2025-02-10,C-33,Bengaluru,Store,Home Care,Detergent 1kg,4,140,0
+TX-1157,2025-05-22,C-37,Delhi,Store,Beverages,Juice 1L,2,110,0
+TX-1158,2025-04-27,C-62,Delhi,E-commerce,Home Care,Detergent 1kg,2,140,0
+TX-1159,2025-03-16,C-16,Pune,E-commerce,Beverages,Juice 1L,1,110,0
+TX-1160,2025-04-21,C-156,Pune,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-1161,2025-06-19,C-3,Bengaluru,Store,Snacks,Chips 60g,4,22,0
+TX-1162,2025-05-25,C-128,Bengaluru,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1163,2025-02-15,C-259,Hyderabad,Store,Beverages,Juice 1L,1,110,24
+TX-1164,2025-02-18,C-201,Pune,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-1165,2025-06-26,C-205,Mumbai,Store,Home Care,Detergent 1kg,3,140,12
+TX-1166,2025-04-21,C-58,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-1167,2025-02-05,C-210,Mumbai,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1168,2025-01-26,C-318,Bengaluru,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1169,2025-01-02,C-259,Hyderabad,Store,Home Care,Detergent 1kg,1,140,0
+TX-1170,2025-04-13,C-223,Bengaluru,Store,Home Care,Detergent 1kg,1,140,8
+TX-1171,2025-02-25,C-162,Delhi,E-commerce,Snacks,Chips 60g,4,22,0
+TX-1172,2025-06-12,C-233,Bengaluru,Store,Beverages,Juice 1L,4,110,0
+TX-1173,2025-03-09,C-60,Mumbai,E-commerce,Beverages,Juice 1L,4,110,0
+TX-1174,2025-01-31,C-163,Bengaluru,Store,Snacks,Chips 60g,3,22,0
+TX-1175,2025-06-23,C-301,Pune,Store,Home Care,Detergent 1kg,4,140,0
+TX-1176,2025-04-17,C-91,Pune,Store,Snacks,Chips 60g,4,22,16
+TX-1177,2025-06-25,C-217,Delhi,Store,Snacks,Chips 60g,3,22,0
+TX-1178,2025-05-23,C-9,Hyderabad,Store,Home Care,Detergent 1kg,1,140,0
+TX-1179,2025-05-05,C-165,Mumbai,Store,Beverages,Juice 1L,2,110,0
+TX-1180,2025-02-23,C-242,Delhi,E-commerce,Beverages,Juice 1L,3,110,13
+TX-1181,2025-05-03,C-280,Mumbai,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1182,2025-01-05,C-166,Pune,E-commerce,Snacks,Namkeen 200g,3,65,10
+TX-1183,2025-01-17,C-244,Hyderabad,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-1184,2025-01-03,C-338,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-1185,2025-06-21,C-159,Hyderabad,Store,Home Care,Detergent 1kg,3,140,0
+TX-1186,2025-06-23,C-76,Pune,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1187,2025-02-27,C-284,Hyderabad,E-commerce,Snacks,Chips 60g,1,22,0
+TX-1188,2025-04-27,C-26,Pune,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1189,2025-06-09,C-304,Hyderabad,E-commerce,Beverages,Juice 1L,4,110,0
+TX-1190,2025-05-13,C-264,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,3,160,21
+TX-1191,2025-05-30,C-167,Delhi,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-1192,2025-05-01,C-322,Delhi,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1193,2025-02-12,C-318,Bengaluru,E-commerce,Snacks,Chips 60g,4,22,22
+TX-1194,2025-06-05,C-115,Mumbai,Store,Beverages,Juice 1L,3,110,0
+TX-1195,2025-05-22,C-161,Pune,Store,Snacks,Chips 60g,2,22,0
+TX-1196,2025-01-08,C-337,Delhi,Store,Home Care,Detergent 1kg,1,140,0
+TX-1197,2025-01-08,C-65,Mumbai,Store,Snacks,Namkeen 200g,4,65,0
+TX-1198,2025-05-12,C-50,Mumbai,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1199,2025-03-01,C-218,Bengaluru,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-1200,2025-04-09,C-40,Mumbai,E-commerce,Snacks,Chips 60g,1,22,0
+TX-1201,2025-04-12,C-16,Pune,E-commerce,Snacks,Namkeen 200g,2,65,13
+TX-1202,2025-01-25,C-48,Bengaluru,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1203,2025-04-16,C-316,Pune,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1204,2025-06-13,C-218,Bengaluru,E-commerce,Snacks,Namkeen 200g,2,65,6
+TX-1205,2025-05-07,C-203,Bengaluru,Store,Snacks,Namkeen 200g,4,65,24
+TX-1206,2025-04-13,C-135,Mumbai,Store,Home Care,Detergent 1kg,3,140,0
+TX-1207,2025-04-14,C-3,Bengaluru,Store,Snacks,Namkeen 200g,2,65,0
+TX-1208,2025-02-05,C-316,Pune,E-commerce,Snacks,Namkeen 200g,2,65,22
+TX-1209,2025-01-15,C-85,Mumbai,Store,Home Care,Detergent 1kg,2,140,0
+TX-1210,2025-02-19,C-10,Mumbai,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1211,2025-04-10,C-242,Delhi,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-1212,2025-04-08,C-174,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1213,2025-02-07,C-259,Hyderabad,Store,Snacks,Namkeen 200g,1,65,0
+TX-1214,2025-04-07,C-24,Hyderabad,E-commerce,Snacks,Namkeen 200g,4,65,19
+TX-1215,2025-01-08,C-227,Delhi,Store,Beverages,Juice 1L,2,110,0
+TX-1216,2025-05-15,C-123,Bengaluru,Store,Snacks,Namkeen 200g,1,65,19
+TX-1217,2025-02-28,C-22,Delhi,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1218,2025-03-16,C-175,Mumbai,Store,Snacks,Namkeen 200g,4,65,0
+TX-1219,2025-01-16,C-109,Hyderabad,Store,Beverages,Juice 1L,3,110,10
+TX-1220,2025-02-22,C-113,Bengaluru,Store,Home Care,Detergent 1kg,1,140,0
+TX-1221,2025-06-04,C-82,Delhi,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-1222,2025-04-22,C-250,Mumbai,E-commerce,Beverages,Juice 1L,1,110,0
+TX-1223,2025-05-10,C-71,Pune,Store,Beverages,Juice 1L,4,110,0
+TX-1224,2025-04-23,C-239,Hyderabad,Store,Home Care,Detergent 1kg,2,140,19
+TX-1225,2025-01-24,C-116,Pune,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-1226,2025-02-28,C-6,Pune,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1227,2025-05-17,C-300,Mumbai,E-commerce,Home Care,Detergent 1kg,2,140,15
+TX-1228,2025-04-14,C-324,Hyderabad,E-commerce,Snacks,Namkeen 200g,4,65,8
+TX-1229,2025-01-26,C-26,Pune,E-commerce,Snacks,Chips 60g,4,22,0
+TX-1230,2025-04-10,C-116,Pune,E-commerce,Beverages,Juice 1L,1,110,16
+TX-1231,2025-03-17,C-65,Mumbai,Store,Snacks,Namkeen 200g,2,65,19
+TX-1232,2025-02-08,C-102,Delhi,E-commerce,Beverages,Juice 1L,1,110,8
+TX-1233,2025-06-02,C-115,Mumbai,Store,Home Care,Detergent 1kg,4,140,0
+TX-1234,2025-06-13,C-311,Pune,Store,Snacks,Chips 60g,3,22,0
+TX-1235,2025-06-07,C-120,Mumbai,E-commerce,Personal Care,Shampoo 180ml,1,160,13
+TX-1236,2025-02-14,C-6,Pune,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1237,2025-03-23,C-317,Delhi,Store,Beverages,Juice 1L,2,110,0
+TX-1238,2025-03-12,C-100,Mumbai,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1239,2025-06-18,C-244,Hyderabad,E-commerce,Beverages,Juice 1L,1,110,0
+TX-1240,2025-02-01,C-312,Delhi,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1241,2025-03-09,C-203,Bengaluru,Store,Snacks,Chips 60g,3,22,0
+TX-1242,2025-05-13,C-94,Hyderabad,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1243,2025-04-16,C-282,Delhi,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1244,2025-06-02,C-242,Delhi,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1245,2025-05-09,C-61,Pune,Store,Home Care,Detergent 1kg,4,140,14
+TX-1246,2025-03-21,C-6,Pune,E-commerce,Home Care,Detergent 1kg,4,140,11
+TX-1247,2025-01-29,C-28,Bengaluru,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1248,2025-01-18,C-348,Bengaluru,E-commerce,Snacks,Chips 60g,1,22,15
+TX-1249,2025-05-15,C-185,Mumbai,Store,Snacks,Chips 60g,4,22,0
+TX-1250,2025-03-10,C-43,Bengaluru,Store,Beverages,Juice 1L,1,110,0
+TX-1251,2025-04-21,C-179,Hyderabad,Store,Beverages,Juice 1L,1,110,0
+TX-1252,2025-01-01,C-46,Pune,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1253,2025-03-16,C-252,Delhi,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-1254,2025-01-12,C-243,Bengaluru,Store,Snacks,Chips 60g,1,22,0
+TX-1255,2025-04-09,C-74,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-1256,2025-05-13,C-304,Hyderabad,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-1257,2025-04-18,C-39,Hyderabad,Store,Home Care,Detergent 1kg,2,140,0
+TX-1258,2025-06-27,C-75,Mumbai,Store,Beverages,Juice 1L,4,110,0
+TX-1259,2025-06-20,C-286,Pune,E-commerce,Beverages,Juice 1L,1,110,0
+TX-1260,2025-06-25,C-59,Hyderabad,Store,Snacks,Chips 60g,2,22,23
+TX-1261,2025-02-24,C-169,Hyderabad,Store,Home Care,Detergent 1kg,1,140,0
+TX-1262,2025-05-09,C-18,Bengaluru,E-commerce,Snacks,Chips 60g,1,22,0
+TX-1263,2025-02-20,C-116,Pune,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1264,2025-05-08,C-289,Hyderabad,Store,Beverages,Juice 1L,3,110,0
+TX-1265,2025-01-25,C-44,Hyderabad,E-commerce,Snacks,Chips 60g,1,22,24
+TX-1266,2025-03-31,C-84,Hyderabad,E-commerce,Beverages,Juice 1L,1,110,0
+TX-1267,2025-01-07,C-233,Bengaluru,Store,Snacks,Chips 60g,1,22,0
+TX-1268,2025-04-26,C-197,Delhi,Store,Snacks,Namkeen 200g,2,65,0
+TX-1269,2025-04-10,C-339,Hyderabad,Store,Snacks,Namkeen 200g,2,65,0
+TX-1270,2025-02-21,C-277,Delhi,Store,Personal Care,Shampoo 180ml,3,160,6
+TX-1271,2025-02-26,C-253,Bengaluru,Store,Snacks,Namkeen 200g,2,65,0
+TX-1272,2025-01-10,C-100,Mumbai,E-commerce,Beverages,Juice 1L,1,110,0
+TX-1273,2025-02-02,C-217,Delhi,Store,Snacks,Namkeen 200g,4,65,0
+TX-1274,2025-05-12,C-28,Bengaluru,E-commerce,Snacks,Namkeen 200g,3,65,13
+TX-1275,2025-01-08,C-304,Hyderabad,E-commerce,Snacks,Chips 60g,1,22,24
+TX-1276,2025-02-16,C-109,Hyderabad,Store,Snacks,Namkeen 200g,4,65,0
+TX-1277,2025-01-05,C-100,Mumbai,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1278,2025-06-07,C-291,Pune,Store,Home Care,Detergent 1kg,4,140,0
+TX-1279,2025-01-26,C-250,Mumbai,E-commerce,Snacks,Chips 60g,2,22,17
+TX-1280,2025-05-20,C-180,Mumbai,E-commerce,Snacks,Namkeen 200g,2,65,5
+TX-1281,2025-01-05,C-206,Pune,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1282,2025-02-11,C-307,Delhi,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1283,2025-05-15,C-252,Delhi,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-1284,2025-03-02,C-196,Pune,E-commerce,Personal Care,Shampoo 180ml,3,160,24
+TX-1285,2025-01-04,C-184,Hyderabad,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1286,2025-01-01,C-263,Bengaluru,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1287,2025-05-07,C-155,Mumbai,Store,Home Care,Detergent 1kg,3,140,23
+TX-1288,2025-02-22,C-282,Delhi,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1289,2025-01-07,C-307,Delhi,Store,Snacks,Namkeen 200g,2,65,0
+TX-1290,2025-04-03,C-22,Delhi,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-1291,2025-04-16,C-268,Bengaluru,E-commerce,Home Care,Detergent 1kg,1,140,8
+TX-1292,2025-01-20,C-217,Delhi,Store,Personal Care,Shampoo 180ml,4,160,21
+TX-1293,2025-01-24,C-93,Bengaluru,Store,Home Care,Detergent 1kg,1,140,0
+TX-1294,2025-02-26,C-37,Delhi,Store,Beverages,Juice 1L,1,110,0
+TX-1295,2025-04-06,C-196,Pune,E-commerce,Snacks,Chips 60g,3,22,16
+TX-1296,2025-02-18,C-181,Pune,Store,Personal Care,Shampoo 180ml,4,160,24
+TX-1297,2025-04-11,C-37,Delhi,Store,Personal Care,Shampoo 180ml,4,160,12
+TX-1298,2025-01-31,C-4,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1299,2025-03-23,C-186,Pune,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1300,2025-03-17,C-290,Mumbai,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1301,2025-05-21,C-165,Mumbai,Store,Snacks,Namkeen 200g,4,65,0
+TX-1302,2025-05-14,C-43,Bengaluru,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-1303,2025-04-08,C-247,Delhi,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-1304,2025-05-09,C-117,Delhi,Store,Snacks,Chips 60g,2,22,0
+TX-1305,2025-02-11,C-66,Pune,E-commerce,Personal Care,Shampoo 180ml,3,160,22
+TX-1306,2025-04-04,C-147,Delhi,Store,Snacks,Chips 60g,1,22,0
+TX-1307,2025-01-10,C-176,Pune,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1308,2025-01-09,C-266,Pune,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1309,2025-04-14,C-4,Hyderabad,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1310,2025-01-07,C-340,Mumbai,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1311,2025-04-01,C-230,Mumbai,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-1312,2025-01-04,C-314,Hyderabad,E-commerce,Snacks,Chips 60g,4,22,21
+TX-1313,2025-02-01,C-223,Bengaluru,Store,Beverages,Juice 1L,3,110,16
+TX-1314,2025-01-25,C-37,Delhi,Store,Home Care,Detergent 1kg,3,140,0
+TX-1315,2025-05-20,C-160,Mumbai,E-commerce,Snacks,Namkeen 200g,3,65,19
+TX-1316,2025-06-18,C-125,Mumbai,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-1317,2025-06-25,C-103,Bengaluru,Store,Snacks,Namkeen 200g,2,65,0
+TX-1318,2025-05-17,C-48,Bengaluru,E-commerce,Beverages,Juice 1L,3,110,8
+TX-1319,2025-06-24,C-21,Pune,Store,Snacks,Chips 60g,4,22,0
+TX-1320,2025-02-23,C-279,Hyderabad,Store,Beverages,Juice 1L,2,110,0
+TX-1321,2025-06-22,C-23,Bengaluru,Store,Snacks,Namkeen 200g,2,65,0
+TX-1322,2025-03-29,C-101,Pune,Store,Snacks,Namkeen 200g,4,65,0
+TX-1323,2025-04-14,C-231,Pune,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-1324,2025-03-25,C-165,Mumbai,Store,Snacks,Namkeen 200g,3,65,0
+TX-1325,2025-05-31,C-204,Hyderabad,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1326,2025-02-19,C-190,Mumbai,E-commerce,Home Care,Detergent 1kg,4,140,18
+TX-1327,2025-05-09,C-112,Delhi,E-commerce,Personal Care,Shampoo 180ml,3,160,25
+TX-1328,2025-03-21,C-287,Delhi,Store,Personal Care,Shampoo 180ml,2,160,13
+TX-1329,2025-06-25,C-171,Pune,Store,Beverages,Juice 1L,4,110,0
+TX-1330,2025-05-11,C-38,Bengaluru,E-commerce,Snacks,Namkeen 200g,1,65,22
+TX-1331,2025-01-31,C-349,Hyderabad,Store,Home Care,Detergent 1kg,3,140,0
+TX-1332,2025-05-17,C-216,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,21
+TX-1333,2025-04-04,C-232,Delhi,E-commerce,Home Care,Detergent 1kg,1,140,9
+TX-1334,2025-03-20,C-245,Mumbai,Store,Snacks,Namkeen 200g,2,65,0
+TX-1335,2025-01-29,C-281,Pune,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-1336,2025-04-09,C-125,Mumbai,Store,Home Care,Detergent 1kg,4,140,5
+TX-1337,2025-01-13,C-160,Mumbai,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1338,2025-05-19,C-204,Hyderabad,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1339,2025-01-07,C-336,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1340,2025-05-23,C-131,Pune,Store,Snacks,Namkeen 200g,4,65,0
+TX-1341,2025-05-04,C-136,Pune,E-commerce,Snacks,Namkeen 200g,4,65,10
+TX-1342,2025-01-15,C-249,Hyderabad,Store,Snacks,Namkeen 200g,2,65,0
+TX-1343,2025-05-25,C-114,Hyderabad,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1344,2025-06-26,C-139,Hyderabad,Store,Personal Care,Shampoo 180ml,3,160,25
+TX-1345,2025-04-19,C-87,Delhi,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1346,2025-05-16,C-271,Pune,Store,Snacks,Namkeen 200g,2,65,19
+TX-1347,2025-05-20,C-122,Delhi,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1348,2025-06-09,C-241,Pune,Store,Snacks,Chips 60g,4,22,0
+TX-1349,2025-04-20,C-108,Bengaluru,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1350,2025-05-28,C-69,Hyderabad,Store,Snacks,Namkeen 200g,4,65,0
+TX-1351,2025-04-22,C-304,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1352,2025-02-08,C-350,Mumbai,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1353,2025-06-25,C-202,Delhi,E-commerce,Snacks,Namkeen 200g,4,65,12
+TX-1354,2025-02-21,C-91,Pune,Store,Home Care,Detergent 1kg,2,140,0
+TX-1355,2025-04-11,C-49,Hyderabad,Store,Snacks,Chips 60g,2,22,0
+TX-1356,2025-01-10,C-87,Delhi,Store,Home Care,Detergent 1kg,3,140,6
+TX-1357,2025-03-03,C-253,Bengaluru,Store,Snacks,Namkeen 200g,4,65,0
+TX-1358,2025-04-13,C-242,Delhi,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-1359,2025-04-23,C-203,Bengaluru,Store,Home Care,Detergent 1kg,3,140,0
+TX-1360,2025-05-05,C-277,Delhi,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1361,2025-04-19,C-50,Mumbai,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-1362,2025-05-26,C-2,Delhi,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1363,2025-06-10,C-188,Bengaluru,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1364,2025-05-01,C-8,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,2,160,12
+TX-1365,2025-01-06,C-225,Mumbai,Store,Snacks,Namkeen 200g,3,65,0
+TX-1366,2025-01-31,C-187,Delhi,Store,Snacks,Namkeen 200g,3,65,16
+TX-1367,2025-03-23,C-214,Hyderabad,E-commerce,Home Care,Detergent 1kg,3,140,19
+TX-1368,2025-01-22,C-287,Delhi,Store,Snacks,Namkeen 200g,1,65,0
+TX-1369,2025-01-21,C-202,Delhi,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1370,2025-02-18,C-238,Bengaluru,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1371,2025-03-14,C-81,Pune,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-1372,2025-06-26,C-126,Pune,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-1373,2025-03-12,C-263,Bengaluru,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-1374,2025-01-29,C-243,Bengaluru,Store,Beverages,Juice 1L,1,110,0
+TX-1375,2025-05-21,C-272,Delhi,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1376,2025-04-04,C-345,Mumbai,Store,Beverages,Juice 1L,4,110,14
+TX-1377,2025-01-19,C-128,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-1378,2025-01-01,C-212,Delhi,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1379,2025-01-01,C-178,Bengaluru,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1380,2025-06-04,C-204,Hyderabad,E-commerce,Home Care,Detergent 1kg,3,140,15
+TX-1381,2025-03-10,C-75,Mumbai,Store,Home Care,Detergent 1kg,1,140,0
+TX-1382,2025-04-30,C-17,Delhi,Store,Snacks,Chips 60g,2,22,14
+TX-1383,2025-04-19,C-100,Mumbai,E-commerce,Beverages,Juice 1L,4,110,0
+TX-1384,2025-01-09,C-190,Mumbai,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1385,2025-03-03,C-180,Mumbai,E-commerce,Home Care,Detergent 1kg,3,140,12
+TX-1386,2025-06-14,C-141,Pune,Store,Beverages,Juice 1L,2,110,0
+TX-1387,2025-01-12,C-237,Delhi,Store,Snacks,Chips 60g,2,22,0
+TX-1388,2025-03-16,C-341,Pune,Store,Snacks,Chips 60g,1,22,0
+TX-1389,2025-05-26,C-88,Bengaluru,E-commerce,Snacks,Chips 60g,4,22,10
+TX-1390,2025-06-26,C-314,Hyderabad,E-commerce,Beverages,Juice 1L,4,110,0
+TX-1391,2025-01-21,C-168,Bengaluru,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1392,2025-03-28,C-139,Hyderabad,Store,Snacks,Chips 60g,1,22,0
+TX-1393,2025-01-03,C-32,Delhi,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-1394,2025-01-17,C-343,Bengaluru,Store,Snacks,Namkeen 200g,4,65,0
+TX-1395,2025-03-18,C-10,Mumbai,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-1396,2025-01-26,C-242,Delhi,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-1397,2025-04-22,C-74,Hyderabad,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1398,2025-02-15,C-166,Pune,E-commerce,Beverages,Juice 1L,1,110,0
+TX-1399,2025-01-16,C-165,Mumbai,Store,Personal Care,Shampoo 180ml,2,160,23
+TX-1400,2025-04-15,C-216,Pune,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1401,2025-06-15,C-13,Bengaluru,Store,Home Care,Detergent 1kg,1,140,0
+TX-1402,2025-05-16,C-74,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1403,2025-04-28,C-169,Hyderabad,Store,Snacks,Namkeen 200g,4,65,0
+TX-1404,2025-05-19,C-315,Mumbai,Store,Personal Care,Shampoo 180ml,4,160,10
+TX-1405,2025-06-20,C-112,Delhi,E-commerce,Home Care,Detergent 1kg,2,140,0
+TX-1406,2025-05-15,C-295,Mumbai,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1407,2025-01-18,C-195,Mumbai,Store,Snacks,Chips 60g,1,22,0
+TX-1408,2025-05-29,C-87,Delhi,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-1409,2025-05-03,C-112,Delhi,E-commerce,Snacks,Chips 60g,4,22,0
+TX-1410,2025-02-03,C-214,Hyderabad,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1411,2025-02-22,C-1,Pune,Store,Home Care,Detergent 1kg,3,140,0
+TX-1412,2025-04-09,C-211,Pune,Store,Beverages,Juice 1L,2,110,0
+TX-1413,2025-01-28,C-61,Pune,Store,Personal Care,Shampoo 180ml,3,160,6
+TX-1414,2025-03-24,C-61,Pune,Store,Snacks,Namkeen 200g,3,65,0
+TX-1415,2025-03-13,C-319,Hyderabad,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-1416,2025-04-08,C-289,Hyderabad,Store,Home Care,Detergent 1kg,1,140,0
+TX-1417,2025-06-27,C-73,Bengaluru,Store,Snacks,Chips 60g,1,22,0
+TX-1418,2025-06-14,C-152,Delhi,E-commerce,Snacks,Chips 60g,1,22,0
+TX-1419,2025-05-30,C-78,Bengaluru,E-commerce,Snacks,Chips 60g,1,22,0
+TX-1420,2025-04-04,C-227,Delhi,Store,Beverages,Juice 1L,1,110,0
+TX-1421,2025-05-15,C-184,Hyderabad,E-commerce,Snacks,Namkeen 200g,1,65,14
+TX-1422,2025-04-23,C-196,Pune,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1423,2025-02-03,C-251,Pune,Store,Personal Care,Shampoo 180ml,4,160,7
+TX-1424,2025-05-24,C-335,Mumbai,Store,Personal Care,Shampoo 180ml,3,160,7
+TX-1425,2025-01-01,C-133,Bengaluru,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-1426,2025-06-16,C-174,Hyderabad,E-commerce,Beverages,Juice 1L,1,110,0
+TX-1427,2025-02-07,C-59,Hyderabad,Store,Snacks,Namkeen 200g,4,65,8
+TX-1428,2025-03-29,C-287,Delhi,Store,Personal Care,Shampoo 180ml,4,160,21
+TX-1429,2025-01-30,C-8,Bengaluru,E-commerce,Snacks,Namkeen 200g,2,65,20
+TX-1430,2025-04-09,C-143,Bengaluru,Store,Snacks,Namkeen 200g,1,65,0
+TX-1431,2025-03-06,C-342,Delhi,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1432,2025-06-15,C-226,Pune,E-commerce,Personal Care,Shampoo 180ml,2,160,9
+TX-1433,2025-03-14,C-339,Hyderabad,Store,Home Care,Detergent 1kg,3,140,0
+TX-1434,2025-04-15,C-325,Mumbai,Store,Home Care,Detergent 1kg,3,140,10
+TX-1435,2025-01-17,C-185,Mumbai,Store,Snacks,Namkeen 200g,2,65,0
+TX-1436,2025-03-12,C-275,Mumbai,Store,Snacks,Namkeen 200g,2,65,18
+TX-1437,2025-02-22,C-329,Hyderabad,Store,Home Care,Detergent 1kg,2,140,0
+TX-1438,2025-05-09,C-279,Hyderabad,Store,Snacks,Namkeen 200g,4,65,23
+TX-1439,2025-01-28,C-88,Bengaluru,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1440,2025-01-08,C-150,Mumbai,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-1441,2025-03-29,C-126,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,13
+TX-1442,2025-02-10,C-119,Hyderabad,Store,Home Care,Detergent 1kg,2,140,0
+TX-1443,2025-05-12,C-259,Hyderabad,Store,Snacks,Namkeen 200g,4,65,0
+TX-1444,2025-06-04,C-175,Mumbai,Store,Snacks,Namkeen 200g,1,65,0
+TX-1445,2025-04-25,C-13,Bengaluru,Store,Snacks,Namkeen 200g,4,65,0
+TX-1446,2025-02-18,C-11,Pune,Store,Beverages,Juice 1L,4,110,0
+TX-1447,2025-05-17,C-323,Bengaluru,Store,Snacks,Namkeen 200g,4,65,8
+TX-1448,2025-01-03,C-73,Bengaluru,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1449,2025-01-06,C-243,Bengaluru,Store,Home Care,Detergent 1kg,2,140,0
+TX-1450,2025-01-13,C-73,Bengaluru,Store,Beverages,Juice 1L,1,110,0
+TX-1451,2025-02-06,C-277,Delhi,Store,Personal Care,Shampoo 180ml,4,160,22
+TX-1452,2025-03-28,C-299,Hyderabad,Store,Snacks,Chips 60g,3,22,0
+TX-1453,2025-06-03,C-228,Bengaluru,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1454,2025-03-12,C-114,Hyderabad,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-1455,2025-06-05,C-57,Delhi,Store,Personal Care,Shampoo 180ml,4,160,15
+TX-1456,2025-04-29,C-115,Mumbai,Store,Beverages,Juice 1L,1,110,0
+TX-1457,2025-06-16,C-126,Pune,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1458,2025-04-14,C-162,Delhi,E-commerce,Personal Care,Shampoo 180ml,3,160,13
+TX-1459,2025-02-23,C-93,Bengaluru,Store,Beverages,Juice 1L,1,110,7
+TX-1460,2025-04-13,C-125,Mumbai,Store,Snacks,Namkeen 200g,1,65,0
+TX-1461,2025-03-20,C-34,Hyderabad,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1462,2025-04-29,C-259,Hyderabad,Store,Snacks,Namkeen 200g,1,65,0
+TX-1463,2025-04-19,C-191,Pune,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1464,2025-02-26,C-14,Hyderabad,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1465,2025-05-14,C-321,Pune,Store,Home Care,Detergent 1kg,3,140,0
+TX-1466,2025-06-01,C-132,Delhi,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1467,2025-05-21,C-133,Bengaluru,Store,Snacks,Chips 60g,2,22,0
+TX-1468,2025-04-10,C-307,Delhi,Store,Beverages,Juice 1L,3,110,0
+TX-1469,2025-01-02,C-221,Pune,Store,Home Care,Detergent 1kg,1,140,0
+TX-1470,2025-02-16,C-231,Pune,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-1471,2025-03-24,C-348,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-1472,2025-01-31,C-63,Bengaluru,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-1473,2025-02-01,C-162,Delhi,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1474,2025-02-12,C-268,Bengaluru,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1475,2025-06-26,C-348,Bengaluru,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1476,2025-02-01,C-73,Bengaluru,Store,Home Care,Detergent 1kg,2,140,0
+TX-1477,2025-03-17,C-176,Pune,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1478,2025-01-21,C-26,Pune,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-1479,2025-04-22,C-156,Pune,E-commerce,Snacks,Chips 60g,1,22,0
+TX-1480,2025-03-06,C-43,Bengaluru,Store,Beverages,Juice 1L,2,110,0
+TX-1481,2025-02-13,C-257,Delhi,Store,Snacks,Chips 60g,1,22,0
+TX-1482,2025-05-17,C-255,Mumbai,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-1483,2025-02-01,C-109,Hyderabad,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1484,2025-02-16,C-289,Hyderabad,Store,Home Care,Detergent 1kg,2,140,0
+TX-1485,2025-02-10,C-106,Pune,E-commerce,Personal Care,Shampoo 180ml,2,160,14
+TX-1486,2025-04-23,C-267,Delhi,Store,Snacks,Namkeen 200g,4,65,0
+TX-1487,2025-05-08,C-30,Mumbai,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1488,2025-05-03,C-202,Delhi,E-commerce,Beverages,Juice 1L,4,110,0
+TX-1489,2025-06-04,C-122,Delhi,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1490,2025-03-23,C-151,Pune,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-1491,2025-04-10,C-75,Mumbai,Store,Snacks,Namkeen 200g,1,65,0
+TX-1492,2025-01-11,C-156,Pune,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-1493,2025-05-05,C-173,Bengaluru,Store,Snacks,Namkeen 200g,3,65,0
+TX-1494,2025-05-23,C-105,Mumbai,Store,Snacks,Chips 60g,3,22,7
+TX-1495,2025-05-16,C-265,Mumbai,Store,Home Care,Detergent 1kg,2,140,0
+TX-1496,2025-02-15,C-230,Mumbai,E-commerce,Snacks,Namkeen 200g,2,65,10
+TX-1497,2025-01-17,C-32,Delhi,E-commerce,Home Care,Detergent 1kg,2,140,0
+TX-1498,2025-06-10,C-230,Mumbai,E-commerce,Snacks,Chips 60g,4,22,0
+TX-1499,2025-05-15,C-208,Bengaluru,E-commerce,Beverages,Juice 1L,4,110,6
+TX-1500,2025-06-24,C-339,Hyderabad,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-1501,2025-05-18,C-26,Pune,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1502,2025-06-18,C-274,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-1503,2025-03-07,C-28,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1504,2025-04-20,C-41,Pune,Store,Snacks,Chips 60g,2,22,0
+TX-1505,2025-04-04,C-346,Pune,E-commerce,Beverages,Juice 1L,3,110,5
+TX-1506,2025-02-20,C-197,Delhi,Store,Home Care,Detergent 1kg,4,140,17
+TX-1507,2025-02-05,C-102,Delhi,E-commerce,Home Care,Detergent 1kg,2,140,0
+TX-1508,2025-05-31,C-106,Pune,E-commerce,Beverages,Juice 1L,4,110,0
+TX-1509,2025-06-19,C-146,Pune,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1510,2025-03-21,C-294,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1511,2025-03-04,C-332,Delhi,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-1512,2025-03-04,C-125,Mumbai,Store,Snacks,Chips 60g,2,22,12
+TX-1513,2025-03-29,C-105,Mumbai,Store,Beverages,Juice 1L,3,110,0
+TX-1514,2025-02-21,C-236,Pune,E-commerce,Snacks,Chips 60g,1,22,13
+TX-1515,2025-04-18,C-16,Pune,E-commerce,Home Care,Detergent 1kg,2,140,0
+TX-1516,2025-04-26,C-328,Bengaluru,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-1517,2025-02-25,C-114,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,4,160,21
+TX-1518,2025-02-21,C-345,Mumbai,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1519,2025-06-10,C-346,Pune,E-commerce,Beverages,Juice 1L,1,110,0
+TX-1520,2025-01-27,C-158,Bengaluru,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-1521,2025-02-09,C-21,Pune,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-1522,2025-05-24,C-269,Hyderabad,Store,Personal Care,Shampoo 180ml,3,160,8
+TX-1523,2025-06-22,C-11,Pune,Store,Beverages,Juice 1L,3,110,8
+TX-1524,2025-01-09,C-327,Delhi,Store,Snacks,Chips 60g,1,22,0
+TX-1525,2025-05-03,C-187,Delhi,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-1526,2025-03-10,C-22,Delhi,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1527,2025-02-13,C-336,Pune,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1528,2025-06-02,C-122,Delhi,E-commerce,Beverages,Juice 1L,1,110,0
+TX-1529,2025-02-12,C-100,Mumbai,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1530,2025-05-19,C-126,Pune,E-commerce,Snacks,Chips 60g,4,22,0
+TX-1531,2025-02-11,C-127,Delhi,Store,Snacks,Chips 60g,2,22,0
+TX-1532,2025-06-08,C-94,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1533,2025-05-20,C-94,Hyderabad,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1534,2025-03-19,C-190,Mumbai,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1535,2025-01-22,C-334,Hyderabad,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-1536,2025-06-20,C-116,Pune,E-commerce,Snacks,Namkeen 200g,2,65,21
+TX-1537,2025-03-09,C-113,Bengaluru,Store,Beverages,Juice 1L,4,110,0
+TX-1538,2025-02-25,C-300,Mumbai,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-1539,2025-04-02,C-179,Hyderabad,Store,Beverages,Juice 1L,2,110,11
+TX-1540,2025-06-25,C-88,Bengaluru,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1541,2025-05-03,C-3,Bengaluru,Store,Home Care,Detergent 1kg,2,140,0
+TX-1542,2025-03-01,C-342,Delhi,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1543,2025-06-16,C-270,Mumbai,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1544,2025-04-21,C-274,Hyderabad,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1545,2025-01-27,C-191,Pune,Store,Home Care,Detergent 1kg,3,140,0
+TX-1546,2025-01-22,C-96,Pune,E-commerce,Snacks,Chips 60g,3,22,23
+TX-1547,2025-04-19,C-163,Bengaluru,Store,Beverages,Juice 1L,3,110,12
+TX-1548,2025-03-13,C-53,Bengaluru,Store,Snacks,Chips 60g,4,22,0
+TX-1549,2025-01-05,C-251,Pune,Store,Beverages,Juice 1L,2,110,18
+TX-1550,2025-03-22,C-266,Pune,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1551,2025-03-18,C-147,Delhi,Store,Snacks,Chips 60g,3,22,0
+TX-1552,2025-02-02,C-198,Bengaluru,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1553,2025-02-01,C-344,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,19
+TX-1554,2025-03-16,C-80,Mumbai,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1555,2025-05-23,C-278,Bengaluru,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1556,2025-03-14,C-329,Hyderabad,Store,Beverages,Juice 1L,1,110,0
+TX-1557,2025-02-11,C-159,Hyderabad,Store,Home Care,Detergent 1kg,4,140,0
+TX-1558,2025-04-08,C-266,Pune,E-commerce,Personal Care,Shampoo 180ml,1,160,14
+TX-1559,2025-06-19,C-159,Hyderabad,Store,Home Care,Detergent 1kg,1,140,0
+TX-1560,2025-03-26,C-338,Bengaluru,E-commerce,Snacks,Chips 60g,1,22,0
+TX-1561,2025-03-12,C-189,Hyderabad,Store,Snacks,Chips 60g,4,22,0
+TX-1562,2025-03-09,C-118,Bengaluru,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-1563,2025-01-21,C-291,Pune,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-1564,2025-01-26,C-8,Bengaluru,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1565,2025-03-13,C-143,Bengaluru,Store,Beverages,Juice 1L,1,110,16
+TX-1566,2025-03-18,C-9,Hyderabad,Store,Home Care,Detergent 1kg,1,140,0
+TX-1567,2025-06-12,C-201,Pune,Store,Beverages,Juice 1L,1,110,0
+TX-1568,2025-06-11,C-335,Mumbai,Store,Personal Care,Shampoo 180ml,2,160,11
+TX-1569,2025-02-21,C-183,Bengaluru,Store,Home Care,Detergent 1kg,3,140,0
+TX-1570,2025-01-05,C-23,Bengaluru,Store,Snacks,Namkeen 200g,3,65,0
+TX-1571,2025-02-10,C-19,Hyderabad,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-1572,2025-03-03,C-70,Mumbai,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1573,2025-05-26,C-255,Mumbai,Store,Beverages,Juice 1L,1,110,0
+TX-1574,2025-06-28,C-64,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1575,2025-06-20,C-56,Pune,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1576,2025-06-28,C-163,Bengaluru,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-1577,2025-04-06,C-68,Bengaluru,E-commerce,Home Care,Detergent 1kg,3,140,7
+TX-1578,2025-05-10,C-340,Mumbai,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1579,2025-03-04,C-90,Mumbai,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1580,2025-05-31,C-6,Pune,E-commerce,Snacks,Chips 60g,1,22,0
+TX-1581,2025-04-06,C-308,Bengaluru,E-commerce,Home Care,Detergent 1kg,3,140,12
+TX-1582,2025-01-20,C-287,Delhi,Store,Snacks,Namkeen 200g,2,65,0
+TX-1583,2025-04-30,C-135,Mumbai,Store,Snacks,Chips 60g,1,22,0
+TX-1584,2025-05-08,C-76,Pune,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-1585,2025-04-11,C-319,Hyderabad,Store,Snacks,Chips 60g,4,22,0
+TX-1586,2025-02-05,C-51,Pune,Store,Home Care,Detergent 1kg,2,140,0
+TX-1587,2025-06-01,C-129,Hyderabad,Store,Snacks,Namkeen 200g,3,65,16
+TX-1588,2025-06-29,C-35,Mumbai,Store,Snacks,Chips 60g,4,22,0
+TX-1589,2025-03-14,C-290,Mumbai,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1590,2025-05-10,C-144,Hyderabad,E-commerce,Beverages,Juice 1L,1,110,23
+TX-1591,2025-05-30,C-59,Hyderabad,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1592,2025-01-20,C-87,Delhi,Store,Snacks,Chips 60g,1,22,15
+TX-1593,2025-02-13,C-153,Bengaluru,Store,Home Care,Detergent 1kg,2,140,10
+TX-1594,2025-04-06,C-123,Bengaluru,Store,Beverages,Juice 1L,1,110,8
+TX-1595,2025-02-11,C-226,Pune,E-commerce,Home Care,Detergent 1kg,3,140,23
+TX-1596,2025-01-26,C-276,Pune,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1597,2025-01-10,C-310,Mumbai,E-commerce,Beverages,Juice 1L,1,110,0
+TX-1598,2025-01-28,C-282,Delhi,E-commerce,Home Care,Detergent 1kg,3,140,10
+TX-1599,2025-02-06,C-226,Pune,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1600,2025-02-26,C-236,Pune,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1601,2025-06-03,C-52,Delhi,E-commerce,Snacks,Chips 60g,1,22,0
+TX-1602,2025-04-16,C-181,Pune,Store,Personal Care,Shampoo 180ml,4,160,13
+TX-1603,2025-01-05,C-41,Pune,Store,Snacks,Chips 60g,3,22,0
+TX-1604,2025-02-10,C-113,Bengaluru,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-1605,2025-03-01,C-139,Hyderabad,Store,Beverages,Juice 1L,2,110,0
+TX-1606,2025-03-06,C-48,Bengaluru,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-1607,2025-04-12,C-181,Pune,Store,Snacks,Chips 60g,1,22,0
+TX-1608,2025-05-26,C-278,Bengaluru,E-commerce,Snacks,Chips 60g,1,22,15
+TX-1609,2025-06-27,C-75,Mumbai,Store,Snacks,Chips 60g,2,22,0
+TX-1610,2025-06-04,C-224,Hyderabad,E-commerce,Beverages,Juice 1L,3,110,15
+TX-1611,2025-03-28,C-264,Hyderabad,E-commerce,Beverages,Juice 1L,4,110,0
+TX-1612,2025-05-20,C-224,Hyderabad,E-commerce,Snacks,Namkeen 200g,3,65,11
+TX-1613,2025-06-10,C-34,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1614,2025-03-20,C-275,Mumbai,Store,Snacks,Chips 60g,4,22,0
+TX-1615,2025-02-02,C-285,Mumbai,Store,Personal Care,Shampoo 180ml,1,160,15
+TX-1616,2025-06-26,C-227,Delhi,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1617,2025-05-21,C-230,Mumbai,E-commerce,Personal Care,Shampoo 180ml,3,160,0
+TX-1618,2025-06-05,C-113,Bengaluru,Store,Snacks,Chips 60g,3,22,0
+TX-1619,2025-06-15,C-84,Hyderabad,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-1620,2025-03-12,C-295,Mumbai,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-1621,2025-05-05,C-163,Bengaluru,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-1622,2025-02-02,C-227,Delhi,Store,Home Care,Detergent 1kg,4,140,0
+TX-1623,2025-06-22,C-209,Hyderabad,Store,Snacks,Chips 60g,3,22,0
+TX-1624,2025-03-25,C-251,Pune,Store,Snacks,Namkeen 200g,4,65,0
+TX-1625,2025-01-19,C-73,Bengaluru,Store,Snacks,Chips 60g,4,22,19
+TX-1626,2025-02-04,C-113,Bengaluru,Store,Beverages,Juice 1L,4,110,0
+TX-1627,2025-03-31,C-210,Mumbai,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1628,2025-02-24,C-34,Hyderabad,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-1629,2025-06-17,C-156,Pune,E-commerce,Home Care,Detergent 1kg,1,140,23
+TX-1630,2025-02-21,C-317,Delhi,Store,Snacks,Chips 60g,1,22,0
+TX-1631,2025-03-11,C-196,Pune,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1632,2025-04-09,C-99,Hyderabad,Store,Snacks,Chips 60g,2,22,0
+TX-1633,2025-05-03,C-287,Delhi,Store,Personal Care,Shampoo 180ml,3,160,25
+TX-1634,2025-05-09,C-42,Delhi,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1635,2025-06-22,C-39,Hyderabad,Store,Beverages,Juice 1L,3,110,0
+TX-1636,2025-02-16,C-38,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1637,2025-04-22,C-39,Hyderabad,Store,Personal Care,Shampoo 180ml,1,160,0
+TX-1638,2025-03-13,C-342,Delhi,E-commerce,Personal Care,Shampoo 180ml,2,160,0
+TX-1639,2025-02-06,C-44,Hyderabad,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-1640,2025-04-15,C-213,Bengaluru,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-1641,2025-06-03,C-188,Bengaluru,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-1642,2025-02-10,C-165,Mumbai,Store,Snacks,Namkeen 200g,3,65,0
+TX-1643,2025-02-09,C-237,Delhi,Store,Home Care,Detergent 1kg,3,140,0
+TX-1644,2025-03-25,C-93,Bengaluru,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1645,2025-06-28,C-121,Pune,Store,Snacks,Namkeen 200g,2,65,0
+TX-1646,2025-06-24,C-297,Delhi,Store,Beverages,Juice 1L,1,110,0
+TX-1647,2025-04-20,C-5,Mumbai,Store,Home Care,Detergent 1kg,2,140,0
+TX-1648,2025-01-30,C-74,Hyderabad,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1649,2025-03-24,C-270,Mumbai,E-commerce,Home Care,Detergent 1kg,3,140,17
+TX-1650,2025-03-16,C-309,Hyderabad,Store,Beverages,Juice 1L,1,110,0
+TX-1651,2025-03-12,C-110,Mumbai,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1652,2025-02-02,C-308,Bengaluru,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1653,2025-01-04,C-77,Delhi,Store,Home Care,Detergent 1kg,3,140,0
+TX-1654,2025-01-09,C-242,Delhi,E-commerce,Snacks,Chips 60g,1,22,0
+TX-1655,2025-03-20,C-180,Mumbai,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1656,2025-03-23,C-304,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,2,160,9
+TX-1657,2025-06-12,C-119,Hyderabad,Store,Snacks,Namkeen 200g,1,65,0
+TX-1658,2025-06-13,C-179,Hyderabad,Store,Personal Care,Shampoo 180ml,4,160,0
+TX-1659,2025-03-30,C-219,Hyderabad,Store,Beverages,Juice 1L,3,110,0
+TX-1660,2025-06-21,C-226,Pune,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1661,2025-01-03,C-20,Mumbai,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1662,2025-06-07,C-94,Hyderabad,E-commerce,Snacks,Namkeen 200g,1,65,19
+TX-1663,2025-04-03,C-273,Bengaluru,Store,Snacks,Chips 60g,1,22,0
+TX-1664,2025-01-24,C-193,Bengaluru,Store,Beverages,Juice 1L,1,110,0
+TX-1665,2025-06-23,C-185,Mumbai,Store,Snacks,Namkeen 200g,4,65,6
+TX-1666,2025-01-06,C-74,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1667,2025-05-08,C-196,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1668,2025-03-29,C-350,Mumbai,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1669,2025-01-10,C-158,Bengaluru,E-commerce,Home Care,Detergent 1kg,3,140,6
+TX-1670,2025-05-16,C-199,Hyderabad,Store,Beverages,Juice 1L,1,110,16
+TX-1671,2025-03-23,C-66,Pune,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1672,2025-03-17,C-302,Delhi,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-1673,2025-06-12,C-280,Mumbai,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1674,2025-04-25,C-12,Delhi,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1675,2025-01-10,C-223,Bengaluru,Store,Snacks,Namkeen 200g,3,65,0
+TX-1676,2025-05-27,C-170,Mumbai,E-commerce,Beverages,Juice 1L,3,110,6
+TX-1677,2025-01-04,C-332,Delhi,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1678,2025-05-27,C-219,Hyderabad,Store,Snacks,Chips 60g,4,22,0
+TX-1679,2025-03-05,C-329,Hyderabad,Store,Snacks,Chips 60g,4,22,0
+TX-1680,2025-03-22,C-172,Delhi,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1681,2025-03-30,C-39,Hyderabad,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1682,2025-01-10,C-94,Hyderabad,E-commerce,Beverages,Juice 1L,4,110,19
+TX-1683,2025-04-18,C-29,Hyderabad,Store,Snacks,Chips 60g,1,22,0
+TX-1684,2025-03-23,C-170,Mumbai,E-commerce,Beverages,Juice 1L,1,110,0
+TX-1685,2025-03-21,C-62,Delhi,E-commerce,Snacks,Chips 60g,4,22,6
+TX-1686,2025-04-04,C-7,Delhi,Store,Home Care,Detergent 1kg,2,140,0
+TX-1687,2025-02-27,C-309,Hyderabad,Store,Beverages,Juice 1L,1,110,0
+TX-1688,2025-04-11,C-257,Delhi,Store,Home Care,Detergent 1kg,4,140,0
+TX-1689,2025-02-11,C-76,Pune,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1690,2025-04-04,C-93,Bengaluru,Store,Home Care,Detergent 1kg,3,140,0
+TX-1691,2025-04-16,C-118,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1692,2025-06-18,C-144,Hyderabad,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1693,2025-06-26,C-61,Pune,Store,Beverages,Juice 1L,1,110,22
+TX-1694,2025-04-05,C-118,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1695,2025-06-19,C-55,Mumbai,Store,Home Care,Detergent 1kg,1,140,0
+TX-1696,2025-04-06,C-66,Pune,E-commerce,Beverages,Juice 1L,4,110,9
+TX-1697,2025-04-21,C-107,Delhi,Store,Home Care,Detergent 1kg,4,140,0
+TX-1698,2025-06-22,C-231,Pune,Store,Snacks,Namkeen 200g,3,65,0
+TX-1699,2025-06-15,C-151,Pune,Store,Snacks,Namkeen 200g,2,65,0
+TX-1700,2025-02-08,C-75,Mumbai,Store,Beverages,Juice 1L,4,110,0
+TX-1701,2025-04-04,C-261,Pune,Store,Beverages,Juice 1L,3,110,0
+TX-1702,2025-03-22,C-316,Pune,E-commerce,Beverages,Juice 1L,2,110,23
+TX-1703,2025-01-09,C-236,Pune,E-commerce,Snacks,Chips 60g,4,22,0
+TX-1704,2025-01-20,C-216,Pune,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-1705,2025-01-18,C-164,Hyderabad,E-commerce,Snacks,Chips 60g,4,22,6
+TX-1706,2025-01-10,C-80,Mumbai,E-commerce,Snacks,Namkeen 200g,3,65,16
+TX-1707,2025-04-03,C-332,Delhi,E-commerce,Home Care,Detergent 1kg,1,140,0
+TX-1708,2025-01-14,C-240,Mumbai,E-commerce,Snacks,Chips 60g,2,22,0
+TX-1709,2025-05-20,C-62,Delhi,E-commerce,Snacks,Chips 60g,4,22,0
+TX-1710,2025-01-15,C-182,Delhi,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1711,2025-02-16,C-324,Hyderabad,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1712,2025-06-01,C-300,Mumbai,E-commerce,Snacks,Chips 60g,2,22,7
+TX-1713,2025-01-07,C-235,Mumbai,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-1714,2025-01-11,C-59,Hyderabad,Store,Snacks,Namkeen 200g,3,65,12
+TX-1715,2025-03-21,C-214,Hyderabad,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-1716,2025-02-14,C-44,Hyderabad,E-commerce,Snacks,Chips 60g,1,22,0
+TX-1717,2025-02-02,C-35,Mumbai,Store,Snacks,Namkeen 200g,3,65,0
+TX-1718,2025-04-22,C-225,Mumbai,Store,Snacks,Chips 60g,2,22,0
+TX-1719,2025-04-10,C-188,Bengaluru,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1720,2025-05-02,C-293,Bengaluru,Store,Beverages,Juice 1L,2,110,0
+TX-1721,2025-02-27,C-22,Delhi,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-1722,2025-01-30,C-216,Pune,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1723,2025-01-17,C-232,Delhi,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1724,2025-03-06,C-289,Hyderabad,Store,Beverages,Juice 1L,3,110,0
+TX-1725,2025-03-10,C-21,Pune,Store,Snacks,Namkeen 200g,2,65,6
+TX-1726,2025-04-08,C-248,Bengaluru,E-commerce,Snacks,Chips 60g,1,22,0
+TX-1727,2025-02-26,C-285,Mumbai,Store,Home Care,Detergent 1kg,1,140,0
+TX-1728,2025-06-13,C-263,Bengaluru,Store,Snacks,Chips 60g,3,22,0
+TX-1729,2025-01-17,C-228,Bengaluru,E-commerce,Snacks,Chips 60g,1,22,13
+TX-1730,2025-02-06,C-43,Bengaluru,Store,Snacks,Chips 60g,4,22,0
+TX-1731,2025-03-21,C-238,Bengaluru,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1732,2025-03-14,C-17,Delhi,Store,Snacks,Namkeen 200g,1,65,0
+TX-1733,2025-04-10,C-176,Pune,E-commerce,Snacks,Chips 60g,3,22,20
+TX-1734,2025-03-23,C-323,Bengaluru,Store,Snacks,Namkeen 200g,1,65,16
+TX-1735,2025-03-04,C-72,Delhi,E-commerce,Personal Care,Shampoo 180ml,1,160,21
+TX-1736,2025-02-20,C-132,Delhi,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1737,2025-06-28,C-49,Hyderabad,Store,Snacks,Chips 60g,3,22,22
+TX-1738,2025-04-23,C-90,Mumbai,E-commerce,Home Care,Detergent 1kg,2,140,0
+TX-1739,2025-03-15,C-128,Bengaluru,E-commerce,Snacks,Chips 60g,3,22,23
+TX-1740,2025-05-26,C-208,Bengaluru,E-commerce,Snacks,Chips 60g,4,22,0
+TX-1741,2025-04-28,C-303,Bengaluru,Store,Snacks,Chips 60g,4,22,0
+TX-1742,2025-05-14,C-118,Bengaluru,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1743,2025-03-07,C-339,Hyderabad,Store,Snacks,Namkeen 200g,4,65,0
+TX-1744,2025-01-18,C-93,Bengaluru,Store,Beverages,Juice 1L,3,110,0
+TX-1745,2025-06-16,C-227,Delhi,Store,Home Care,Detergent 1kg,4,140,0
+TX-1746,2025-04-22,C-334,Hyderabad,E-commerce,Personal Care,Shampoo 180ml,1,160,7
+TX-1747,2025-01-15,C-282,Delhi,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1748,2025-03-30,C-335,Mumbai,Store,Beverages,Juice 1L,2,110,0
+TX-1749,2025-03-06,C-238,Bengaluru,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1750,2025-01-01,C-77,Delhi,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1751,2025-01-14,C-84,Hyderabad,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1752,2025-05-13,C-214,Hyderabad,E-commerce,Snacks,Namkeen 200g,3,65,16
+TX-1753,2025-05-12,C-1,Pune,Store,Beverages,Juice 1L,2,110,11
+TX-1754,2025-01-30,C-122,Delhi,E-commerce,Beverages,Juice 1L,2,110,16
+TX-1755,2025-06-02,C-141,Pune,Store,Snacks,Chips 60g,2,22,0
+TX-1756,2025-01-21,C-244,Hyderabad,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1757,2025-04-21,C-133,Bengaluru,Store,Beverages,Juice 1L,1,110,0
+TX-1758,2025-01-07,C-185,Mumbai,Store,Snacks,Chips 60g,1,22,14
+TX-1759,2025-06-20,C-343,Bengaluru,Store,Snacks,Chips 60g,4,22,24
+TX-1760,2025-03-19,C-253,Bengaluru,Store,Snacks,Namkeen 200g,2,65,23
+TX-1761,2025-06-24,C-286,Pune,E-commerce,Personal Care,Shampoo 180ml,1,160,0
+TX-1762,2025-05-24,C-78,Bengaluru,E-commerce,Beverages,Juice 1L,3,110,0
+TX-1763,2025-04-13,C-118,Bengaluru,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1764,2025-03-01,C-86,Pune,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-1765,2025-01-29,C-258,Bengaluru,E-commerce,Snacks,Namkeen 200g,3,65,12
+TX-1766,2025-04-15,C-78,Bengaluru,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1767,2025-03-10,C-241,Pune,Store,Beverages,Juice 1L,2,110,7
+TX-1768,2025-06-14,C-48,Bengaluru,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1769,2025-03-23,C-198,Bengaluru,E-commerce,Snacks,Namkeen 200g,3,65,0
+TX-1770,2025-06-23,C-211,Pune,Store,Beverages,Juice 1L,1,110,0
+TX-1771,2025-05-31,C-172,Delhi,E-commerce,Snacks,Chips 60g,3,22,20
+TX-1772,2025-06-11,C-290,Mumbai,E-commerce,Snacks,Chips 60g,3,22,0
+TX-1773,2025-06-01,C-180,Mumbai,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1774,2025-01-13,C-107,Delhi,Store,Snacks,Namkeen 200g,3,65,0
+TX-1775,2025-04-21,C-57,Delhi,Store,Beverages,Juice 1L,1,110,0
+TX-1776,2025-05-03,C-50,Mumbai,E-commerce,Beverages,Juice 1L,4,110,0
+TX-1777,2025-01-28,C-62,Delhi,E-commerce,Snacks,Chips 60g,4,22,0
+TX-1778,2025-02-03,C-196,Pune,E-commerce,Snacks,Namkeen 200g,1,65,0
+TX-1779,2025-04-22,C-250,Mumbai,E-commerce,Beverages,Juice 1L,2,110,0
+TX-1780,2025-04-28,C-311,Pune,Store,Personal Care,Shampoo 180ml,1,160,11
+TX-1781,2025-03-08,C-278,Bengaluru,E-commerce,Snacks,Namkeen 200g,2,65,0
+TX-1782,2025-02-10,C-318,Bengaluru,E-commerce,Home Care,Detergent 1kg,3,140,0
+TX-1783,2025-03-04,C-325,Mumbai,Store,Personal Care,Shampoo 180ml,3,160,0
+TX-1784,2025-04-04,C-179,Hyderabad,Store,Personal Care,Shampoo 180ml,2,160,7
+TX-1785,2025-05-20,C-45,Mumbai,Store,Personal Care,Shampoo 180ml,4,160,8
+TX-1786,2025-02-15,C-198,Bengaluru,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1787,2025-03-12,C-272,Delhi,E-commerce,Snacks,Namkeen 200g,4,65,0
+TX-1788,2025-04-04,C-255,Mumbai,Store,Personal Care,Shampoo 180ml,2,160,0
+TX-1789,2025-04-04,C-39,Hyderabad,Store,Snacks,Chips 60g,1,22,8
+TX-1790,2025-03-10,C-223,Bengaluru,Store,Home Care,Detergent 1kg,3,140,10
+TX-1791,2025-02-04,C-77,Delhi,Store,Snacks,Chips 60g,1,22,7
+TX-1792,2025-06-01,C-290,Mumbai,E-commerce,Home Care,Detergent 1kg,4,140,0
+TX-1793,2025-05-19,C-124,Hyderabad,E-commerce,Snacks,Chips 60g,1,22,0
+TX-1794,2025-03-21,C-50,Mumbai,E-commerce,Snacks,Chips 60g,4,22,0
+TX-1795,2025-04-26,C-15,Mumbai,Store,Snacks,Namkeen 200g,3,65,0
+TX-1796,2025-01-27,C-292,Delhi,E-commerce,Personal Care,Shampoo 180ml,4,160,0
+TX-1797,2025-06-02,C-147,Delhi,Store,Snacks,Namkeen 200g,4,65,0
+TX-1798,2025-01-15,C-199,Hyderabad,Store,Snacks,Chips 60g,4,22,0
+TX-1799,2025-06-15,C-139,Hyderabad,Store,Personal Care,Shampoo 180ml,4,160,14
+TX-1800,2025-04-02,C-39,Hyderabad,Store,Personal Care,Shampoo 180ml,4,160,0
